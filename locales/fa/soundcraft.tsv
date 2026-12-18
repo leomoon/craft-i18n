@@ -21,7 +21,7 @@
 	 They are used by {users}	از {users} استفاده می شود
 	 {n} of the files are used by {users}	{n} از فایل ها توسط {users} استفاده می شود
 	"{name}" is used by {users}	"{name}" توسط {users} استفاده می شود
-	(redo) {r}	(تغییرمسیر) {r}
+	(redo) {r}	(بازانجام) {r}
 	+	+
 	+ Marker	+ مارک
 	+ Selection	+ انتخاب
@@ -130,9 +130,9 @@
 @msg	`folder` is not a folder track	`folder` یک ترک پوشه نیست
 @msg	`folder` required	`folder` مورد نیاز
 @msg	`format` required	`format` مورد نیاز
-@msg	`from` slot	دانلود بازی `from`
+@msg	`from` slot	جایگاه `from`
 @msg	`index` required	`index` مورد نیاز
-@msg	`name` and `suffix` together must be at most {n} characters	`name` و `suffix` با هم باید در اکثر کاراکترهای {n} باشد.
+@msg	`name` and `suffix` together must be at most {n} characters	`name` و `suffix` در مجموع باید حداکثر {n} نویسه داشته باشند
 @msg	`name` must not be empty	`name` نباید خالی باشد
 @msg	`name` required	`name` مورد نیاز
 @msg	`new_name` required	`new_name` مورد نیاز
@@ -149,8 +149,8 @@
 @msg	`process` required	`process` مورد نیاز
 @msg	`rows` must be an array	`rows` باید یک مجموعه باشد
 @msg	`rows` must contain 1–128 rows	`rows` باید حاوی 1 تا 128 ردیف باشد.
-@msg	`slot` must be 0..{n} or a..j	`slot` باید 0 باشد.{n} یا A..j
-@msg	`slot` must be 0..{n} or a..{m}	`slot` باید 0 باشد.{n} یا {m}
+@msg	`slot` must be 0..{n} or a..j	`slot` باید از ۰ تا {n} یا از a تا j باشد
+@msg	`slot` must be 0..{n} or a..{m}	`slot` باید از ۰ تا {n} یا از a تا {m} باشد
 @msg	`slot` must be a number or a letter	`slot` باید یک شماره یا نامه باشد.
 @msg	`slot` required	`slot` مورد نیاز
 @msg	`source` id required	`source` ID مورد نیاز
@@ -158,7 +158,7 @@
 @msg	`state` must be a base64 string or null	`state` باید یک ردیف base64 یا صفر باشد.
 @msg	`timecode` required (HH:MM:SS:FF)	`timecode` مورد نیاز (HH:MM:SS:FF)
 @msg	`to` required	`to` مورد نیاز
-@msg	`to` slot	دانلود بازی `to`
+@msg	`to` slot	جایگاه `to`
 @msg	`track` is not a MIDI or instrument track	`track` یک MIDI یا ترک ساز نیست
 @msg	`track` required	`track` مورد نیاز
 @msg	`tracks` must be an array of track ids or names	`tracks` باید مجموعه ای از شناسه های ترک یا نام باشد.
@@ -169,7 +169,7 @@
 @msg	`{c}` is not available: {why}	`{c}` در دسترس نیست: {why}
 	`{item}` isn't available yet: {why}	`{item}` هنوز در دسترس نیست: {why}
 @msg	`{k}` must be a number	`{k}` باید عدد باشد
-@msg	`{k}` must be a whole number from 0 to {max}	`{k}` باید یک عدد کل از 0 به {max} باشد.
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` باید عددی صحیح از ۰ تا {max} باشد
 @msg	`{k}` must be an array of ids	`{k}` باید مجموعه ای از شناسه ها باشد.
 @msg	`{k}` must be text	`{k}` باید متن باشد
 @msg	`{k}` required	`{k}` مورد نیاز
@@ -177,8 +177,8 @@
 @msg	`{name}` has no parameter `{param}`	`{name}` هیچ پارامتر `{param}` ندارد
 @msg	`{name}` has no parameter(s): {list}	`{name}` هیچ پارامتر(ها) ندارد: {list}
 @msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` یک افزونه میزبانی شده است؛ AudioSuite تنها افزونه های ساخته شده را اجرا می کند (engine.افزونه‌ها)
-@msg	`{name}` is not a built-in instrument	`{name}` یک ساز ساخته شده نیست
-@msg	`{name}` is not a Video track	`{name}` یک ویدئو نیست
+@msg	`{name}` is not a built-in instrument	`{name}` ساز داخلی برنامه نیست
+@msg	`{name}` is not a Video track	`{name}` ترک ویدیو نیست
 @msg	`{name}` is used by {n} clip{plural} on the timeline; pass `with_clips: true` to remove them too	`{name}` توسط {n} کلیپ{plural} در خط زمانی استفاده می شود؛ از طریق `with_clips: true` برای حذف آنها نیز استفاده می شود
 @msg	`{path}` has no track named `{n}`	`{path}` هیچ ترک به نام `{n}` ندارد
 @msg	`{plugin}` has no parameter `{k}`	`{plugin}` هیچ پارامتر `{k}` ندارد
@@ -192,7 +192,7 @@
 	A kept window stays open; the reusable one shows the next insert you click	یک پنجره نگهداری شده باز باقی می ماند؛ یکی قابل استفاده دوباره نشان دهنده ورودی بعدی شما کلیک کنید
 @msg	a single creation is limited to 128 tracks	یک مجموعه محدود به 128 ترک است.
 @msg	a track named `{name}` already exists	یک ترک به نام `{name}` در حال حاضر وجود دارد
-	AAF imported, with {n} recording(s) offline.	AAF وارد شده است، با ضبط {n} غیر آنلاین.
+	AAF imported, with {n} recording(s) offline.	AAF وارد شد؛ {n} ضبط آفلاین است.
 	AAF with embedded audio	AAF با صدا در داخل
 	Ableton Link	لینک Ableton
 	About SoundCraft	دربارهٔ SoundCraft
@@ -200,8 +200,8 @@
 	Active audio end time is unknown (invalid session sample rate)	زمان پایان صوتی فعال ناشناخته است (تعداد نمونه جلسه نادرست)
 	Active audio ends at {seconds:.2} seconds	پایان صوتی فعال در {seconds:.2} ثانیه
 	Active audio ends at {seconds} seconds	پایان صوتی فعال در {seconds} ثانیه
-	Active plugin instances: {n}	افزونه فعال: {n}
-	Active plugin instances: {plugins}	افزونه فعال: {plugins}
+	Active plugin instances: {n}	نمونه‌های فعال افزونه: {n}
+	Active plugin instances: {plugins}	نمونه‌های فعال افزونه: {plugins}
 	Add a row below	یک ردیف زیر اضافه کنید
 	Add Automation Breakpoint	افزودن نقطهٔ شکست اتوماسیون
 	Add folder…	افزودن پوشه…
@@ -250,15 +250,15 @@
 	Amp Release	زمان رهایی دامنه
 	Amp Sustain	سطح نگه‌داشت دامنه
 	An open-source digital audio workstation from the ArtCraft team.	یک ایستگاه کار صوتی دیجیتال منبع باز از تیم ArtCraft.
-@msg	an output named `{name}` exists	یک محصول به نام `{name}` وجود دارد
+@msg	an output named `{name}` exists	خروجی‌ای به نام `{name}` وجود دارد
 @msg	analyse at most 20 minutes at a time	تجزیه و تحلیل در حداکثر 20 دقیقه در یک زمان
 	Analyses the captured range on the selected tracks.	تجزیه و تحلیل محدوده گرفته شده در ترک‌های انتخاب شده.
 Beat Analysis	Analyses the captured range on the selected tracks.	تجزیه و تحلیل محدوده گرفته شده در ترک‌های انتخاب شده.
 	Analyses the edit selection on the selected tracks.	انتخاب ویرایش را در ترک‌های انتخاب شده تجزیه و تحلیل کنید.
 	Analyze	تحلیل
 	Analyze AAF	تجزیه و تحلیل AAF
-	Analyze at most {minutes} minutes at a time.	تجزیه و تحلیل بیشتر {minutes} دقیقه در یک زمان.
-Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحلیل بیشتر {minutes} دقیقه در یک زمان.
+	Analyze at most {minutes} minutes at a time.	هر بار حداکثر {minutes} دقیقه را تحلیل کنید.
+Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداکثر {minutes} دقیقه را تحلیل کنید.
 	Anonymous Usage Data	اطلاعات استفاده ناشناس
 	Another memory location already has this number.	یکی دیگر از مکان های حافظه در حال حاضر این شماره را دارد.
 	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	بر روی انتخاب ویرایش اعمال می شود (به طور مداوم: در نقطه ورودی؛ مقیاس: عامل = پایان / شروع؛ کشش: عامل = آغاز / پایان).
@@ -288,10 +288,10 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحل�
 @msg	audio files go on audio tracks	فایل های صوتی در ترک های صوتی
 @msg	audio has no channels for clip `{name}`	صدا هیچ کانال برای کلیپ `{name}` ندارد
 	Audio input: {cause}. {then}	ورودی صوتی: {cause}. {then}
-	Audio input: {what} {then}	برچسب ها: {what} {then}
+	Audio input: {what} {then}	ورودی صوتی: {what} {then}
 	audio on	صدا در
-	Audio output: {cause} {then}	تولید صدا: {cause} {then}
-	Audio output: {cause}. {then}	تولید صدا: {cause}. {then}
+	Audio output: {cause} {then}	خروجی صوتی: {cause} {then}
+	Audio output: {cause}. {then}	خروجی صوتی: {cause}. {then}
 @msg	audio path escapes the group folder: {path}	مسیر صوتی از پوشه گروه فرار می کند: {path}
 	Audio Plug-in Manager	مدیریت پلاگین های صوتی
 	Audio Plug-in Manager...	مدیریت پلاگین های صوتی...
@@ -305,7 +305,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحل�
 	Audio: {}	صدا: {}
 	AudioSuite	AudioSuite
 	AudioSuite Process	پردازش AudioSuite
-	AudioSuite · {title}	دانلود نرم افزار {title}
+	AudioSuite · {title}	AudioSuite · {title}
 	Auto ({name})	خودکار ({name})
 	Auto Accept Adjust Bounds	پذیرش خودکار تغییر مرزها
 	Auto Backup	پشتیبان‌گیری خودکار
@@ -357,7 +357,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحل�
 @msg	automation path rejected: reserved device names are not allowed: {path}	مسیر خودکارسازی رد شد: نام‌های رزروشدهٔ دستگاه مجاز نیستند: {path}
 	automation path rejected: reserved device names are not allowed: {}	مسیر اتوماسیون رد شده: نام دستگاه های ذخیره شده مجاز نیستند: {}
 	Autosave failed: {error}	ذخیره خودکار ناموفق بود: {error}
-	Autosave failed: {e}	برچسب ها: {e}
+	Autosave failed: {e}	ذخیرهٔ خودکار ناموفق بود: {e}
 	aux	کمکی
 	Aux Input	ورودی کمکی
 	A–Z	A - Z
@@ -387,18 +387,18 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحل�
 	Bounce Mix…	رندر میکس…
 	Bounce Stems...	رندر گروه‌ترک‌ها...
 	Bounce...	رندر صوتی...
-	Bounced {name} (peak {peak} dBFS, {lufs} LUFS)	{name} (بزرگترین {peak} dBFS، {lufs} LUFS)
-	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	{} (بزرگترین {:.1} dBFS، {:.1} LUFS)
+	Bounced {name} (peak {peak} dBFS, {lufs} LUFS)	{name} رندر شد (اوج {peak} dBFS، بلندی {lufs} LUFS)
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	{} رندر شد (اوج {:.1} dBFS، بلندی {:.1} LUFS)
 	Bounces the edit selection, or the whole session when nothing is selected.	انتخاب ویرایش یا تمام جلسه را هنگامی که هیچ چیز انتخاب نشده است، محدود می کند.
-	Bouncing {name}	دانلود نرم افزار {name}
-	Bouncing {path} ({percent}%)	بونسینگ {path} ({percent}%)
-	Bouncing {} ({:.0}%)	بونسینگ {} ({:.0}%)
+	Bouncing {name}	در حال رندر صوتی {name}
+	Bouncing {path} ({percent}%)	در حال رندر صوتی {path} ({percent}٪)
+	Bouncing {} ({:.0}%)	در حال رندر صوتی {} ({:.0}٪)
 	bpm	BPM
-	Brought {n} recording(s) online.	دریافت شده توسط {n} ضبط(ها) آنلاین.
+	Brought {n} recording(s) online.	{n} ضبط آنلاین شد.
 	Browse… isn't available on this page yet: type the folder's path.	«مرور…» هنوز در این صفحه در دسترس نیست: مسیر پوشه را تایپ کنید.
 	Buffer size	حجم بوفر
 	Built-in	داخلی
-@msg	bundle: {why}	بایگانی برچسب ها: {why}
+@msg	bundle: {why}	بسته: {why}
 	Bus	باس
 	Bus name: {name}	نام باس: {name}
 	Busses	باس‌ها
@@ -415,12 +415,12 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	تجزیه و تحل�
 	Can't Undo	واگرد ممکن نیست
 	Cancel Import	لغو وارد کردن
 	Cancel Zoom Toggle	لغو تغییر وضعیت بزرگ‌نمایی
-@msg	cannot create `{id}`	امکان ایجاد `{id}`
-	Cannot import: {}	قابل وارد کردن: {}
+@msg	cannot create `{id}`	ایجاد `{id}` ممکن نیست
+	Cannot import: {}	وارد کردن ممکن نیست: {}
 	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	نمی توان ضبط کرد: هیچ دستگاه ورودی MIDI متصل نیست ( تنظیمات > موتور پخش آنها را فهرست می کند)
 	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	نمی توان ضبط کرد: موتور صوتی هنوز رکورد قبلی را به پایان نرسیده است (آیا دستگاه صوتی در حال اجرا است؟)
-	Cannot record: {error}	بایگانی برچسب ها: {error}
-	Cannot record: {err}	بایگانی برچسب ها: {err}
+	Cannot record: {error}	ضبط ممکن نیست: {error}
+	Cannot record: {err}	ضبط ممکن نیست: {err}
 @msg	cannot write `{name}` files (supported: {list})	نمی تواند فایل های `{name}` را بنویسد (از: {list} پشتیبانی می شود)
 	Capture Selection	انتخاب گرفتن
 Beat Analysis	Capture Selection	انتخاب گرفتن
@@ -513,8 +513,8 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Close Plugin Window	بستن پنجرهٔ افزونه
 	Close Session	بستن جلسه
 	Close Window	بستن پنجره
-	Close “{name}” without saving?	نزدیک “{name}” بدون صرفه جویی؟
-	Close “{name}” without saving? Your changes will be lost.	نزدیک “{name}” بدون صرفه جویی؟ تغییرات شما از دست رفته است.
+	Close “{name}” without saving?	«{name}» بدون ذخیره بسته شود؟
+	Close “{name}” without saving? Your changes will be lost.	«{name}» بدون ذخیره بسته شود؟ تغییرات شما از دست می‌رود.
 	Closed Hat Decay	زمان افت های‌هت بسته
 	Cloud Storage Services	سرویس های ذخیره سازی ابر
 	Coalesce Clip Gain to Volume Automation	ادغام بهرهٔ کلیپ در اتوماسیون بلندی صدا
@@ -524,7 +524,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Coalesce Volume Automation to Clip Gain	ادغام اتوماسیون بلندی صدا در بهرهٔ کلیپ
 	Coalesce when Removing Members from a VCA Group	تسلط در هنگام حذف اعضای گروه VCA
 	Collaboration	همکاری
-	Collapsed folder. Clips play at these times. {times}	پوشه شکسته. کلیپ ها در این زمان پخش می کنند. {times}
+	Collapsed folder. Clips play at these times. {times}	پوشه جمع شده است. کلیپ‌ها در این زمان‌ها پخش می‌شوند. {times}
 	Collapsed folder. No clips in view.	پوشه جمع شده است. کلیپی در نما وجود ندارد.
 	Collapsed folder. No clips on the active playlists.	پوشه شکست خورده: هیچ کلیپ در لیست های بازی فعال وجود ندارد.
 	Color Break High	رنگ شکسته بالا
@@ -576,7 +576,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Copy/Move Indicators	کپی / حرکت شاخص ها
 	Could not delete the preset: {e}	نمی توانم پیش‌تنظیم را حذف کنم: {e}
 	Could not open {path}: {e}	نمی توانم {path} را باز کنم: {e}
-	Could not rename the preset: {e}	نمی توانم نام قبلی را تغییر دهم: {e}
+	Could not rename the preset: {e}	تغییر نام پیش‌تنظیم ممکن نبود: {e}
 	Could not save the preset	ذخیرهٔ پیش‌تنظیم ممکن نبود
 	Could not save the preset: {e}	نمی توانم پیش‌تنظیم را ذخیره کنم: {e}
 	Couldn't load the file: {reason}	نمی توانم فایل را بارگذاری کنم: {reason}
@@ -691,7 +691,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Download failed: {}	دانلود شکست خورده: {}
 	Downmix to Surrounds	کاهش کانال‌ها به کانال‌های فراگیر
 	Drag to change the tempo (Shift: fine steps), or click to type it	برای تغییر سرعت حرکت کنید (Shift: fine steps) یا کلیک کنید تا آن را وارد کنید.
-	drag to move · {alt}drag to copy	دانلود نرم افزار {alt}drag برای کپی
+	drag to move · {alt}drag to copy	کشیدن برای جابجایی · کشیدن همراه با {alt} برای کپی
 	Drive	درایو
 	Drop an audio file here	یک فایل صوتی را اینجا رها کنید
 	Drop an audio file on this window	یک فایل صوتی را روی این پنجره رها کنید
@@ -701,7 +701,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	DSP Management	مدیریت DSP
 	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	MIT یا Apache 2.0 با مجوز دوگانه ساخته شده با Rust و egui.
 	Duplicate and Extend Edit	تکرار و گسترش Edit
-	Duplicate Dolby Atmos Plugin Automation to Pan Automation	دانلود نرم افزار Dolby Atmos افزونه اتوماسیون به اتوماسیون پن
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	کپی اتوماسیون افزونهٔ Dolby Atmos به اتوماسیون پن
 	Duplicate Group	تکثیر گروه
 	Duplicate of Main Playlist	کپی فهرست پخش اصلی
 	Duplicate Pan Automation to Dolby Atmos Plugin Automation	اتوماسیون افزونه Dolby Atmos افزونه
@@ -969,11 +969,11 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Insert	درج افکت
 	insert	درج افکت
 	Insert bypass: {} bypassed, {} active	بایپاس ورودی: {} بایپاس، {} فعال
-	Insert on {track}	دانلود نرم افزار {track}
+	Insert on {track}	درج افکت روی {track}
 	Insert Plugin	اضافه کردن افزونه
 	Insert Silence	سکوت را وارد کنید
 	Insert Time...	زمان را وارد کنید...
-	Insert {letter}	دانلود نرم افزار {letter}
+	Insert {letter}	افکت درج‌شدهٔ {letter}
 	Insert {letter}: {plugin}	افکت درج‌شدهٔ {letter}: ‏{plugin}
 	Insert {slot} is no longer empty: a pick goes on the selected track	ورودی {slot} دیگر خالی نیست: یک انتخاب در ترک انتخاب شده می رود
 	Insert {slot} is no longer empty: pick another slot	ورودی {slot} دیگر خالی نیست: یک اسلات دیگر را انتخاب کنید
@@ -1101,7 +1101,7 @@ automation	latch	لچ
 	Loop Record	ضبط حلقه‌ای
 	Loop Start	ابتدای حلقه
 	Loop Until End of Session or Next Clip	تا پایان جلسه یا کلیپ بعدی
-	Loop-recorded {} take(s)	دانلود بازی {}
+	Loop-recorded {} take(s)	{} برداشت به‌صورت حلقه‌ای ضبط شد
 	Loop...	حلقه...
 	Low Cut	فیلتر قطع پایین
 	Low Freq	فرکانس بخش پایین
@@ -1275,7 +1275,7 @@ automation	latch	لچ
 	Move Track	جابجایی ترک
 	Moved 1 clip	حرکت 1 کلیپ
 	Moved {name} to {place}	انتقال {name} به {place}
-	Moved {n} clips	دانلود نرم افزار {n}
+	Moved {n} clips	{n} کلیپ جابجا شد
 	movie missing from session	فیلمی که از جلسه ناپدید شد
 	movie offline	فیلم های آفلاین
 	Movies	فیلم ها
@@ -1284,7 +1284,7 @@ automation	latch	لچ
 	MusicXML...	MusicXML...
 	Mute	بی‌صدا
 	mute	بی‌صدا
-	Mute for {}	دانلود نرم افزار {}
+	Mute for {}	بی‌صدا برای {}
 	Mute Record-Armed Tracks While Stopped	بی‌صدا کردن ترک‌های آمادهٔ ضبط هنگام توقف
 	Mute send	بی‌صدا کردن ارسال
 	Mute Sends	بی‌صدا کردن ارسال‌ها
@@ -1476,7 +1476,7 @@ automation	off	خاموش
 	Pan	پن
 	pan	پن
 	Pan Automation	اتوماسیون پن
-	Pan {n}	دانلود بازی {n}
+	Pan {n}	پن {n}
 	Panel layout could not be restored: {error}	چیدمان پنل باز‌گردانده نشد: {error}
 	Panel move was not applied: {error}	جابه‌جایی پنل اعمال نشد: {error}
 	Panel windows could not be arranged: {error}	پنجره های پانل نمی توانند تنظیم شوند: {error}
@@ -1845,7 +1845,7 @@ automation	read	خواندن
 	Send Pans Default to Follow Main Pan	ارسال پانز های پیش فرض برای ترک پان اصلی
 	Send To...	ارسال به...
 	Send {slot} level	ارسال {slot} سطح
-	Send {slot} mute	دانلود نرم افزار {slot}
+	Send {slot} mute	بی‌صدا کردن ارسال {slot}
 	Send {slot} pan	ارسال {slot} پان
 	Send {which}	ارسال {which}
 	Send {which} for {name}	ارسال {which} برای {name}
@@ -2234,7 +2234,7 @@ automation	trim	تریم
 	Undo History	تاریخچهٔ واگرد
 	Undo steps: {n}	بایگانی برچسب ها: {n}
 	Undo steps: {}	بایگانی برچسب ها: {}
-	Undo {l}	دانلود نرم افزار {l}
+	Undo {l}	واگرد {l}
 	Unfreeze	رفع تثبیت
 	Ungroup All	باز کردن همهٔ گروه‌ها
 	Universe	جهان
@@ -2359,7 +2359,7 @@ automation	write	نوشتن
 	{clips} and {files}	{clips} و {files}
 	{clips} audio clips checked · {issues} issues	{clips} کلیپ های صوتی بررسی شده · مشکلات {issues}
 	{column}, {order}	{column}, {order}
-	{count} match	دانلود بازی {count}
+	{count} match	{count} نتیجه
 	{dest}, Send {which} level for {track}	{dest}، ارسال {which} سطح برای {track}
 	{device} · {rate} Hz · {channels} ch	{device} · {rate} هرتز · {channels} کانال
 	{device} · {rate} Hz · {channels} ch · {buffer}	{device} · {rate} هرتز · {channels} کانال · {buffer}
@@ -2407,7 +2407,7 @@ automation	write	نوشتن
 @plural	{n} bar|{n} bars	{n} میزان|{n} میزان
 	{n} ch	{n} ch
 	{n} clip	{n} کلیپ
-	{n} clips	دانلود نرم افزار {n}
+	{n} clips	{n} کلیپ
 	{n} clips on the timeline, which are removed too.	{n} کلیپ ها در خط زمانی، که نیز حذف می شود.
 @plural	{n} clip|{n} clips	{n} کلیپ|{n} کلیپ
 	{n} day ago	{n} روز پیش
@@ -2432,7 +2432,7 @@ automation	write	نوشتن
 	{n} take	{n} استفاده می شود
 	{n} takes	{n} می خواهد
 @plural	{n} take|{n} takes	{n} برداشت|{n} برداشت
-	{n} track	دانلود بازی {n}
+	{n} track	{n} ترک
 	{n} track(s) using this path are nested in too many folders to be shown.	{n} ترک ها(ها) با استفاده از این ترک در پوشه های بیش از حد برای نمایش قرار می گیرند.
 	{n} tracks	{n} ترک
 @plural	{n} track|{n} tracks	{n} ترک|{n} ترک

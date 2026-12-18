@@ -974,7 +974,7 @@
 	Could not read this photo. {error}	نمی توانم این عکس را بخوانم.{error}
 	Could not read {name}: {e}	نمی توانم {name} را بخوانم: {e}
 	Could not read {n} photos. {error}	خواندن {n} عکس ممکن نبود. {error}
-	Could not save face embeddings: {}	نمی توانم چشمان را ذخیره کنم: {}
+	Could not save face embeddings: {}	ذخیرهٔ بردارهای چهره ممکن نبود: {}
 	Could not save the path list: {error}	نمی توانم لیست مسیر را ذخیره کنم: {error}
 	Couldn't open the editor: {e}	نمی توانم ویرایشگر را باز کنم: {e}
 	Couldn't open {url}: {e}	نمی توانم {url} را باز کنم: {e}
@@ -1016,8 +1016,8 @@
 	Create Virtual Copy	ایجاد نسخهٔ مجازی
 	Create {n} Virtual Copies	ایجاد نسخه های مجازی {n}
 	Created folder “{name}” in “{parent}”	ایجاد پوشه “{name}” در “{parent}”
-	Creates {stacks} stack{} from {photos} of {scope}	ایجاد {stacks} stack{} از {photos} از {scope}
-	Creates {} stacks from {} of {scope}	ایجاد {} از {} از {scope}
+	Creates {stacks} stack{} from {photos} of {scope}	از {photos} عکسِ {scope}، تعداد {stacks} دسته{} ایجاد می‌کند
+	Creates {} stacks from {} of {scope}	{} دسته از {} عکسِ {scope} ایجاد می‌کند
 	Creator	سازنده
 	Creator metadata	فرادادهٔ پدیدآورنده
 	Crisp Landscape	منظرهٔ واضح
@@ -1069,7 +1069,7 @@
 	Daylight	نور روز
 	Daylight, Cloudy, Shade, Tungsten, Fluorescent and Flash presets set real temperatures (issue #730). The matrices	نور روز، ابر، سایه، تونگستن، فلوراسنت و فلش پیش فرض تنظیم دمای واقعی (مشکل #730).
 	days	روز
-	Decoder: {reason}	دکوراسیون: {reason}
+	Decoder: {reason}	رمزگشا: {reason}
 	Decrease Brush Feather	کاهش محوشدگی لبهٔ قلم‌مو
 	Decrease Brush Size	سایز قلم‌مو را کاهش دهید
 	Decrease Flag Status	کاهش وضعیت پرچم
@@ -1128,13 +1128,13 @@
 	Delete Spot	حذف نقطه
 	Delete the effect preset “{name}”?	حذف اثر پیش‌تنظیم “{name}”؟
 	Delete the group “{name}” and its only preset?	حذف گروه “{name}” و تنها پیش فرض آن؟
-	Delete the group “{name}” and its {n} presets?	حذف گروه “{name}” و پیشگامان {n}؟
+	Delete the group “{name}” and its {n} presets?	گروه «{name}» و {n} پیش‌تنظیم آن حذف شوند؟
 	Delete the keyword “{name}”?	کلمه کلیدی «{name}» را حذف کنید؟
 	Delete them	آنها را حذف کنید
-	Delete these {n} effect presets?	آیا می توان از این {n} استفاده کرد؟
+	Delete these {n} effect presets?	این {n} پیش‌تنظیم جلوه حذف شوند؟
 	Delete Version	حذف نسخه
 	Delete {name}	حذف {name}
-	Delete {n} effect preset{}? This can't be undone.	حذف {n} اثر preset{}؟ این نمی تواند بدون.
+	Delete {n} effect preset{}? This can't be undone.	{n} پیش‌تنظیم جلوه{} حذف شود؟ این کار قابل واگرد نیست.
 	Delete {n} Photos	حذف عکس های {n}
 	Delete “{current}”	حذف “{current}”
 	Delete “{name}”?	«{name}» حذف شود؟
@@ -1153,7 +1153,7 @@
 	Denoise Settings	تنظیمات نویززدایی
 	Denoise Status	وضعیت نویززدایی
 	denoiseModel.accept	denoiseModel.accept
-	Denoising {name}: {done} of {total} tiles{}	{name}: {done} از {total} Tiles{}
+	Denoising {name}: {done} of {total} tiles{}	نویززدایی {name}: تعداد {done} از {total} کاشی{}
 	Density	تراکم
 	depending on the graphics card. On a Windows laptop with an AMD Radeon 780M, a full-size export of a 24 MP raw	بر روی یک لپ تاپ ویندوز با AMD Radeon 780M، خروجی‌گیری کامل 24 مگاپیکسلی خام
 	Depth Range	محدودهٔ عمق
@@ -1190,7 +1190,7 @@
 	Dim	کم‌نور
 	directives. See README → Quick start → Logs.	را بخوانید: شروع سریع → ورود سریع
 	Discard Preview Cache	حذف حافظهٔ نهان پیش‌نمایش
-	Discard Smart Previews ({scope})	پیش‌نمایش های هوشمند Discard ({scope})
+	Discard Smart Previews ({scope})	حذف پیش‌نمایش‌های هوشمند ({scope})
 	Discarding smart previews	در حال حذف پیش‌نمایش‌های هوشمند
 	discarding smart previews	در حال حذف پیش‌نمایش‌های هوشمند
 	Display P3	Display P3
@@ -1207,7 +1207,7 @@
 	Don't ask again	دوباره نپرس
 	Don't ask again (always merge into the open library)	دوباره نپرسید (همیشه در کتابخانه باز ادغام می شود)
 	Don't enlarge	گسترش ندهید
-	Done ({what}): {done} photo{plural}	دانلود ({what}): {done} عکس{plural}
+	Done ({what}): {done} photo{plural}	انجام شد ({what}): تعداد {done} عکس{plural}
 	Download AI Mask Model	دانلود مدل ماسک هوش مصنوعی
 	Download Denoise Model	دانلود مدل نویززدایی
 	Download Face Model	دانلود مدل چهره
@@ -1243,12 +1243,12 @@
 	Draw Guides	راهنمای نقاشی
 	Drop here for the top level	در اینجا برای سطح بالا
 	Drop to import	برای وارد کردن رها کنید
-	Drop to import {n} item{}	درایو برای وارد کردن {n} محصول{}
-	Drop to import {n} preset{}	درایو برای وارد کردن {n} preset{}
+	Drop to import {n} item{}	برای وارد کردن {n} مورد{} رها کنید
+	Drop to import {n} preset{}	برای وارد کردن {n} پیش‌تنظیم{} رها کنید
 	Drop to open the face model	برای باز کردن مدل چهره
-	Drop to review {n} item{} for import	برای بررسی {n} مورد {} برای وارد کردن
+	Drop to review {n} item{} for import	برای بررسی {n} مورد{} جهت وارد کردن رها کنید
 	Dropped Files	فایل‌های رهاشده
-	Duplicate "{label}"	کلمات کلیدی: {label}
+	Duplicate "{label}"	تکثیر «{label}»
 	Duplicate and Invert Mask	تکثیر و معکوس کردن ماسک
 	Duplicate Component	تکثیر جزء
 	Duplicate Mask	تکثیر ماسک
@@ -1404,12 +1404,12 @@
 	exported files will carry for the selection.	فایل های خروجی گرفته شده برای انتخاب همراه خواهد بود.
 	exported or converted to DNG. It is not applied by default: Lightroom Classic renders ProRAW without it. To see a	خروجی‌گیری و یا تبدیل به DNG. آن را به طور پیش فرض اعمال نمی شود: Lightroom کلاسیک رندر ProRAW بدون آن.
 	exported with).	با این کار خروجی‌گیری می شود).
-	Exported {n} keyword{}	{n} کلمه کلیدی{}
+	Exported {n} keyword{}	{n} کلیدواژه{} خروجی گرفته شد
 	Exported {n} photo{}	{n} عکس{} خروجی گرفته شد
-	Exported {ok} of {total} photo{}	{ok} از {total} عکس{}
-	Exported {} effect preset{}	{} اثر پیش تعیین شده{}
-	Exported {} point curve preset{}	{} نقطه منحنی پیش‌تنظیم شده{}
-	Exported {} preset{}	تولید کننده {} preset{}
+	Exported {ok} of {total} photo{}	از {total} عکس{}، تعداد {ok} مورد خروجی گرفته شد
+	Exported {} effect preset{}	{} پیش‌تنظیم جلوه{} خروجی گرفته شد
+	Exported {} point curve preset{}	{} پیش‌تنظیم منحنی نقطه‌ای{} خروجی گرفته شد
+	Exported {} preset{}	{} پیش‌تنظیم{} خروجی گرفته شد
 	Exporting	در حال صدور
 	Exporting a photo more than 65,535 times as long as it is wide (a one-pixel strip), or opening the Export dialog's	خروجی‌گیری یک عکس بیش از 65,535 بار تا زمانی که آن را گسترده است (یک نوار یک پیکسل) یا باز کردن گفتگو خروجی‌گیری
 	Exporting contact sheet	در حال خروجی‌گیری برگهٔ تصاویر بندانگشتی
@@ -1569,14 +1569,14 @@
 	Focus Point	نقطهٔ فوکوس
 	Focus point	نقطهٔ فوکوس
 	Focus Previous Edit Slider	فوکوس لغزندهٔ قبلی ویرایش
-	Focus {:.0}	فاکس {:.0}
+	Focus {:.0}	فوکوس {:.0}
 	folder browsed every day from the sidebar was forgotten anyway and read again from scratch on the next visit,	پوشه ای که هر روز از نوار جانبی مرور می شود، به هر حال فراموش شده و در بازدید بعدی دوباره خوانده می شود.
 	Folder colour labels	برچسب های رنگی
 	Folder name	نام پوشه
 	Folder name (renamed on disk; its photos follow)	نام پوشه (در دیسک تغییر نام؛ عکس های آن را دنبال کنید)
 	Folder Scan Mode	حالت اسکن فایل
 	folder scans, exports (and the contact sheet PDF), Synchronize Folder, Build / Smart Previews, Lightroom catalog import, Photo Merge, model downloads, the face scan,	اسکن پوشه، خروجی‌گیری (و صفحه تماس PDF)، اسکن پوشه همگام سازی، ساخت / هوشمند پیش نمایش، وارد کردن کاتالوگ Lightroom، عکس ترکیب، مدل دانلود، اسکن صورت،
-	Folder {n}	فاکتور {n}
+	Folder {n}	پوشهٔ {n}
 	Folder “{}” (and its subfolders)	پوشه “{}” (و زیرپوشه های آن)
 	folder's `slideshow-templates` folder, shared by all your libraries.	پوشه `slideshow-templates`، به اشتراک گذاشته شده توسط تمام کتابخانه های شما.
 	folder, fold that folder first (the bottom of an open folder means "inside"). Agents use `album.reorder`	پوشه، ابتدا آن پوشه را جمع کنید (پایین پوشهٔ باز به معنی «داخل» است). عامل‌ها از `album.reorder` استفاده می‌کنند
@@ -1735,7 +1735,7 @@
 	HDR…	HDR…
 	Heal	ترمیم
 	Heal the small, soft dark spots sensor dust leaves on smooth areas	درمان لکه های تاریک کوچک و نرم سنسور برگ های گرد و غبار در مناطق صاف
-	Healed {n} dust spot{}	درمان شده {n} گرد و غبار Spot{}
+	Healed {n} dust spot{}	{n} نقطهٔ گردوغبار{} ترمیم شد
 	HEIC / HEIF photos (iPhone and Mac) open now: the optional `lightcraft-heif` crate (heic-rs, pure Rust) behind	HEIC / HEIF عکس (iPhone و Mac) در حال حاضر باز است: انتخابی `lightcraft-heif` خراش (سخن، خالص Rust) پشت
 	HEIC colours now match libheif to within one code value (they were up to ~10 off): the HEVC stream's own	رنگ های HEIC در حال حاضر با یک مقدار کد (آنها تا ~10 از بین رفته بودند) مطابقت دارند: جریان HEVC خود را
 	Height (px)	ارتفاع (px )
@@ -1771,7 +1771,7 @@
 	History & Activity (Y)	تاریخ و فعالیت (Y)
 	hold (such as a name in brackets), which it leaves out so the file always reads back.	نگه داشتن (مانند یک نام در برکت ها) که آن را ترک می کند به طوری که فایل همیشه خوانده می شود.
 	Hold View Until Refreshed	حفظ نما تا تازه‌سازی
-	Hold {key} to undock	{key} را در نظر بگیرید
+	Hold {key} to undock	برای جدا کردن پنل، {key} را نگه دارید
 	Horizontal inset (% of short edge)	حشرات افقی (% از لبه کوتاه)
 	Horizontal oval	بیضی افقی
 	Horizontal text	متن افقی
@@ -1803,7 +1803,7 @@
 	Image on White	تصویر در سفید
 	immutable, and HOSTING.md describes the actual build.	غیر قابل تغییر است و HOSTING.md ساختار واقعی را توصیف می کند.
 	Import as new	وارد کردن جدید
-	Import cancelled · {} photo{} added	وارد کردن لغو · {} photo{} اضافه شده
+	Import cancelled · {} photo{} added	وارد کردن لغو شد · {} عکس{} اضافه شد
 	Import Date	وارد کردن تاریخ
 	Import dropped files without review	وارد کردن فایل های گمشده بدون بررسی
 	Import failed: {e}	وارد کردن شکست خورده: {e}
@@ -1819,7 +1819,7 @@
 	import only the raws and leave the JPEGs beside them (issue #344).	وارد کردن فقط ریشه ها و ترک JPEG ها در کنار آنها (مشکل #344).
 	Import Photos	وارد کردن عکس‌ها
 	Import photos to get started	عکس ها را برای شروع وارد کنید
-	Import photos with File → Import Photos… ({}), or drop them here	وارد کردن عکس ها با فایل ها → وارد کردن عکس ها... ({}) یا آنها را در اینجا دانلود کنید
+	Import photos with File → Import Photos… ({}), or drop them here	عکس‌ها را با فایل ← وارد کردن عکس‌ها… ({}) وارد کنید یا اینجا رها کنید
 	Import photos with File → Import Photos…, or drop them here	عکس ها را با فایل وارد کنید، عکس ها را وارد کنید یا آن ها را در اینجا بگذارید.
 	Import Photos…	وارد کردن عکس‌ها…
 	Import Point Curve Presets	وارد کردن پیش‌تنظیم‌های منحنی نقطه‌ای
@@ -1851,9 +1851,9 @@
 	imported pick it up when re-rendered.	وارد کردن آن را پس از بازگرداندن.
 	Imported {e} mask effect{} (Masking → Effect)	وارد کردن {e} اثر ماسک{} (آثار ماسک → اثر)
 	Imported {name}	{name} وارد کردنی
-	Imported {n} point curve preset{}	وارد کردن {n} نقطه منحنی پیش‌تنظیم{}
-	Imported {n} preset{}	وارد کردن {n} preset{}
-	Imported {n} preset{}, {f} file{} not readable	وارد کردن {n} preset{}، {f} فایل{} قابل خواندن نیست
+	Imported {n} point curve preset{}	{n} پیش‌تنظیم منحنی نقطه‌ای{} وارد شد
+	Imported {n} preset{}	{n} پیش‌تنظیم{} وارد شد
+	Imported {n} preset{}, {f} file{} not readable	{n} پیش‌تنظیم{} وارد شد؛ {f} فایل{} خواندنی نیست
 	Imported {profiles} profile{} (Profile browser → their groups)	وارد کردن {profiles} نمایه{} (برنامه مرورگر نمایه → گروه های آنها)
 	Imported {} photo{}	{} عکس{} وارد شد
 	Importing	وارد کردن
@@ -1874,7 +1874,7 @@
 	In dialogs, the confirm button is on the right with Cancel to its left, and filled with the accent when it makes or	در گفتگوها، دکمه تأیید در سمت راست با لغو در سمت چپ قرار دارد و هنگامی که آن را انجام می دهد یا
 	In Focus	در فوکوس
 	In library	در کتابخانه
-	In line for AI Denoise ({ahead} ahead)…	در خط برای AI نویززدایی ({ahead} به جلو)…
+	In line for AI Denoise ({ahead} ahead)…	در صف نویززدایی با هوش مصنوعی ({ahead} مورد جلوتر)…
 	In memory — nothing is saved	در حافظه، چیزی ذخیره نمی‌شود
 	In Photo Grid and Square Grid: expand or collapse the stack	در Photo Grid و Square Grid: گسترش یا فروپاشی چوب
 	In Photo Grid and Square Grid: Flag as Pick and advance	در شبکه عکس و شبکه میدان: پرچم به عنوان انتخاب و پیشرفت
@@ -1915,7 +1915,7 @@
 	Info Overlay: Exposure	پوشش اطلاعات: نوردهی
 	Info Overlay: File	پوشش اطلاعات: فایل
 	Insert at the cursor	وارد کردن در کورسور
-	Insert at the cursor (also written {})	وارد شده در محفظه (همچنین نوشته شده {})
+	Insert at the cursor (also written {})	درج در مکان‌نما (به صورت {} نیز نوشته می‌شود)
 	Insert photo information	معرفی اطلاعات عکس
 	Insert turns on photo tags. Tags appear in the image even when metadata is removed. Missing values are blank.	برچسب ها در تصویر ظاهر می شوند حتی زمانی که متادیت حذف می شود.
 	Insert variable	وارد کردن متغیر
@@ -1924,7 +1924,7 @@
 	inside Pictures, so every thumbnail (one for each photo, size and state of its edits) was listed as a photo.	در داخل تصاویر، بنابراین هر تکه (یک برای هر عکس، اندازه و وضعیت ویرایش های آن) به عنوان یک عکس ذکر شده است.
 	inside the view. A plain mouse wheel over a zoomed photo pans it too.	یک چرخ موش مسطح بر روی یک عکس زوم شده نیز آن را قرار می دهد.
 	Inside This Keyword, Purge Unused Keywords.	در داخل این کلمه کلیدی، کلمات کلیدی استفاده نشده را پاک کنید.
-	Inside: {names}	برچسب ها: {names}
+	Inside: {names}	داخل: {names}
 	Inspect Defringe Model	بررسی مدل حذف حاشیهٔ رنگی
 	Inspect Denoise Model	بررسی مدل نویززدایی
 	Inspect Face Model File	بررسی فایل مدل تشخیص چهره
@@ -2048,9 +2048,9 @@
 	Keywords you add appear here; ⌥1–⌥9 apply them.	کلمات کلیدی که اضافه می کنید در اینجا ظاهر می شوند؛ 1–9 آنها را اعمال می کند.
 	keywords, dates, people and counts; a keyword leaves the folders, the dates and the counts as they are. With both	کلمات کلیدی، تاریخ ها، مردم و اعداد؛ یک کلمه کلیدی پوشه ها، تاریخ ها و اعداد را همانطور که هستند ترک می کند.
 	Keywords, separated by commas	کلیدواژه‌ها، جداشده با ویرگول
-	L {l:.0}  a {a:.0}  b {b:.0}	L {l:.0} یک {a:.0} ب {b:.0}
+	L {l:.0}  a {a:.0}  b {b:.0}	L {l:.0}  a {a:.0}  b {b:.0}
 	Label Set	برچسب ها Set
-	Label Set: {name}	برچسب ها: {name}
+	Label Set: {name}	مجموعهٔ برچسب‌ها: {name}
 	labels 6–9, P / U and the rest did nothing, because macOS only passes ⌘ / ⌃ combinations and function keys	برچسب ها 6-9، P / U و بقیه هیچ کاری انجام نداده اند، زیرا macOS فقط از طریق ترکیبات  /  و کلیدهای عملکردی عبور می کند.
 	land in `ui.json` (where they replaced the saved settings), and the GPU crash sentinel no longer creates the	زمین در `ui.json` (جایی که آنها تنظیمات ذخیره شده را جایگزین کردند) و محدوده تصادف GPU دیگر ایجاد نمی کند
 	Landscape (wide)	محدوده ( گسترده )
@@ -2206,7 +2206,7 @@
 	Load Tracklog	بارگیری گزارش مسیر
 	Load Tracklog…	بارگیری گزارش مسیر…
 	Loading preview…	پیش نمایش بارگذاری…
-	Loading tracklog {name}	برچسب های ارشیو: {name}
+	Loading tracklog {name}	در حال بارگیری گزارش مسیر {name}
 	Local	محلی
 	Local folders	محلی ها
 	Local folders select a photo	پوشه های محلی یک عکس را انتخاب کنید
@@ -2227,7 +2227,7 @@
 	Lock Markers	قفل نشانگرها
 	Lock On AF	فوکوس خودکار قفل‌شونده
 	Locked photo unavailable	عکاسی غیر قابل دسترس
-	Locked photo · {}	عکاسی : {}
+	Locked photo · {}	عکس قفل‌شده · {}
 	Logarithmic	لگاریتمی
 	Long Edge	لبهٔ بلند
 	Long-running tasks show in one place, top left under the top bar, as in Lightroom Classic (issue #345): imports and	وظایف طولانی مدت در یک مکان، سمت چپ بالا زیر نوار بالا، همانطور که در Lightroom کلاسیک (مشکل #345): وارد کردن و
@@ -2274,7 +2274,7 @@
 	Make the denoised picture of the photos I am looking at	عکس های ناشناخته ای از عکس هایی که نگاه می کنم
 	makes AI Denoise available	آریا را در دسترس قرار می دهد
 	makes it inside that folder (`dialog.newAlbum`, `dialog.newFolder`, `dialog.smartAlbum`, `dialog.newSmartAlbum` take `parent`).	این کار را در داخل آن پوشه انجام می دهد (`dialog.newAlbum`، `dialog.newFolder`، `dialog.smartAlbum` و `dialog.newSmartAlbum` از `parent` استفاده می کنند).
-	Making the denoised picture… {}%	ساختن تصویر ناشناخته... {}%
+	Making the denoised picture… {}%	در حال ساخت تصویر نویززدایی‌شده… {}٪
 	Manage Effect Presets…	مدیریت پیش‌تنظیم‌های جلوه…
 	Manage Presets…	مدیریت پیش‌تنظیم‌ها…
 	Managed by Printer (Adobe RGB)	مدیریت شده توسط چاپگر (Adobe RGB)
@@ -2320,7 +2320,7 @@
 	Masks keep their sliders. Export presets first to keep a copy.	ماسک ها اسلاید های خود را نگه می دارند.اول از همه برای نگه داشتن یک کپی، اسلاید های خروجی‌گیری را نگه می دارد.
 	Match	تطبیق
 	Match Total Exposures	همسان‌سازی نوردهی کلی
-	Matches: {}	بازی : {}
+	Matches: {}	نتایج: {}
 	matrix	ماتریس
 	Matrix/TRC	ماتریکس / TRC
 	Matte Soft	متی نرم
@@ -2328,7 +2328,7 @@
 	Max zoom is a whole number from 0 to 24	حداکثر زوم یک عدد کل از 0 تا 24 است.
 	means no (it used to count as yes), and a value that is neither yes nor no is refused.	یعنی نه (به طور معمول به عنوان بله محاسبه می شود) و یک ارزش که نه بله است و نه رد می شود.
 	Measure Selection as a Roll	اندازه‌گیری انتخاب به‌عنوان حلقهٔ فیلم
-	Measured {count} frame{} as a roll.	اندازه گیری {count} frame{} به عنوان یک رول.
+	Measured {count} frame{} as a roll.	{count} فریم{} به‌عنوان یک حلقهٔ فیلم اندازه‌گیری شد.
 	Measured {count} frame{} as a roll. {skipped} could not be measured.	{count} فریم{} به‌عنوان یک حلقهٔ فیلم اندازه‌گیری شد. اندازه‌گیری {skipped} مورد ممکن نبود.
 	measured. Thumbnails are redrawn when the library next shows them.	تومانیل ها هنگامی که کتابخانه بعدی آنها را نشان می دهد، قرمز می شوند.
 	Measuring the roll	در حال اندازه‌گیری حلقهٔ فیلم
@@ -2364,7 +2364,7 @@
 	Merging	در حال ادغام
 	Merging uses about a quarter less memory: three 67 MP raws need 3.8 GB instead of 4.8 GB.	Merging از حدود یک چهارم حافظه کمتری استفاده می کند: سه رادیو 67 مگاپیکسلی به جای 4.8 گیگابایت به 3.8 گیگابیت نیاز دارند.
 	Merging…	در حال ادغام…
-	Merging… {stage} {:.0}%	دانلود نرم افزار {stage} {:.0}%
+	Merging… {stage} {:.0}%	در حال ادغام… {stage} {:.0}٪
 	message box that names the log file, instead of quitting without a trace (issue #260).	جعبه پیام که نام فایل سوابق، به جای ترک بدون ردیابی (مشکل #260).
 	message, and the original is left byte for byte. Ordinary earlier exports are still overwritten when asked.	پیام، و اصلی باقی می ماند بایت برای بایت. معمولی خروجی‌گیری قبلی هنوز هم بیش از حد نوشته شده در هنگام درخواست.
 	Meta's terms, not LightCraft's. Downloading it means accepting them.	اصطلاحات متا، نه LightCraft. دانلود آن به معنی پذیرش آنها است.
@@ -2388,7 +2388,7 @@
 	Missing {field}	از دست رفته {field}
 	missing. And a share that drops after the scan has listed a folder no longer turns that folder's photos into	و یک سهم که پس از اسکن یک پوشه را فهرست کرده است، از بین می رود و دیگر عکس های پوشه را به آن تبدیل نمی کند.
 	Misty Morning	صبح مه‌آلود
-	MIT OR Apache-2.0. Fonts: {} (OFL). Icons: original.	MIT OR Apache-2.0. فونت ها: {} (OFL).
+	MIT OR Apache-2.0. Fonts: {} (OFL). Icons: original.	MIT یا Apache-2.0. قلم‌ها: {} (OFL). آیکون‌ها: اثر اصلی.
 	Mixed	متفاوت
 	Mixer	میکسر
 	mm	میلی‌متر
@@ -2452,15 +2452,15 @@
 	Move {name} up	حرکت {name} به بالا
 	Move {n} file{} to “{}”	انتقال فایل {n}{} به “{}”
 	Move {n} file{} to “{}”?	انتقال فایل {n}{} به “{}”؟
-	Move {what} to Recently Deleted?	آیا {what} را به حذف اخیر منتقل می کند؟
+	Move {what} to Recently Deleted?	{what} به تازه حذف‌شده‌ها منتقل شود؟
 	Move: the files are moved to the folder below; each original (and its XMP sidecar) is removed from the source only after its copy is verified. Duplicates and files that fail stay where they are.	حرکت: فایل ها به پوشه زیر منتقل می شوند؛ هر اصلی (و صفحه ی XMP) تنها پس از تایید کپی آن از منبع حذف می شود.
 	moved from ΔE00 7.6 to 5.2 against Lightroom's.	حرکت از ΔE00 7.6 به 5.2 در برابر Lightroom.
 	Moved {name} to {folder}	انتقال {name} به {folder}
 	Moved {n} file{} to “{}”. Edit → Undo moves them back.	{n} فایل{} به «{}» منتقل شد. ویرایش ← واگرد آن‌ها را برمی‌گرداند.
-	Moved {} photo(s)	عکس های متحرک {}
+	Moved {} photo(s)	{} عکس منتقل شد
 	Moved “{name}” into “{folder}”	تبدیل “{name}” به “{folder}”
 	Moved “{name}” to the top level	حرکت “{name}” به سطح بالا
-	Moved; {} photo(s) relinked	حرکت؛ {} عکس(ها) ریلینک
+	Moved; {} photo(s) relinked	منتقل شد؛ {} عکس دوباره پیوند داده شد
 	Moves every photo imported from this disk to Recently Deleted; no file is touched	حرکت هر عکس وارد شده از این دیسک به حذف اخیر؛ هیچ فایل لمس نمی شود
 	Moves the files and their XMP sidecars into this folder; never overwrites	انتقال فایل ها و صفحات XMP آنها به این پوشه؛ هرگز بیش از حد
 	Moves the photos imported from this folder to Recently Deleted; no file is touched	عکس های وارد شده از این پوشه را به حذف اخیر منتقل می کند؛ هیچ فایل لمس نمی شود
@@ -2638,7 +2638,7 @@
 	none	هیچکدام
 	none  ({album}, {date}, {hour})	هیچ‌کدام ({album}، {date}، {hour})
 	none (CPU rendering)	هیچ‌کدام (رندر با CPU)
-	none (CPU rendering): {why}	هیچ (CPU ردیابی): {why}
+	none (CPU rendering): {why}	هیچ‌کدام (رندر با CPU): {why}
 	None (the display is treated as sRGB)	هیچ (تصویر به عنوان sRGB در نظر گرفته می شود)
 	none of	هیچ یک از
 	None yet: save the current settings as a template below.	هنوز: تنظیمات فعلی را به عنوان یک قالب زیر ذخیره کنید.
@@ -3199,7 +3199,7 @@
 	Removed {what} from {name}	حذف {what} از {name}
 	Removed “{name}” from {n} photos. Edit → Undo puts it back.	حذف “{name}” از عکس های {n}. ویرایش → Undo آن را به عقب می اندازد.
 	Removes colour fringes of every hue (purple, blue, green) with the installed defringe model, leaving real colours alone. The correction is made once in the background and kept; switching it off and on, or changing Amount, is instant.	رنگ های رنگی را از هر چوب (کلاه قرمز، آبی، سبز) با مدل دفرینگ نصب شده حذف می کند، رنگ های واقعی را تنها می گذارد. اصلاح یک بار در پس زمینه انجام می شود و نگهداری می شود؛ تغییر آن و بر روی، یا تغییر مقدار، بلافاصله است.
-	Removing fringes… {pct}%	دانلود نرم افزار {pct}%
+	Removing fringes… {pct}%	در حال حذف حاشیه‌های رنگی… {pct}٪
 	Rename Album	تغییر نام آلبوم
 	Rename Component	تغییر نام جزء
 	Rename Folder	نام مجلد
@@ -3232,7 +3232,7 @@
 	Render behind image	رندر پشت تصویر
 	render with Clarity, Dehaze, Texture or Highlights / Shadows on: their blurs are held to the picture's size.	رندر با روشنایی، مه‌زدایی، متن یا برجسته ها / سایه ها بر روی: بلوز آنها به اندازه تصویر نگه داشته می شود.
 	Rendering	رندرینگ
-	Rendering on the CPU: {why}	دانلود بازی CPU: {why}
+	Rendering on the CPU: {why}	رندر با CPU: ‏{why}
 	Rendering…	در حال نمایش…
 	renders a screen as a PNG.	یک صفحه نمایش را به عنوان PNG باز می گرداند.
 	renders and screenshots are still written to a temp file and renamed into place, but no longer forced to disk	رندرها و عکس های صفحه نمایش هنوز هم به یک فایل تام نوشته شده و به جای آن تغییر نام داده می شود، اما دیگر مجبور به دیسک نیست.
@@ -3624,7 +3624,7 @@
 	Skin tone range	رنگ تن پوست
 	Skin tones of every complexion fall along this line	رنگ های پوست هر پیچیده در این خط می افتد
 	Skip	ردکردن
-	Skipped {problem}	دانلود نرم افزار {problem}
+	Skipped {problem}	{problem} رد شد
 	Skipped: files already in the library elsewhere	بایگانی برچسب ها: فایل های موجود در کتابخانه
 	Skipped: files that can't be read	بایگانی برچسب ها: فایل هایی که نمی توانند بخوانند
 	Sky	آسمان
@@ -3920,7 +3920,7 @@
 	the list of every keyword is one click away however many keywords the selected photos have. What is folded is	لیست هر کلمه کلیدی یک کلیک است هر چند تعداد کلمات کلیدی که عکس های انتخاب شده دارند.
 	the Local folder tree and Auto Import read the disk on worker threads too. The import progress window has Cancel.	درخت پوشه محلی و وارد کردن خودکار همچنین دیسک را بر روی خطوط کارگر می خواند.
 	the loupe (issue #960). Their radii are now set in the original photo's pixels, so a thumbnail, the fitted loupe	رادی آنها در حال حاضر در پیکسل های عکس اصلی قرار داده شده است، بنابراین یک تکه کوچک، لابی مجهز
-	The loupe says "Rendering…" at the bottom of the photo when what it shows isn't the finished photo yet: the	این قورباغه می گوید «نمایش ...» در پایین عکس زمانی که آنچه نشان می دهد هنوز عکس نهایی است:
+	The loupe says "Rendering…" at the bottom of the photo when what it shows isn't the finished photo yet: the	وقتی تصویر نمای ذره‌بینی هنوز عکس نهایی نیست، «در حال رندر…» در پایین عکس نمایش داده می‌شود:
 	The Map view's Location Filter hides this photo. Set it to None to see it.	فیلتر موقعیت در نمایش نقشه این عکس را پنهان می کند.این عکس را به هیچ کس تنظیم کنید تا آن را ببینید.
 	The model is kept on this computer only. LightCraft never uploads or shares it.	این مدل تنها در این کامپیوتر نگهداری می شود.LightCraft هرگز آن را بارگذاری یا به اشتراک نمی گذارد.
 	the My Photos title to bring one back, or choose Reset Sidebar Sections. The arrangement is remembered.	عنوان عکس های من را برای بازگرداندن یک، یا انتخاب کنید بخش های ردیابی صفحه.
@@ -4093,7 +4093,7 @@
 	Top bar	نوار بالا
 	Top Level	سطح بالا
 	town in City, sometimes another municipality (issue #2242). The Fill Location tooltip and the command help now say so,	شهر در شهر، گاهی اوقات شهرداری دیگر (مشکل #2242) راهنمای ابزار محل پر کردن و دستورالعمل کمک می کند در حال حاضر این را بگویید،
-	Track {n}	دانلود بازی {n}
+	Track {n}	مسیر {n}
 	Tracklog	گزارش مسیر
 	Trackpads: pinch to zoom around the pointer and scroll with two fingers to pan the photo; panning keeps the photo	ردیف ها: پینچ برای زوم در اطراف شاخص و چرخش با دو انگشت برای پین عکس؛ پینچ نگه داشتن عکس
 	Trained on: {provenance}	آموزش در: {provenance}

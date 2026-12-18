@@ -32,6 +32,7 @@
 	+LOC	+LOC
 	, Expires:	، انقضا:
 	, Expires: 	، انقضا: 
+	-45°	۴۵- درجه
 	1 difference found	۱ تفاوت پیدا شد
 	1 file done	۱ فایل انجام شد
 	1 file needs attention	۱ فایل نیاز به توجه دارد
@@ -44,11 +45,16 @@
 	1 page selected	۱ صفحه انتخاب شد
 	1 page selected.	۱ صفحه انتخاب شده است.
 	1 page was scanned.	۱ صفحه اسکن شد.
+	100% (opaque)	۱۰۰٪ (مات)
 	180 degrees	۱۸۰ درجه
+	25%	۲۵٪
 	3D model	مدل سه‌بعدی
 	3D model canvas	بوم مدل سه‌بعدی
 	3D models on this page	مدل‌های سه‌بعدی این صفحه
 	4 x 6 in label (101.6 x 152.4 mm)	برچسب 4 x 6 in (101.6 x 152.4 mm)
+	45°	۴۵ درجه
+	50%	۵۰٪
+	75%	۷۵٪
 	9 digit, A letter, O letter or digit, X any character	۹: رقم؛ A: حرف؛ O: حرف یا رقم؛ X: هر نویسه
 	; 1 image downsampled	؛ وضوح ۱ تصویر کاهش یافت
 	; 1 page already had text	؛ ۱ صفحه از قبل متن داشت
@@ -79,6 +85,7 @@
 	A button	یک دکمه
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	یک برنامه PDF متن باز و clean-room نوشته‌شده با Rust. MIT OR Apache-2.0.
 	A CMap maps a character code to a CID above 65535	یک CMap کد نویسه را به CID بزرگ‌تر از ۶۵۵۳۵ نگاشت می‌کند
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	محاسبهٔ یک رنگ ممکن نشد، پس بخشی از صفحه با رنگ جایگزین ترسیم می‌شود
 	A colour image is drawn at {} ppi	تصویری رنگی با وضوح {} پیکسل در اینچ ترسیم شده است
 	A colour on this page couldn't be computed and is shown in a fallback colour.	یک رنگ در این صفحه محاسبه نشد و با رنگ جایگزین نمایش داده می‌شود.
 	A colour operator's operands don't match its colour space	عملوندهای یک عملگر رنگ با فضای رنگ آن مطابقت ندارند
@@ -92,11 +99,13 @@
 	A diagonal CONFIDENTIAL watermark on every page.	یک واترمارک مورب CONFIDENTIAL روی هر صفحه.
 	a document must keep at least one page	یک سند باید حداقل یک صفحه را حفظ کند
 	A document needs at least one page: copy instead	یک سند به حداقل یک صفحه نیاز دارد: در عوض رونوشت بگیرید
+	A document script couldn't run: {detail}	اجرای اسکریپت سند ممکن نشد: {detail}
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.	مهر زمانی سند کل فایل را پوشش می‌دهد و امضای کسی نیست، بنابراین جداگانه حذف نمی‌شود.
 	a field named {name} already exists	فیلدی با نام {name} از قبل وجود دارد
 	A folder is asked for when a multiple-file run starts	هنگام آغاز اجرای چندفایلی، پوشه درخواست می‌شود
 	A font isn't embedded	قلمی جا‌سازی نشده است
 	A form field has additional actions	یک فیلد فرم کنش‌های افزودنی دارد
+	A form field has text that can't be kept yet.	فیلد فرمی متنی دارد که هنوز قابل‌حفظ نیست.
 	A form XObject is a transparency group	یک XObject فرم، گروه شفافیت است
 	A form XObject refers to a page of another file (reference XObject)	یک XObject فرم به صفحه‌ای از فایل دیگر ارجاع می‌دهد (XObject ارجاعی)
 	A form XObject with marked content (MCIDs) is drawn {n} times	یک XObject فرم با محتوای نشانه‌گذاری‌شده (MCIDها) {n} بار ترسیم شده است
@@ -122,6 +131,7 @@
 	A link or special file, which isn't followed	پیوند یا فایل ویژه که دنبال نمی‌شود
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	مدل محلی هم‌سطح مدل‌های ابری پیشرو نیست: ممکن است اشتباه کند و تولید پاسخ بلند با پردازنده زمان می‌برد. مطالب حساس را بررسی کنید و پیش از دانلود، اندازهٔ مدل را با توان این دستگاه بسنجید.
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	نشان یا نام در سمت چپ زبانه‌ها، جایی که معمولاً نوار عنوان آن را نمایش می‌دهد: نشان PdfCraft یا شرکت شما.
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	مقیاس مطابق، جز جایی که مقداری روی گام گرد کردن می‌افتد یکسان خوانده می‌شود؛ آنجا ممکن است یک گام اختلاف نمایش دهد.
 	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	رنگ‌های یک سایه‌زنی مش میان گوشه‌ها چنان تند تغییر می‌کنند که تبدیل دقیق به CMYK ممکن نیست
 	A name is longer than 127 bytes	طول یک نام بیش از ۱۲۷ بایت است
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	تعداد صفحه، تغذیه‌کننده را پس از همان تعداد برگ متوقف می‌کند. لغو، انتقال را زودتر پایان می‌دهد؛ صفحه‌های دریافت‌شده در سند می‌مانند.
@@ -136,8 +146,13 @@
 	A PNG or SVG file. It is read from this place each time PdfCraft starts.	فایل PNG یا SVG. با هر بار آغاز PdfCraft از این مسیر خوانده می‌شود.
 	A PrinterMark annotation overlaps the TrimBox or ArtBox	یک یادداشت PrinterMark با TrimBox یا ArtBox هم‌پوشانی دارد
 	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	یک عدد حقیقی بیرون بازهٔ ±۳٫۴۰۳ × ۱۰³⁸ است، یا ناصفر و درون بازهٔ ±۱٫۱۷۵ × ۱۰⁻³⁸ است
+	A run numbers at most {n} files.	هر اجرا حداکثر {n} پرونده را شماره‌گذاری می‌کند.
 	A script	یک اسکریپت
 	A script edited here can be at most 256 KiB long; that change wasn't made.	طول اسکریپت ویرایش‌شده در اینجا حداکثر ۲۵۶ کیبی‌بایت است؛ تغییر اعمال نشد.
+	A script in this document failed.	اسکریپتی در این سند شکست خورد.
+	A script in this document failed: {error}	اسکریپتی در این سند شکست خورد: {error}
+	A script in this form failed.	اسکریپتی در این فرم شکست خورد.
+	A script in this form failed: {error}	اسکریپتی در این فرم شکست خورد: {error}
 	a second {} in its table	دومین {} در جدول آن
 	A selected field has no widget on any page, so the fields can't be edited together.	یک فیلد انتخاب‌شده در هیچ صفحه ای ویجت ندارد، بنابراین فیلد‌ها را نمی‌توان با هم ویرایش کرد.
 	A setting isn't valid	یکی از تنظیمات معتبر نیست
@@ -156,6 +171,7 @@
 	a table has 1 to {max} columns	یک جدول از ۱ تا {max} ستون دارد
 	a table has 1 to {max} rows	یک جدول از ۱ تا {max} سطر دارد
 	A table that runs across pages stays together; the pages follow one another down the sheet.	جدولی که در چند صفحه ادامه دارد، یکپارچه می‌ماند؛ صفحه‌ها در امتداد برگ زیر هم قرار می‌گیرند.
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	قلم Type 3 عرض ندارد، پس گلیف‌هایش با رویه‌های خود فاصله‌گذاری می‌شوند
 	A {} action isn't allowed	اقدام {} مجاز نیست
 	A {} annotation has additional actions	یادداشت {} اقدام‌های اضافی دارد
 	A {} annotation has no appearance stream	یادداشت {} جریان ظاهری ندارد
@@ -180,11 +196,14 @@
 	Accessibility permission flag	پرچم مجوز دسترس‌پذیری
 	Accessibility permission flag is set	پرچم مجوز دسترس‌پذیری تنظیم شده است
 	Accessibility Report	گزارش دسترس‌پذیری
+	Accessibility results	نتایج دسترس‌پذیری
 	Acres	ایکر
 	Acrobat 3.0 and later (40-bit RC4)	Acrobat 3.0 و بعد از آن (RC4 ۴۰-بیتی)
 	Acrobat 5.0 and later (128-bit RC4)	Acrobat 5.0 و بعد از آن (RC4 ۱۲۸-بیتی)
 	Acrobat 7.0 and later (128-bit AES)	Acrobat 7.0 و بعد از آن (AES ۱۲۸-بیتی)
 	Acrobat X and later (256-bit AES)	Acrobat X و بعد از آن (AES ۲۵۶-بیتی)
+	Action	کنش
+	Action name	نام کنش
 	Action name:	نام کنش:
 	Action Wizard	جادوگر کنش
 	Action Wizard…	جادوگر اقدام…
@@ -223,6 +242,7 @@
 	Add at least two files	دستکم دو فایل بی‌فزایید
 	Add background	افزودن پس‌زمینه
 	Add background…	افزودن پس‌زمینه…
+	Add Bates Numbering to Files	افزودن شماره‌گذاری بیتس به پرونده‌ها
 	Add Bates numbering…	افزودن شماره‌گذاری Bates…
 	Add bookmark	افزودن نشانک
 	Add boundary point	افزودن نقطهٔ مرزی
@@ -278,11 +298,14 @@
 	Add Step	افزودن گام
 	Add sticky note	افزودن یادداشت چسبان
 	Add strikethrough	افزودن خط خوردگی
+	Add tab to group	افزودن زبانه به گروه
+	Add tab to new group	افزودن زبانه به گروه جدید
 	Add text	افزودن متن
 	Add text box	افزودن جعبه متن
 	Add text field table	افزودن جدول فیلد‌های متنی
 	Add the choices people pick from.	گزینه‌هایی که افراد از میانشان انتخاب می‌کنند را بی‌فزایید.
 	Add the files to combine	فایل‌هایی را که می‌خواهید ترکیب کنید بی‌فزایید
+	Add the files to number.	پرونده‌های موردنظر برای شماره‌گذاری را اضافه کنید.
 	Add the PDFs to combine	PDFهایی را که می‌خواهید ادغام کنید اضافه کنید
 	Add the steps this action runs, in order.	گام‌هایی را که این کنش به ترتیب اجرا می‌کند اضافه کنید.
 	Add to dictionary	افزودن به واژه‌نامه
@@ -298,6 +321,7 @@
 	Added 1 comment	۱ یادداشت افزوده شد
 	Added more than once	بیش از یک بار افزوده شده
 	Added text	متن افزوده‌شده
+	Added text frame	قاب متن اضافه شد
 	Added the first {n} files in {folder}	نخستین {n} فایل در {folder} افزوده شد
 	Added the first {n} PDFs in {folder}	نخستین {n} PDF در {folder} افزوده شد
 	Added {n} comments	{n} یادداشت افزوده شد
@@ -314,6 +338,7 @@
 	Advanced unit formats	قالب‌های پیشرفتهٔ واحد
 	Advanced…	پیشرفته…
 	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.	پس از «امضا»، کد OTT برنامهٔ mSzafir را در پنجرهٔ CloudSigner وارد و امضا را در برنامه تأیید کنید. با فعال‌بودن کد OTT پایدار CloudSigner، کد فقط هر چند دقیقه یک‌بار درخواست می‌شود.
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	عامل‌ها از طریق pdfcraft-cli mcp به پنجرهٔ باز در درگاه کنترل دسترسی دارند (۰: هر درگاه آزاد).
 	AI Assistant	دستیار هوش مصنوعی
 	AI assistant	دستیار هوش مصنوعی
 	AI chat isn't available in the web build; use the desktop app or CLI.	گفت‌وگوی هوش مصنوعی در نسخهٔ وب موجود نیست؛ از برنامهٔ رومیزی یا خط فرمان استفاده کنید.
@@ -373,10 +398,12 @@
 	An image has alternates or OPI information	یک تصویر جانشین‌ها یا اطلاعات OPI دارد
 	An image or form has OPI information	یک تصویر یا فرم دارای اطلاعات OPI است
 	An image uses {} colour	یک تصویر از رنگ {} استفاده می‌کند
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	جدول رنگ تصویر نامعتبر است، پس شاید نادرست ترسیم شود یا اصلاً ترسیم نشود
 	An indexed colour space's table is too short to convert	جدول یک فضای رنگ نمایه‌ای برای تبدیل بیش از حد کوتاه است
 	An inline image uses {} colour	یک تصویر درون‌خطی از رنگ {} استفاده می‌کند
 	An integer is outside the 32-bit range	یک عدد صحیح بیرون بازهٔ ۳۲ بیتی است
 	An object has additional actions (/AA)	یک شیء دارای کنش‌های اضافی (/AA) است
+	an older header and footer (replaced with all others on those pages)	سرصفحه و پابرگ قدیمی‌تر (همراه بقیه در آن صفحه‌ها جایگزین می‌شود)
 	An open-source PDF workbench — local, private, and scriptable.	یک میزکار PDF متن باز — محلی، خصوصی و قابل اسکریپت‌نویسی.
 	An optional content configuration has an AS entry	یک پیکربندی محتوای اختیاری دارای ورودی AS است
 	and {n} more	و {n} مورد دیگر
@@ -387,6 +414,7 @@
 	Annotations, form fill-in, and digital signatures	حاشیه‌نویسی‌ها، پُرکردن فرم و امضا‌های دیجیتال
 	Another file dialog is still open. Finish with it first.	یک پنجرهٔ گفتوگوی فایل دیگر هنوز باز است. ابتدا آن را تمام کنید.
 	Another link request is awaiting your permission. Respond to it, then try opening the document again.	درخواست پیوند دیگری در انتظار اجازهٔ شماست. به آن پاسخ دهید، سپس دوباره سند را باز کنید.
+	Answer	پاسخ
 	Any except extracting pages	هر چیزی بهجز استخراج صفحه‌ها
 	Anyone opening the document will need this password. It's applied when you save.	هر کسی که سند را باز کند به این گذرواژه نیاز دارد. هنگام ذخیره اعمال می‌شود.
 	API key:	کلید API:
@@ -414,6 +442,8 @@
 calendar date	April	آوریل
 	Arbitrary Mask	ماسک دلبخواه
 	Archive documents	بایگانی اسناد
+	Are you Sure you want to delete these {n} pages?	مطمئنید می‌خواهید این {n} صفحه را حذف کنید؟
+	Are you Sure you want to delete this page?	مطمئنید می‌خواهید این صفحه را حذف کنید؟
 	Area	مساحت
 	Area unit	واحد مساحت
 	Area units	واحدهای مساحت
@@ -421,6 +451,7 @@ calendar date	April	آوریل
 	Arrange image	چیدمان تصویر
 	Arrow	پیکان
 	ArtCraft website	وبسایت ArtCraft
+	Artwork	طرح
 	As declared in the PDF	مطابق تعریف در PDF
 	Ask	پرسیدن
 	Ask about this document	پرسش درباره این سند
@@ -441,6 +472,7 @@ calendar date	April	آوریل
 	At least one signature has problems.	حداقل یک امضا مشکل دارد.
 	At least one signature is invalid.	حداقل یک امضا نامعتبر است.
 	At most	حداکثر
+	At most (MB)	حداکثر (مگابایت)
 	At the current {ppi} ppi this line should measure {length} {unit}.	با وضوح کنونی {ppi} پیکسل در اینچ، این خط باید {length} {unit} باشد.
 	Atelier	کارگاه
 	Attach a file	پیوست کردن فایل
@@ -498,6 +530,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Before each selected page (select pages in Organize)	پیش از هر صفحه انتخاب‌شده (صفحه‌ها را در سازمان‌دهی انتخاب کنید)
 	Before the number	پیش از عدد
 	Behind text and images	پشت متن و تصاویر
+	Beside each original	کنار هر اصل
 	Best for: a step up in quality, still light	مناسب برای: کیفیت بالاتر، همچنان سبک
 	Best for: balanced everyday and technical work	مناسب برای: کار روزمره و فنی متعادل
 	Best for: everyday help on the lightest machines	مناسب برای: کمک روزمره روی ضعیف‌ترین دستگاه‌ها
@@ -518,8 +551,10 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Bleed marks	علامت‌های لبهٔ اضافهٔ برش
 	Blend with page content	ترکیب با محتوای صفحه
 	bold	پررنگ
+	Bold is determined by the selected document font	پررنگی با قلم انتخاب‌شدهٔ سند تعیین می‌شود
 	Booklet	دفترچه
 	Booklet subset:	زیرمجموعه دفترچه:
+	Bookmark	نشانک
 	Bookmark options	گزینه‌های نشانک
 	Bookmarks	نشانک‌ها
 	Bookmarks are present in large documents	نشانک‌ها در اسناد بزرگ وجود دارند
@@ -534,11 +569,13 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Both engines, combined as the Strategy says	هر دو موتور، ترکیب‌شده مطابق راهبرد
 	Both sides	دو طرف
 	Bottom left	پایین چپ
+	Bottom margin	حاشیهٔ پایین
 	Bottom right	پایین راست
 	Bottom-left	پایین چپ
 	Boundary coordinates run from 0 to 1 across the viewport.	مختصات مرز در سراسر ناحیهٔ دید از ۰ تا ۱ است.
 	Boundary point	نقطهٔ مرزی
 	Box	کادر
+	Box edge marks: bleed has one tick, trim has two, and art has three.	علامت‌های لبهٔ کادر: برش اضافه یک تیک، برش نهایی دو و طرح سه تیک دارد.
 	Bring All to Front	آوردن همه به پیش
 	Bring forward	یک لایه جلوتر
 	Bring to front	به جلوترین
@@ -553,15 +590,19 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Button Style:	سبک دکمه:
 	Buttons with the same name and value are selected in unison	دکمه‌هایی با نام و مقدار یکسان هم‌زمان انتخاب می‌شوند
 	by	توسط
+	By name at time, date	بر اساس نام در زمان، تاریخ
 	By the standard device formulas; profiles are not applied.	طبق فرمول‌های استاندارد دستگاه؛ نمایه‌ها اعمال نمی‌شوند.
 	Bytes	بایت
 	CAdES signature (.p7m, .p7s)	امضای CAdES (.p7m، .p7s)
 	CAdES signature envelope	پوشش امضای CAdES
+	Calculation	محاسبه
 	Calculation order	ترتیب محاسبه
+	Calculation order links	پیوندهای ترتیب محاسبه
 	Calibrate from two points	کالیبره کردن از دو نقطه
 	Calibrate screen	واسنجی صفحهٔ نمایش
 	Calibrate…	واسنجی…
 	Callout	فراخوان
+	Camera image	تصویر دوربین
 	Can't be read: {e}	خوانده نمی‌شود: {e}
 	Can't save as {level}; nothing was changed:	ذخیره به‌عنوان {level} ممکن نیست؛ چیزی تغییر نکرد:
 	Cancel caption placement	لغو جای‌گذاری عنوان
@@ -574,6 +615,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Cancelling…	در حال لغو…
 	Card driver (PKCS #11)	درایور کارت (PKCS #11)
 	Card PIN	پین کارت
+	Card size	اندازهٔ کارت
 	Case-sensitive	حساس به بزرگی و کوچکی حروف
 	CCITT Group 4	CCITT گروه ۴
 	Center	وسط
@@ -588,6 +630,8 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Centre points	نقاط مرکز
 	Certificate	گواهی
 	Certificate authority	مرجع گواهی
+	Certificate chain	زنجیرهٔ گواهی
+	Certificate details	جزئیات گواهی
 	Certificate encryption will be applied when you save	رمزگذاری با گواهی هنگام ذخیره اعمال می‌شود
 	Certificate Signing	امضای گواهی
 	Certificate Viewer	نمایشگر گواهی
@@ -662,6 +706,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Checking form detection…	در حال بررسی تشخیص فرم…
 	Checking Hungarian OCR installation…	در حال بررسی نصب OCR مجارستانی…
 	Checking Options ({on} of 32 in all categories)	گزینه‌های بررسی ({on} از ۳۲ در همه دسته‌ها)
+	Checking Options ({on} of {all} in all categories)	گزینه‌های بررسی ({on} از {all} در همهٔ رده‌ها)
 	Checking pages…	در حال بررسی صفحه‌ها…
 	Checking the scanner…	در حال بررسی پویشگر…
 	Checking the structure… {n} objects so far	در حال بررسی ساختار… تاکنون {n} شیء
@@ -670,12 +715,14 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Checks not run	بررسی‌های اجرا‌نشده
 	Checks passed	بررسی‌های موفق
 	Chinese (Simplified) and English	چینی ساده‌شده و انگلیسی
+	Choices	گزینه‌ها
 	Choose a control point inside the viewport.	نقطهٔ کنترلی درون ناحیهٔ دید انتخاب کنید.
 	Choose a digital ID file	فایل شناسهٔ دیجیتال را انتخاب کنید
 	Choose a digital ID.	یک شناسه دیجیتال انتخاب کنید.
 	Choose a file…	انتخاب یک فایل…
 	Choose a folder for the exported files	یک پوشه برای فایل‌های برونبری‌شده انتخاب کنید
 	Choose a folder for the extracted pages	یک پوشه برای صفحه‌های استخراج‌شده انتخاب کنید
+	Choose a folder for the numbered copies	پوشه‌ای برای نسخه‌های شماره‌دار انتخاب کنید
 	Choose a folder for the results	یک پوشه برای نتایج انتخاب کنید
 	Choose a folder for the searchable files	یک پوشه برای فایل‌های قابل جستوجو انتخاب کنید
 	Choose a folder for the split files	پوشه ای برای فایل‌های تقسیم‌شده انتخاب کنید
@@ -683,6 +730,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Choose a folder…	انتخاب یک پوشه…
 	Choose a layout:	یک چیدمان انتخاب کنید:
 	Choose a logo	نشان را انتخاب کنید
+	Choose a photo	انتخاب عکس
 	Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved.	یک تصویر PNG یا JPEG انتخاب کنید (حداکثر ۴ MiB). شفافیت حفظ می‌شود.
 	Choose a point, then the two endpoints of a reference line.	یک نقطه و سپس دو سر خط مرجع را انتخاب کنید.
 	Choose a provider.	ارائه‌دهنده را انتخاب کنید.
@@ -694,6 +742,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Choose an endpoint, the angle vertex, then the other endpoint.	یک سر، رأس زاویه و سپس سر دیگر را انتخاب کنید.
 	Choose an image	انتخاب یک تصویر
 	Choose another file: the original is kept as it is, and the version without the signature is saved next to it.	فایل دیگری انتخاب کنید: اصل بدون تغییر می‌ماند و نسخهٔ بدون امضا کنار آن ذخیره می‌شود.
+	Choose at least one page.	دست‌کم یک صفحه انتخاب کنید.
 	Choose background image…	انتخاب تصویر پس‌زمینه…
 	Choose font…	انتخاب قلم…
 	Choose ICC profile…	انتخاب نمایهٔ ICC…
@@ -711,11 +760,13 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Choose the signature to remove:	امضای مورد نظر برای حذف را انتخاب کنید:
 	Choose the two endpoints.	دو سر را انتخاب کنید.
 	Choose three points on the circle.	سه نقطه روی دایره انتخاب کنید.
+	Choose where the number goes.	جای شماره را انتخاب کنید.
 	Choose where to save the signed file. The service signs it once you have.	محل ذخیرهٔ فایل امضاشده را انتخاب کنید. سپس سرویس آن را امضا می‌کند.
 	Clause	بند
 	Clean Up	پاک‌سازی
 	Clean-up	پاک‌سازی
 @plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	اسکن {n} صفحه پاک‌سازی شد.|اسکن‌های {n} صفحه پاک‌سازی شد.
+	Cleaning up scans	در حال پاک‌سازی اسکن‌ها
 	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	تصاویر اسکن‌شده را در محل پاک‌سازی می‌کند: متن تشخیص‌داده‌شده، نظرها و پیوندهای صفحه‌ها بدون تغییر می‌مانند.
 	Clear	پاک کردن
 	Clear All	پاک کردن همه
@@ -751,6 +802,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Close all	بستن همه
 	Close comment pop-up	بستن پنجرهٔ نظر
 	Close file	بستن فایل
+	Close group	بستن گروه
 	Close menu	بستن منو
 	Close Other Tabs	بستن زبانه‌های دیگر
 	Close other tabs	بستن زبانه‌های دیگر
@@ -768,6 +820,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	CMYK	CMYK
 	CMYK colour needs a CMYK printing condition	رنگ CMYK به شرایط چاپ CMYK نیاز دارد
 	Code sent	کد ارسال شد
+	Code set	مجموعهٔ کد
 	Collapse	جمع کردن
 	Collapse all	جمع کردن همه
 	Collapse all bookmarks	بستن همه نشانک‌ها
@@ -791,6 +844,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Column widths	پهنای ستون‌ها
 	Column {n}	ستون {n}
 	Columns and rows must each be 1 to 99.	تعداد ستون‌ها و سطرها باید هرکدام از ۱ تا ۹۹ باشد.
+	Comb characters:	نویسه‌های شانه‌ای:
 	Comb of	شان‌های
 	Comb of characters	شانهٔ نویسه‌ها
 	Combine engines	ترکیب موتورها
@@ -807,6 +861,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Comment and form data	داده‌های یادداشت و فرم
 	Comment and review	یادداشت و باز‌بینی
 	Comment list	فهرست یادداشت‌ها
+	Comment under the pointer	نظر زیر نشانگر
 	Commenting	یادداشت‌گذاری
 	Commenting, filling in form fields, and signing existing signature fields	یادداشت‌گذاری، پر کردن فیلد‌های فرم و امضای فیلد‌های امضای موجود
 	Comments	یادداشت‌ها
@@ -815,10 +870,12 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Comments & Markup	نظرها و نشانه‌گذاری
 	Comments and form fields	نظرها و فیلدهای فرم
 	Comments and markups	یادداشت‌ها و علامت‌گذاری‌ها
+	Comments of this kind have no tool to set defaults for	نظرهای این نوع ابزاری برای تعیین پیش‌فرض ندارند
 	Comments only	فقط یادداشت‌ها
 	Comments panel	پنل یادداشت‌ها
 	Comments to send	نظرهای ارسالی
 	Comments, links and fields must be in the tag tree to be announced. Tag the annotations.	یادداشت‌ها، پیوند‌ها و فیلد‌ها باید در درخت برچسب باشند تا اعلام شوند. یادداشت‌ها را برچسب بزنید.
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	نظرها، پیوندها و اندازه‌گیری‌ها با محتوا جابه‌جا می‌شوند؛ اندازه‌گیری‌های زمین‌مکانی نه. آنچه پُرکردن پنهان می‌کند در پرونده می‌ماند.
 	Comments: {n}	یادداشت‌ها: {n}
 	Commercial print (CMYK)	چاپ تجاری (CMYK)
 	Commit selected value immediately	ثبت فوری مقدار انتخاب‌شده
@@ -881,6 +938,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Copied to clipboard	در بریده دان رونوشت شد
 	Copied {what}	{what} رونوشت شد
 	Copied!	رونوشت شد!
+	Copies beside the originals need a name ending, so they don't replace them.	نسخه‌های کنار اصل به پسوند نام نیاز دارند تا جایگزین اصل نشوند.
 	Copies, two-sided printing and colour are chosen in the browser's print dialog.	تعداد نسخه‌ها، چاپ دوطرفه و رنگ در پنجره چاپ مرورگر انتخاب می‌شوند.
 	Copies, two-sided printing, colour and the printer are chosen in the system print dialog, which opens when you print.	تعداد نسخه‌ها، چاپ دورو، رنگ و چاپگر در پنجرهٔ چاپ سیستم انتخاب می‌شوند که هنگام چاپ باز می‌شود.
 	Copy a text box or an image first	ابتدا کادر متن یا تصویری رونوشت کنید
@@ -890,6 +948,9 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Copy example	رونوشت نمونه
 	Copy Image	کپی تصویر
 	Copy Image in Original Format	کپی تصویر در قالب اصلی
+	Copy into Grid	کپی در شبکه
+	Copy into Grid…	کپی در شبکه…
+	Copy name ending	پسوند نام نسخه
 	Copy or cut pages first	ابتدا صفحه‌ها را رونوشت یا ببرید
 	Copy page numbers	کپی شمارهٔ صفحه‌ها
 	Copy pages	رونوشت صفحه‌ها
@@ -898,6 +959,8 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Copy text	رو‌نویسی متن
 	Copy the pages with a match as a list such as 1-3, 7	کپی صفحه‌های دارای نتیجه به‌صورت فهرستی مانند 1-3، 7
 	Copy to clipboard	رونوشت در بریدهدان
+	Copy version info	کپی اطلاعات نسخه
+	Copying isn't available while preparing a form	کپی هنگام آماده‌سازی فرم در دسترس نیست
 	Copyright info URL	نشانی اطلاعات حق مؤلف
 	Copyright notice	اعلان حق مؤلف
 	Copyright status	وضعیت حق مؤلف
@@ -906,10 +969,13 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Correct scans	اصلاح اسکن‌ها
 	corrected	اصلاح‌شده
 	Corrected scan	اسکن اصلاح‌شده
+	Corrected text	متن اصلاح‌شده
 	Corrected text (Enter commits)	متن اصلاح‌شده (Enter ثبت می‌کند)
+	could not be read	خوانده نشد
 	Could not copy the selection because text could not be read on every page	رونوشت انتخاب ممکن نشد زیرا متن همهٔ صفحه‌ها خوانده نشد
 	Could not mark the selection because text could not be read on every page	نشانه‌گذاری انتخاب ممکن نشد زیرا متن همهٔ صفحه‌ها خوانده نشد
 	Could not save: {e}	ذخیره نشد: {e}
+	Could not verify: {why}	راستی‌آزمایی ممکن نشد: {why}
 	Couldn't add {name}: {e}	افزودن {name} ممکن نشد: {e}
 	Couldn't attach the file	پیوست‌کردن فایل ممکن نشد
 	Couldn't be read: {reason}	خواندن ممکن نشد: {reason}
@@ -928,6 +994,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Couldn't import the certificates: {e}	درون‌ریزی گواهی‌ها ممکن نشد: {e}
 	Couldn't import the signature image: {e}	تصویر امضا وارد نشد: {e}
 	Couldn't insert from clipboard: {e}	درج از کلیپ‌بورد ممکن نشد: {e}
+	couldn't number {name}: {e}	شماره‌گذاری {name} ممکن نشد: {e}
 	Couldn't open revision {n}: {e}	باز کردن باز‌نگری {n} انجام نشد: {e}
 	Couldn't open the email draft: {e}	بازکردن پیش‌نویس ایمیل ممکن نشد: {e}
 	Couldn't open the printer's preferences: {e}	ترجیحات چاپگر باز نشد: {e}
@@ -935,6 +1002,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Couldn't open the signed version: {e}	باز کردن نگارش امضا‌شده انجام نشد: {e}
 	Couldn't open Windows default app settings: {error}	بازکردن تنظیمات برنامهٔ پیش‌فرض Windows ممکن نشد: {error}
 	Couldn't open {name}: {e}	باز کردن {name} ممکن نشد: {e}
+	couldn't open {name}: {e}	باز کردن {name} ممکن نشد: {e}
 	Couldn't optimize the file	بهینه‌سازی فایل ممکن نشد
 	Couldn't optimize the file: {e}	بهینه‌سازی فایل ممکن نشد: {e}
 	Couldn't prepare the email draft: {e}	آماده‌سازی پیش‌نویس ایمیل ممکن نشد: {e}
@@ -942,6 +1010,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Couldn't reach the printer	دسترسی به چاپگر ممکن نشد
 	Couldn't read the ICC profile {name}: {e}	خواندن نمایهٔ ICC با نام {name} ممکن نشد: {e}
 	Couldn't read {name}: {e}	خواندن {name} ممکن نشد: {e}
+	couldn't read {name}: {e}	خواندن {name} ممکن نشد: {e}
 	Couldn't recover {name}: {e}	باز‌یابی {name} ممکن نشد: {e}
 	Couldn't reload {name}: {e}	بار‌گذاری مجدد {name} ممکن نشد: {e}
 	Couldn't rename {name}: {e}	تغییر نام {name} ممکن نشد: {e}
@@ -985,6 +1054,7 @@ certificate	Basic constraints	محدودیت‌های پایه
 	Create PDF comment summary…	ساخت خلاصه یادداشت‌های PDF…
 	Create PDF from clipboard	ایجاد PDF از بریده دان
 	Create PDF from file…	ایجاد PDF از فایل…
+	Create PDF from Images	ایجاد PDF از تصاویر
 	Create PDF from images	ساخت PDF از تصاویر
 	Create PDF from images…	ایجاد PDF از تصاویر…
 	Create PDF from multiple files…	ایجاد PDF از چند فایل…
@@ -1026,14 +1096,19 @@ key	Ctrl	Ctrl
 	Custom Color	رنگ سفارشی
 	Custom font	قلم سفارشی
 	Custom page…	صفحهٔ سفارشی…
+	Custom properties	ویژگی‌های سفارشی
 	Custom role	نقش سفارشی
 	Custom scale	مقیاس سفارشی
 	Custom scale:	مقیاس سفارشی:
 	Custom selection	انتخاب سفارشی
 	Custom size	اندازهٔ سفارشی
+	Custom stamp	مهر سفارشی
+	Custom stamps	مهرهای سفارشی
 	Custom stamps arrive on the web with file pickers for images	مهر‌های سفارشی در نسخه وب با انتخابگر فایل برای تصویر‌ها ارائه می‌شوند
+	Custom text	متن سفارشی
 	Custom text:	متن سفارشی:
 	Custom theme	پوستهٔ سفارشی
+	Custom zoom (%)	بزرگ‌نمایی سفارشی (٪)
 	Custom:	سفارشی:
 	Customize & Automate	شخصی‌سازی و خودکارسازی
 	Custom…	سفارشی…
@@ -1099,6 +1174,7 @@ key	Delete	Delete
 	Delete objects	حذف اشیا
 	Delete page	حذف صفحه
 	Delete page {label}	حذف صفحه {label}
+	Delete page?	صفحه حذف شود؟
 	Delete pages	حذف صفحه‌ها
 	Delete pages (Delete)	حذف صفحه‌ها (Delete)
 	Delete pages after extracting	حذف صفحه‌ها پس از استخراج
@@ -1137,9 +1213,11 @@ key	Delete	Delete
 	DeviceCMYK is used: it needs a CMYK output intent (not added automatically)	از DeviceCMYK استفاده می‌شود: به یک هدف خروجی CMYK نیاز دارد (به‌طور خودکار افزوده نمی‌شود)
 	DeviceRGB is used, but the PDF/A output intent isn't an RGB profile	از DeviceRGB استفاده می‌شود، اما هدف خروجی PDF/A یک نمایه RGB نیست
 	Diagnostic details	جزئیات تشخیصی
+	Differences	تفاوت‌ها
 	Digital ID	شناسه دیجیتال
 	Digital ID password	گذرواژه شناسه دیجیتال
 	Digital ID required	شناسهٔ دیجیتال لازم است
+	Digital IDs	شناسه‌های دیجیتال
 	Digital Signature	امضای دیجیتال
 	Digital signature	امضای دیجیتال
 	Digital Signature Properties	ویژگی‌های امضای دیجیتال
@@ -1205,6 +1283,8 @@ key	Delete	Delete
 	Document structure provides a logical reading order	ساختار سند ترتیب خواندن منطقی را فراهم می‌کند
 	Document timestamp	مهر زمانی سند
 	Document title is showing in title bar	عنوان سند در نوار عنوان نمایش داده می‌شود
+	Document view	نمای سند
+	Document: {name}	سند: {name}
 	Documents and view	سند‌ها و نمایش
 	Documents of more than 20 pages need bookmarks for navigation. Add bookmarks for the main sections.	اسناد بیش از ۲۰ صفحه برای پیمایش به نشانک نیاز دارند. برای بخش‌های اصلی نشانک بی‌فزایید.
 	Does not match what was signed	با محتوای امضاشده مطابقت ندارد
@@ -1221,6 +1301,7 @@ key	Delete	Delete
 	Download package…	دانلود بسته…
 	Download size: {size}	اندازهٔ دانلود: {size}
 	Download with Ollama	دانلود با Ollama
+	Downloaded measurements.	اندازه‌گیری‌ها دانلود شدند.
 	Downloaded {name}	{name} دانلود شد
 @plural	Downloaded {n} PDF|Downloaded {n} PDFs	{n} PDF بار‌گیری شد|{n} PDF بار‌گیری شد
 	Downloading attachments on the web arrives with M3.10 ({n} bytes ready)	دانلود پیوست‌ها در نسخه وب با M3.10 ارائه می‌شود ({n} بایت آماده)
@@ -1230,6 +1311,7 @@ key	Delete	Delete
 	Downloads open in your browser. Installation is manual; nothing is installed automatically.	دانلودها در مرورگر باز می‌شوند. نصب دستی است؛ چیزی خودکار نصب نمی‌شود.
 	Downsample images	کاهش وضوح تصاویر
 	Downsample to	کاهش نمونهبرداری به
+	DPI	نقطه در اینچ
 	DPI sets the printed page size without resampling the image.	DPI اندازهٔ صفحهٔ چاپی را بدون نمونهبرداری مجدد تصویر تعیین می‌کند.
 	Drag a field to move it, or select it and press {up} or {down}.	یک فیلد را برای جابه‌جایی بکشید، یا آن را انتخاب کنید و {up} یا {down} را فشار دهید.
 	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	راهنما را از خط‌کش روی صفحه بکشید؛ هنگام رهاکردن Shift را نگه دارید تا روی همهٔ صفحه‌ها قرار گیرد. برای حذف آن را به خط‌کش برگردانید یا برای رنگ، ضخامت و برچسب روی آن راست‌کلیک کنید. راهنماها و شبکه هرگز در PDF ذخیره نمی‌شوند.
@@ -1268,11 +1350,15 @@ key	Delete	Delete
 	Driver default	پیش‌فرض درایور
 	Drop PDFs or folders here, or choose them.	PDFها یا پوشه‌ها را اینجا رها کنید، یا آن‌ها را انتخاب کنید.
 	Drop PDFs, images, text files or folders here, or choose them.	فایل‌های PDF، تصویر‌ها، فایل‌های متنی یا پوشه‌ها را اینجا رها کنید، یا آن‌ها را انتخاب کنید.
+	Drop to add the files	برای افزودن پرونده‌ها رها کنید
+	Drop to open the files	برای باز کردن پرونده‌ها رها کنید
 	Drop-down list	فهرست کشویی
 	Dropdown Properties	ویژگی‌های فهرست کشویی
 	Duplex	دورو
 	Duplex is not offered.	چاپ دورو ارائه نمی‌شود.
 	Duplicate "{name}" onto:	تکثیر «{name}» روی:
+	Duplicate & insert after	تکثیر و درج پس از
+	Duplicate & insert before	تکثیر و درج پیش از
 	Duplicate Field	تکثیر فیلد
 	Duplicate field	تکثیر فیلد
 	Duplicate page	تکثیر صفحه
@@ -1281,6 +1367,7 @@ key	Delete	Delete
 	Duplicate pages — 1 field renamed	تکثیر صفحه‌ها — ۱ فیلد تغییر نام یافت
 	Duplicate pages — fields renamed	تکثیر صفحه‌ها — فیلد‌ها تغییر نام یافتند
 	Duplicate Tab	تکرار زبانه
+	Duplicate tab	تکثیر زبانه
 	Dynamic XFA form laid out from its template: {pages}, {fields}.	فرم XFA پویا که از قالب آن چیده شده است: {pages}، {fields}.
 	Dynamic zoom	بزرگنمایی پویا
 	E-Sign	امضای الکترونیکی
@@ -1323,6 +1410,7 @@ comment menu	Edit	ویرایش
 	Edit text & images	ویرایش متن و تصاویر
 	Edit text…	ویرایش متن…
 	Edit this PDF	ویرایش این PDF
+	Edit toolbar	ویرایش نوار ابزار
 	Edit {field}'s formula	ویرایش فرمول {field}
 	Editable text	متن ویرایش‌پذیر
 	Editorial	تحریریه
@@ -1345,6 +1433,7 @@ comment menu	Edit	ویرایش
 	Encrypt with certificate	رمز‌گذاری با گواهی
 	Encrypt with certificate…	رمزگذاری با گواهی…
 	Encryption	رمز‌گذاری
+	End	پایان
 key	End	End
 	End entity	موجودیت نهایی
 	Endpoint	نقطه انت‌هایی
@@ -1364,6 +1453,7 @@ key	End	End
 	Enter a page number	شماره صفحه وارد کنید
 	Enter a scale such as 1:50.	مقیاسی مانند ۱:۵۰ وارد کنید.
 	Enter a URL	نشانی URL وارد کنید
+	Enter a width and a height.	عرض و ارتفاع وارد کنید.
 	Enter Full Screen	ورود به تمام‌صفحه
 	Enter known map coordinates for at least three page positions.	مختصات معلوم نقشه را برای دست‌کم سه موقعیت صفحه وارد کنید.
 	Enter page numbers or ranges, such as 1, 3-5. Leave blank for all pages.	شماره یا بازهٔ صفحه‌ها، مانند 1, 3-5 وارد کنید. برای همهٔ صفحه‌ها خالی بگذارید.
@@ -1373,6 +1463,7 @@ key	End	End
 	Enter the password that opens it	گذرواژ‌های را وارد کنید که آن را باز می‌کند
 	Enter the permissions password to allow combining	گذرواژه مجوز‌ها را وارد کنید تا ترکیب مجاز شود
 	Enter token PIN	ورود پین توکن
+	Enter valid page numbers	شماره‌های معتبر صفحه وارد کنید
 	Entire page	تمام صفحه
 	Entire PDF document to send: {bytes} bytes	کل سند PDF برای ارسال: {bytes} بایت
 	EPSG code	کد EPSG
@@ -1381,6 +1472,7 @@ key	End	End
 	Erase drawings	پاک کردن ترسیم‌ها
 	Eraser	پاککن
 	Errors	خطاها
+	Esc	Esc
 key	Esc	Esc
 	Esc leaves full screen	Esc از تمام‌صفحه خارج می‌شود
 	Estimated size: about {size}	اندازهٔ برآوردی: حدود {size}
@@ -1460,6 +1552,7 @@ key	Esc	Esc
 	Exported to {path}	به {path} خروجی گرفته شد
 	Exported {name}	{name} صادر شد
 	Exported {n} images	{n} تصویر برونبری شد
+	Exporting	در حال صدور
 	Exporting… {d} of {t}	در حال برونبری… {d} از {t}
 	Export…	برونبری…
 	Extend the docked toolbar along the entire side. Choose a side above to enable.	گسترش نوارابزار متصل در سراسر ضلع. برای فعال‌کردن، ضلعی در بالا انتخاب کنید.
@@ -1503,6 +1596,7 @@ calendar date	February	فوریه
 	Field: {field} on page {p}	فیلد: {field} در صفحه {p}
 	Fields	فیلد‌ها
 	Fields to reset (comma-separated; empty: all)	فیلد‌های باز‌نشانی (جدا شده با کاما؛ خالی: همه)
+	Figure	شکل
 	Figure {i} of {n}{page}	شکل {i} از {n}{page}
 	Figures alternate text	متن جایگزین شکل‌ها
 	Figures require alternate text	شکل‌ها به متن جایگزین نیاز دارند
@@ -1518,6 +1612,7 @@ calendar date	February	فوریه
 	Files are combined in this order. Leave Pages empty to take every page.	فایل‌ها به این ترتیب ترکیب می‌شوند. صفحه‌ها را خالی بگذارید تا همه صفحه‌ها گرفته شوند.
 	Files for {name}	فایل‌های {name}
 	Files you open in PdfCraft appear here. Drop a PDF anywhere to open it.	فایل‌هایی که در PdfCraft باز می‌کنید اینجا نمایش داده می‌شوند. برای باز کردن، یک PDF را هرجایی رها کنید.
+	Files, numbered in this order	پرونده‌ها با این ترتیب شماره‌گذاری می‌شوند
 	Fill	پر کردن
 	Fill & Sign	پر کردن و امضا
 	Fill & Sign dates	تاریخ‌های Fill & Sign
@@ -1544,6 +1639,7 @@ calendar date	February	فوریه
 	Fill colour: none	رنگ پر‌کردن: هیچ
 	Fill in {name}	پر کردن {name}
 	Fill opacity	کدری پر کردن
+	Fill: cover the size, hiding what overflows	پُرکردن: پوشاندن اندازه با پنهان کردن سرریز
 	Filling in form fields and signing existing signature fields	پر کردن فیلد‌های فرم و امضای فیلد‌های امضای موجود
 	Filling of form fields	پر کردن فیلد‌های فرم
 	Filter comments	پالایش یادداشت‌ها
@@ -1585,6 +1681,7 @@ calendar date	February	فوریه
 	Fit Visible	تناسب با محتوای قابل مشاهده
 	Fit visible	تناسب با بخش قابل مشاهده
 	Fit Width	تناسب با عرض
+	Fit: show the whole page inside the size	برازش: نمایش کل صفحه در اندازه
 	Fits this machine	مناسب این دستگاه
 	Fix	اصلاح
 	Fix hairlines	اصلاح خطوط مویی
@@ -1663,6 +1760,7 @@ calendar date	February	فوریه
 	Font: Helvetica	قلم: Helvetica
 	Fonts must map their characters to Unicode so text can be read and copied. Fix the fonts or recreate the PDF.	قلم‌ها باید نویسه‌های خود را به یونیکد نگاشت کنند تا متن خوانده و رو‌نویسی شود. قلم‌ها را اصلاح کنید یا PDF را دوباره بسازید.
 	Fonts not embedded	قلم‌های تعبیه‌نشده
+	Footer excluded from text selection (% of page height)	بخش پابرگ مستثنا از انتخاب متن (درصد ارتفاع صفحه)
 	for images above	برای تصاویر بالا‌تر از
 	For page sizes and margins.	برای اندازه‌های صفحه و حاشیه‌ها.
 	For scripts and AI agents	برای اسکریپت‌ها و عامل‌های هوش مصنوعی
@@ -1679,6 +1777,7 @@ calendar date	February	فوریه
 	Form fields panel	پنل فیلد‌های فرم
 	form fill	پرشدن فرم
 	Form fill-in and digital signatures	پُرکردن فرم و امضا‌های دیجیتال
+	Form mode	حالت فرم
 	Form sent to {url} (HTTP {status}).	فرم به {url} ارسال شد (HTTP {status}).
 	Form submission is not available in the browser.	ارسال فرم در مرورگر موجود نیست.
 	Form values to send: {count}	مقدارهای فرم برای ارسال: {count}
@@ -1699,6 +1798,7 @@ calendar weekday	Fr	جم
 	From a PDF page or an image	از یک صفحه PDF یا یک تصویر
 	From colour	از رنگ
 	From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize.	از Finder: فایل‌ها را انتخاب کنید، سپس راست‌کلیک > کنش‌های سریع > ترکیب فایل‌ها در PdfCraft. در فهرست نیست؟ یک‌بار از کنش‌های سریع > سفارشی‌سازی فعالش کنید.
+	From page	از صفحه
 	From scanner…	از پویشگر…
 	From template	از قالب
 	From {file}	از {file}
@@ -1720,6 +1820,7 @@ calendar weekday	Fr	جم
 	Geospatial location	موقعیت مکانی جغرافیایی
 	Geospatial map	نقشهٔ زمین‌مرجع
 	Get help, share feedback and follow development on Discord.	کمک بگیرید، بازخورد بدهید و توسعه را در دیسکورد دنبال کنید.
+	Give these pages their own scale	تخصیص مقیاس اختصاصی به این صفحه‌ها
 	Glass	شیشه‌ای
 	Go	برو
 	Go to a page view	رفتن به نمایش صفحه
@@ -1740,6 +1841,7 @@ calendar weekday	Fr	جم
 	Grid offset from left edge	افست شبکه از لبهٔ چپ
 	Grid offset from top edge	افست شبکه از لبهٔ بالا
 	Grid view	نمای شبکه ای
+	Group name	نام گروه
 	Group select	انتخاب گروهی
 	Guide properties	ویژگی‌های راهنما
 	Guide set “{name}” hidden	مجموعه‌راهنمای «{name}» پنهان شد
@@ -1755,6 +1857,7 @@ calendar weekday	Fr	جم
 	Handwriting requires upright horizontal lines in one text column. Columns, tables and marginal notes are not supported.	دست‌نوشته به سطرهای افقی و صاف در یک ستون متن نیاز دارد. ستون‌ها، جدول‌ها و یادداشت‌های حاشیه پشتیبانی نمی‌شوند.
 	Has JavaScript actions (run in M6)	دارای کنش‌های JavaScript است (در M6 اجرا می‌شوند)
 	Header and footer	سرصفحه و پاصفحه
+	Header and footer text	متن سرصفحه و پابرگ
 	Header cells (TH) tell listeners what each column or row holds. Mark the header cells.	خانه‌های سرصفحه (TH) به شنوندگان می‌گویند هر ستون یا سطر چه دارد. خانه‌های سرصفحه را علامت‌گذاری کنید.
 	header or footer	سرصفحه یا پاصفحه
 	Headers	سرصفحه‌ها
@@ -1766,6 +1869,7 @@ calendar weekday	Fr	جم
 	Hectares	هکتار
 	Height between lines	ارتفاع بین خطوط
 	Held by the printer	در انتظار نزد چاپگر
+	Held for a capture	نگه‌داشته‌شده برای ثبت
 	Help…	راهنما…
 	Heritage	میراث
 	Hidden layers	لایه‌های پنهان
@@ -1796,6 +1900,7 @@ calendar weekday	Fr	جم
 	Highlight content	برجسته‌سازی محتوا
 	Highlight coverage above	برجسته‌سازی پوشش بالاتر از
 	Highlight fields	برجسته‌سازی فیلد‌ها
+	Highlight Style	سبک برجسته‌سازی
 	Highlight Style:	سبک برجسته‌سازی:
 	Highlight text	برجسته‌سازی متن
 	Historical handwriting (Kurrent)	دست‌نوشتهٔ تاریخی (کورنت)
@@ -1806,6 +1911,7 @@ calendar weekday	Fr	جم
 key	Home	Home
 	Home / End	Home / End
 	Horizontal coordinates	مختصات افقی
+	Horizontal offset from centre	جابجایی افقی از مرکز
 	Horizontal reversed	افقی معکوس
 	Hotbar settings	تنظیمات نوار دسترسی سریع
 	Hotbar settings / add tools	تنظیمات نوار دسترسی سریع / افزودن ابزار
@@ -1821,8 +1927,13 @@ key	Home	Home
 	Identity	هویت
 	Image (PNG)	تصویر (PNG)
 	Image field	فیلد تصویر
+	Image flipped horizontally	تصویر افقی وارونه شد
+	Image flipped vertically	تصویر عمودی وارونه شد
+	Image optimization	بهینه‌سازی تصویر
 	Image pasted	تصویر چسبانده شد
 	Image resolution	وضوح تصویر
+	Image rotated clockwise	تصویر ساعت‌گرد چرخید
+	Image rotated counterclockwise	تصویر پادساعت‌گرد چرخید
 	Image-only PDF	PDF فقطتصویری
 	Images and text	تصویر‌ها و متن
 	Images and text (converted to PDF)	تصویر‌ها و متن (تبدیل‌شده به PDF)
@@ -1836,11 +1947,14 @@ key	Home	Home
 	Import list…	درون‌ریزی فهرست…
 	Import {name}	درون‌ریزی {name}
 	Importing data arrives on the web with file pickers for data files	ورود داده در نسخه وب با انتخابگر فایل برای فایل‌های داده ارائه می‌شود
+	In a bar at the top	در نوار بالا
+	In a folder I choose	در پوشهٔ انتخابی من
 	In multiple files	در چندین فایل
 	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	در چند فایل: فایل دارای هر متنی جداگانه رد می‌شود و چیزی برای آن نوشته نمی‌شود
 	In new window	در پنجرهٔ جدید
 	In streams that use LZW encoding, use Flate instead	در جریان‌هایی که از کد‌گذاری LZW استفاده می‌کنند، به‌جای آن از Flate استفاده کنید
 	In tab order	به ترتیب زبانه‌ها
+	In the rail	در نوار کناری
 	In this file	در این فایل
 	Include revocation information when signing (LTV)	افزودن اطلاعات ابطال هنگام امضا (LTV)
 	Include subfolders	شامل زیرپوشه‌ها
@@ -1890,6 +2004,7 @@ key	Home	Home
 	Installation type is unknown or this is a development build. Choose a package on the official release page.	نوع نصب نامشخص است یا این نسخهٔ توسعه است. بسته‌ای از صفحهٔ رسمی انتشار انتخاب کنید.
 	Installed fonts…	قلم‌های نصب‌شده…
 	Installed version: {v}	نسخهٔ نصب‌شده: {v}
+	Instead of {scale}	به‌جای {scale}
 	Instruction	دستورالعمل
 	Integrity	یکپارچگی
 	Intended usage	کاربرد موردنظر
@@ -1929,23 +2044,27 @@ certificate	Issuer	صادر‌کننده
 	it was still in the document afterwards, so the change was undone	پس از آن هنوز در سند بود، بنابراین تغییر واگرد شد
 	Italic	کج
 	italic	مورب
+	Italic is determined by the selected document font	مورب بودن با قلم انتخاب‌شدهٔ سند تعیین می‌شود
 	Item List	فهرست موارد
 	Item:	مورد:
 	Items marked Ready work today.	مواردی که با برچسب آماده مشخص شدهاند امروز کار می‌کنند.
+	Items marked {chip} are not available yet.	موارد با علامت {chip} هنوز در دسترس نیستند.
 	its alternate text is inside another element's and will never be read	متن جایگزین آن داخل متن عنصری دیگر است و هرگز خوانده نمی‌شود
 	its alternate text, actual text or expansion has no language (Lang)	متن جایگزین، متن واقعی یا بسط آن زبان (Lang) ندارد
 	its ID is another Note's too	شناسهٔ آن با یک Note دیگر مشترک است
 	its language (Lang) isn't a language tag	زبان (Lang) آن برچسب زبان نیست
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	اسکریپت آن فیلد‌هایی را هم می‌خواند که نامشان را هنگام اجرا می‌سازد، پس این خواندن‌ها قابل بررسی نیستند.
 	Its security settings don't allow copying pages	تنظیمات امنیتی آن کپی صفحه‌ها را مجاز نمی‌کند
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	شناسهٔ {standard} آن حفظ نشد، پس پرونده دیگر انطباق با {standard} را اعلام نمی‌کند.
+	Its {standard} identification was written back on its own.	شناسهٔ {standard} آن به‌تنهایی بازنویسی شد.
 	January	ژانویه
 calendar date	January	ژانویه
 	JavaScript	JavaScript
 	JavaScript and actions	JavaScript و کنش‌ها
 	JavaScript Console	کنسول JavaScript
 	JavaScript console…	کنسول JavaScript…
-	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript خاموش است (ترجیحات > JavaScript).
 	JavaScript is turned off (Preferences → JavaScript).	JavaScript خاموش است (ترجیحات → JavaScript).
+	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript خاموش است (ترجیحات > JavaScript).
 	JavaScript is turned off by your administrator.	JavaScript توسط سرپرست شما خاموش شده است.
 	JavaScript, e.g. getField("total").value	JavaScript، مثلاً getField("total").value
 	JBIG2 (lossless)	JBIG2 (بدون اتلاف)
@@ -1991,6 +2110,7 @@ certificate	Key usage	کاربرد کلید
 	Larger pages	صفحه‌های بزرگ‌تر
 	Larger text	متن بزرگ‌تر
 	Larger than 512 MiB	بزرگ‌تر از ۵۱۲ مبی‌بایت
+	Larger Thumbnails	بندانگشتی‌های بزرگ‌تر
 	Larger thumbnails	بندانگشتی‌های بزرگ‌تر
 	Last	آخرین
 	Last page	صفحهٔ آخر
@@ -2013,11 +2133,13 @@ certificate	Key usage	کاربرد کلید
 	Left Footer Text	متن پاصفحه چپ
 	Left Header Text	متن سرصفحه چپ
 	Left image	تصویر چپ
+	Left margin	حاشیهٔ چپ
 	Left out: {names}	کنار گذاشته‌شده: {names}
 	Left to right (LTR)	چپ به راست (LTR)
 	Left-to-right text	متن چپ به راست
 	Legacy text encoding	رمزگذاری متن قدیمی
 	less than a minute left	کمتر از یک دقیقه مانده
+	Let AI agents use this window	اجازهٔ استفادهٔ عامل‌های هوش مصنوعی از این پنجره
 	Level {n}	سطح {n}
 	LI must be a child of L	LI باید فرزند L باشد
 	Light blue	آبی روشن
@@ -2025,14 +2147,18 @@ certificate	Key usage	کاربرد کلید
 	Light theme	پوسته روشن
 	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	سایه‌های کنار اسکن، مانند عطف کتاب یا حاشیهٔ تیرهٔ دستگاه کپی را روشن می‌کند
 	Like macOS (fuller strokes, sub-pixel placement)	مانند macOS (خطوط پرتر، جای‌گذاری زیرپیکسلی)
+	Limit characters:	محدودیت نویسه‌ها:
 	Limit of	محدودیت
 	Limits	محدودیت‌ها
 	Line colour	رنگ خط
 	Line delta	دلتای خطوط
 	Line ending	پایان خط
+	Line ending {n}	انتهای خط {n}
 	Line opacity	کدری خط
 	Line spacing	فاصله خطوط
+	Line Style	سبک خط
 	Line Style:	سبک خط:
+	Line Thickness	ضخامت خط
 	Line thickness	ضخامت خط
 	Line Thickness:	ضخامت خط:
 	Line weight	ضخامت خط
@@ -2043,6 +2169,7 @@ certificate	Key usage	کاربرد کلید
 	Link annotation on page {p} has no description (Contents)	یادداشت پیوند در صفحهٔ {p} توضیح (Contents) ندارد
 	Link Appearance	ظاهر پیوند
 	Link Properties	ویژگی‌های پیوند
+	Link Type	نوع پیوند
 	Link Type:	نوع پیوند:
 	Link URL	نشانی پیوند
 	links	پیوند‌ها
@@ -2069,6 +2196,7 @@ certificate	Key usage	کاربرد کلید
 	Local cross-PDF links require the desktop app	پیوند‌های محلی میان PDF به کاربردسطح رومیزی نیاز دارند
 	Location: 	مکان: 
 	Lock and save	قفل و ذخیره
+	Lock aspect ratio	قفل نسبت ابعاد
 	Lock comment	قفل کردن یادداشت
 	Lock into the page when saving	قفل در صفحه هنگام ذخیره
 	Lock now	اکنون قفل کن
@@ -2127,9 +2255,11 @@ calendar date	March	مارس
 	Mark for redaction	علامت‌گذاری برای سیاه‌کردن
 	Mark Page Range	علامت‌گذاری بازه صفحه
 	Mark pages for redaction	علامت‌گذاری صفحه‌ها برای سیاه‌کردن
+	Mark the selected text instead	به‌جایش متن انتخاب‌شده را علامت بزنید
 	Mark this page as reviewed (Ctrl+T)	علامت‌گذاری صفحه به‌عنوان بازبینی‌شده (Ctrl+T)
 	Mark with checkmark	علامت‌گذاری با تیک
 	Marked	علامت‌گذاری‌شده
+	Marked content	محتوای علامت‌گذاری‌شده
 	MarkInfo Suspects is true: the tags are marked as unreliable	MarkInfo Suspects درست است: برچسب‌ها نامطمئن علامت‌گذاری شده‌اند
 	Marks	علامت‌ها
 	Marks do not remove content. Select Redact all, then save.	علامت‌ها محتوا را حذف نمی‌کنند. «پوشاندن همه» را انتخاب و سپس ذخیره کنید.
@@ -2138,6 +2268,7 @@ calendar date	March	مارس
 	Marquee Zoom	بزرگ‌نمایی ناحیه‌ای
 	Marquee zoom	بزرگنمایی ناحی‌های
 	Mask:	ماسک:
+	Match each page's orientation	تطبیق جهت هر صفحه
 	Match field sizes	یکسان‌سازی اندازهٔ فیلد‌ها
 	Match page at 100%	تناسب کاغذ با صفحه در ۱۰۰٪
 	Matches what was signed	با محتوای امضاشده مطابقت دارد
@@ -2159,6 +2290,7 @@ calendar date	May	مه
 	Measurement information	اطلاعات اندازه‌گیری
 	Measurement snapping	چسبیدن اندازه‌گیری
 	Measuring tool	ابزار اندازه‌گیری
+	Measuring…	در حال اندازه‌گیری…
 	MEDIUM (70-89%)	متوسط (۷۰ تا ۸۹٪)
 	Menu	منو
 	Merge all windows	ادغام همه پنجره‌ها
@@ -2186,12 +2318,14 @@ calendar date	May	مه
 calendar weekday	Mo	دو
 	Model:	مدل:
 	Modern print	چاپ مدرن
+	Modes	حالت‌ها
 	Modified	تغییریافته
 	Modify page	تغییر صفحه
 	Module (.dylib, .so, .dll)	ماژول (.dylib، .so، .dll)
 	Monochrome Images	تصاویر تک‌رنگ
 	More options	گزینه‌های بیشتر
 	More options:	گزینه‌های بیشتر:
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	ممکن است مقیاس‌های مطابق بیش از فهرست باشند: فهرست محدود است و در سندهای با مقیاس‌های بسیار زیاد، جست‌وجو زود پایان می‌یابد.
 	more than one H heading in it	بیش از یک عنوان H در آن
 	More ways to add files	راه‌های بیشتر برای افزودن فایل
 	Most recently used first	اول آخرین استفاده‌شده‌ها
@@ -2225,6 +2359,7 @@ calendar weekday	Mo	دو
 	Move tag earlier	انتقال برچسب به قبل
 	Move tag later	انتقال برچسب به بعد
 	Move the format bar	جابه‌جایی نوار قالب‌بندی
+	Move to another group	انتقال به گروه دیگر
 	Move to group	انتقال به گروه
 	Move to new window	انتقال به پنجره جدید
 	Move to window	انتقال به پنجره
@@ -2240,6 +2375,7 @@ calendar weekday	Mo	دو
 	Multiple selection	انتخاب چند‌گانه
 	Multiple words or phrases	چندین واژه یا عبارت
 	Multiplies the background with the page: white areas show it and text stays dark.	پس‌زمینه را در صفحه ضرب می‌کند: نواحی سفید آن را نشان می‌دهند و متن تیره می‌ماند.
+	My stamps	مهرهای من
 	N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last.	N یا {row} شماره سطر است، {col} شماره ستون و {seq} شماره خانه. اگر هیچکدام نباشد، شماره سطر در آخر می‌آید.
 	Name (A–Z)	نام (A–Z)
 	Name a text watermark to save it	برای ذخیرهٔ واترمارک متنی، برای آن نامی بگذارید
@@ -2275,6 +2411,8 @@ calendar weekday	Mo	دو
 	New file only	فقط فایل جدید
 	New file:	فایل جدید:
 	New file: {name}	فایل جدید: {name}
+	New group	گروه جدید
+	New tab in group	زبانهٔ جدید در گروه
 	New tag	برچسب جدید
 	New viewport	ناحیهٔ دید جدید
 	New width	عرض جدید
@@ -2321,6 +2459,7 @@ calendar weekday	Mo	دو
 	No fill	بدون پرشدگی
 	No fonts are referenced by the pages.	هیچ قلمی توسط صفحه‌ها ارجاع داده نشده است.
 	No form fields were detected	هیچ فیلد فرمی شناسایی نشد
+	No free file name for {name}	نام پروندهٔ آزادی برای {name} وجود ندارد
 	No guide set has the shortcut {n}	هیچ مجموعه‌راهنمایی میان‌بر {n} را ندارد
 	No hairlines found on those pages	خط بسیار نازکی در آن صفحه‌ها یافت نشد
 	no header cells (TH)	بدون سلول‌های سرصفحه (TH)
@@ -2334,11 +2473,15 @@ calendar weekday	Mo	دو
 	No matches	بدون تطابق
 	No matches to replace	مطابقتی برای جایگزینی نیست
 	No matches.	بدون تطابق.
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	در مقیاس‌های مقایسه‌شده تطبیقی یافت نشد؛ مقیاس‌های سند بیش از حدند که همگی مقایسه شوند.
 	No matching tools	ابزار منطبقی نیست
 	No model credits were built into this copy.	هیچ اعتبار مدلی در این نسخه گنجانده نشده است.
 	No model installed yet — see the Models tab.	هنوز مدلی نصب نیست؛ زبانهٔ مدل‌ها را ببینید.
+	No next view	نمای بعدی وجود ندارد
 	No openly licensed document fonts found. Load a font file.	هیچ قلم سند با مجوز باز یافت نشد. یک فایل قلم بار‌گذاری کنید.
 	No order can fix a loop. Change one of the formulas.	هیچ ترتیبی حلقه را اصلاح نمی‌کند. یکی از فرمول‌ها را تغییر دهید.
+	No other scale in the document reads the same as the rescaled one.	مقیاس دیگری در سند مانند مقیاس تغییراندازه‌یافته خوانده نمی‌شود.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	مقیاس دیگری مانند {scale} خوانده نمی‌شود، پس صفحه‌هایش در هر صورت مقیاس اختصاصی می‌گیرند.
 	no output folder was chosen	هیچ پوشه خروجی انتخاب نشد
 	No page has text: the document appears to be images of pages	هیچ صفحه ای متن ندارد: به نظر می‌رسد سند تصویر‌هایی از صفحه‌ها باشد
 	No pages match those choices	هیچ صفحه ای با آن گزینه‌ها مطابقت ندارد
@@ -2353,6 +2496,7 @@ calendar weekday	Mo	دو
 	No plugins installed yet. Install a .wasm plug-in to extend PdfCraft.	هنوز افزونه‌ای نصب نیست. برای گسترش PdfCraft افزونهٔ ‎.wasm نصب کنید.
 	No plugins installed. A plugin is a single .wasm file; install one above.	افزونه‌ای نصب نیست. افزونه یک فایل ‎.wasm است؛ از بالا نصب کنید.
 	No preview	بدون پیش‌نمایش
+	No previous view	نمای قبلی وجود ندارد
 	No printers match.	چاپگر مطابقی نیست.
 	No printers were found. Check that the printer is installed and the print spooler is running, then open Print again.	هیچ چاپ‌گری پیدا نشد. بررسی کنید که چاپگر نصب شده و صف چاپ در حال اجراست، سپس دوباره چاپ را باز کنید.
 	No problems found	مشکلی یافت نشد
@@ -2381,6 +2525,7 @@ calendar weekday	Mo	دو
 	no such document	چنین سندی وجود ندارد
 	No suggestions	پیشنهادی نیست
 	no summary	بدون خلاصه
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	در {n} برچسب نخست، شکل برچسب‌داری یافت نشد. برچسب‌های سند بیش از حد خواندن PdfCraft است، پس شکل‌های بعدی فهرست نمی‌شوند.
 	No tools are shown. Choose them in Preferences.	ابزاری نمایش داده نمی‌شود. آن‌ها را در تنظیمات انتخاب کنید.
 	No tools match your search.	هیچ ابزاری با جست‌وجوی شما مطابقت ندارد.
 	No unlinked web addresses were found in the text	هیچ نشانی وب پیوندنشد‌های در متن پیدا نشد
@@ -2433,6 +2578,7 @@ scroll speed	Normal	عادی
 	nothing to redo	چیزی برای ازنو انجام دادن نیست
 	Nothing to undo	چیزی برای واگردانی نیست
 	nothing to undo	چیزی برای واگردانی نیست
+	Nothing was numbered: {reason}	چیزی شماره‌گذاری نشد: {reason}
 	November	نوامبر
 calendar date	November	نوامبر
 	Number	عدد
@@ -2441,8 +2587,10 @@ calendar date	November	نوامبر
 	Number of pages	تعداد صفحه‌ها
 	Number pages	شماره‌گذاری صفحه‌ها
 	Number pages…	شماره‌گذاری صفحه‌ها…
+	Numbered copies are written; the original files are not changed.	نسخه‌های شماره‌دار نوشته می‌شوند؛ پرونده‌های اصلی تغییر نمی‌کنند.
 	Numbered list	فهرست شمارهدار
 	OCR complete — no text recognized on this page.	OCR کامل شد؛ متنی در این صفحه تشخیص داده نشد.
+	OCR options	گزینه‌های OCR
 	OCR results rejected.	نتایج OCR رد شد.
 	October	اکتبر
 calendar date	October	اکتبر
@@ -2485,6 +2633,7 @@ animation effects	On	روشن
 	Only send if you trust this document and destination. GET puts form values in the URL.	فقط اگر به این سند و مقصد اعتماد دارید ارسال کنید. GET مقدارهای فرم را در نشانی می‌گذارد.
 	Only send if you trust this document and destination. The entire PDF leaves this computer.	فقط اگر به این سند و مقصد اعتماد دارید ارسال کنید. کل PDF از این رایانه خارج می‌شود.
 	Only send if you trust this document and destination. The form values leave this computer.	فقط اگر به این سند و مقصد اعتماد دارید ارسال کنید. مقدارهای فرم از این رایانه خارج می‌شوند.
+	Only text fields and check boxes with one export value can be copied into a grid	فقط فیلدهای متن و کادرهای انتخاب با یک مقدار صدور در شبکه کپی می‌شوند
 	Only the document's owner can change its security (open it with the permissions password)	فقط مالک سند می‌تواند امنیت آن را تغییر دهد (آن را با گذرواژه مجوز‌ها باز کنید)
 	Only the first {n} of each kind are listed.	فقط {n} مورد نخست از هر نوع فهرست می‌شود.
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	فقط محتوای صفحه تغییر می‌کند: پیوند‌ها، یادداشت‌ها، فیلد‌های فرم و نشانک‌های صفحه‌های اصلی باقی می‌مانند.
@@ -2536,6 +2685,7 @@ animation effects	On	روشن
 	Opening {name}…	در حال بازکردن {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	ترجیحات درایور چاپگر را باز می‌کند. آن‌ها برای هر چاپ از این رایانه ذخیره می‌شوند؛ تعداد نسخه، دورو، مقیاس خاکستری و کاغذ انتخاب‌شده در اینجا همچنان اعمال می‌شوند.
 	OpenType font programs need PDF 1.6, newer than {} allows	برنامه‌های قلم OpenType به PDF 1.6 نیاز دارند که جدیدتر از حد مجاز {} است
+	Operation:	عملیات:
 	Optical resolution {x} × {y} dpi.	وضوح نوری {x} × {y} نقطه در اینچ.
 	Optimization cancelled	بهینه‌سازی لغو شد
 	Optimization is already running	بهینه‌سازی از قبل در حال اجراست
@@ -2544,6 +2694,7 @@ animation effects	On	روشن
 	Optimize Scanned Documents	بهینه‌سازی اسناد اسک‌نشده
 	Optimize scanned documents	بهینه‌سازی اسناد پویش‌شده
 	Optimize scanned documents…	بهینه‌سازی اسناد اسکن شده…
+	Optimizing	در حال بهینه‌سازی
 	Optimizing… cleaning up	در حال بهینه‌سازی… پاک‌سازی
 	Optimizing… image {d} of {t}	در حال بهینه‌سازی… تصویر {d} از {t}
 	Optimizing… merging identical objects	در حال بهینه‌سازی… ادغام اشیای یکسان
@@ -2566,6 +2717,7 @@ animation effects	On	روشن
 	Origin:	مبدأ:
 	Original (lossless)	اصلی (بی‌اتلاف)
 	Original: replace pages	اصلی: جای‌گزینی صفحه‌ها
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	اصل: {n} صفحه. جایگزین: صفحه‌های {a} تا {b} از {m}.
 	other changes	تغییرات دیگر
 	Other colour…	رنگ دیگر…
 	Other elements alternate text	متن جایگزین سایر عناصر
@@ -2586,13 +2738,16 @@ animation effects	On	روشن
 	Output intents with profiles don't all share one profile	هدف‌های خروجی دارای نمایه، همگی نمایهٔ یکسانی ندارند
 	Output preview	پیش‌نمایش خروجی
 	Oval	بیضی
+	Overlay text source	منبع متن روکش
 	Owner password (no restrictions apply)	گذرواژه مالک (هیچ محدودیتی اعمال نمی‌شود)
 	Package: {name}	بسته: {name}
 	PAGE	صفحه
+	Page actions	کنش‌های صفحه
 	Page background	پس‌زمینه صفحه
 	Page Background & Tint	پس‌زمینه و ته‌رنگ صفحه
 	Page background: {mode} (click to cycle, right-click for tint settings)	پس‌زمینهٔ صفحه: {mode} (کلیک برای تغییر، راست‌کلیک برای تنظیمات ته‌رنگ)
 	Page Content	محتوای صفحه
+	Page content	محتوای صفحه
 	page content	محتوای صفحه
 	Page display	نمایش صفحه
 	Page display: {layout}	نمایش صفحه: {layout}
@@ -2601,9 +2756,14 @@ animation effects	On	روشن
 	Page information	اطلاعات صفحه
 	Page labels	برچسب‌های صفحه
 	Page layout	چیدمان صفحه
+	Page length	طول صفحه
 	Page maximum: {n}%	بیشینهٔ صفحه: {n}٪
 	Page navigation	پیمایش صفحه
+	Page navigation controls	کنترل‌های پیمایش صفحه
+	Page navigation controls moved to the rail	کنترل‌های پیمایش صفحه به نوار کناری منتقل شد
+	Page navigation controls moved to the top bar	کنترل‌های پیمایش صفحه به نوار بالا منتقل شد
 	Page number	شماره صفحه
+	Page number format	قالب شمارهٔ صفحه
 	Page Only	فقط صفحه
 	Page options	گزینه‌های صفحه
 	Page order	ترتیب صفحه‌ها
@@ -2627,13 +2787,18 @@ animation effects	On	روشن
 	Page X	X صفحه
 	Page Y	Y صفحه
 	Page {label}	صفحه {label}
+	page {list}	صفحهٔ {list}
 	Page {n}	صفحه {n}
 	page {n} is out of range (1–{count})	صفحهٔ {n} خارج از محدوده است (۱–{count})
 	Page {n} of {total}	صفحه {n} از {total}
 	Page {old} → Page {new}	صفحهٔ {old} ← صفحهٔ {new}
+	Page {pages}	صفحهٔ {pages}
 	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	صفحهٔ {pages} پس از افزودن پس‌زمینه تغییر کرده است، بنابراین زمینهٔ سفید خودش خاموش می‌ماند. روی کاغذ سفید همان ظاهر را دارد.
 	Page {pages} paints its own white backdrop, which would hide the background. Replace it	صفحهٔ {pages} زمینهٔ سفید خودش را می‌کشد که پس‌زمینه را پنهان می‌کند. جایگزین کن
 	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	محتوای صفحهٔ {page} بیش از توان خواندن PdfCraft است: بخشی از آن ترسیم نمی‌شود و فقط بخشی از متن آن یافتنی یا قابل رونوشت است.
+	Page {page}: {reading} {label}	صفحهٔ {page}: {reading} {label}
+	Page {page}: {reason}	صفحهٔ {page}: {reason}
+	Page {page}: {what}.	صفحهٔ {page}: {what}.
 	Page {p}	صفحهٔ {p}
 	Page {p} doesn't tab in structure order	صفحهٔ {p} به ترتیب ساختار پیمایش زبانه نمی‌شود
 	Page {p} has a trap network annotation (TrapNet)	صفحهٔ {p} یادداشت شبکهٔ تله (TrapNet) دارد
@@ -2663,10 +2828,13 @@ animation effects	On	روشن
 	Pages that couldn't be read: {n}	صفحه‌های خوانده‌نشده: {n}
 	Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual.	صفحه‌های دارای قلم Type 3 به‌صورت تصویر چاپ می‌شوند، زیرا Windows ممکن است هنگام چاپ آن‌ها PdfCraft را ببندد. بقیهٔ صفحه‌ها معمول چاپ می‌شوند.
 	Pages to Print	صفحه‌ها برای چاپ
+	Pages to read	صفحه‌های موردنظر برای خواندن
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	صفحه‌هایی که متنشان خوانده نشد: {n}. نتیجه‌ای در آن‌ها فهرست نمی‌شود.
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	صفحه‌های دارای پیوند، یادداشت یا فیلد باید به ترتیب ساختار تب شوند. اصلاح، ترتیب تب هر صفحه را روی استفاده از ساختار سند تنظیم می‌کند.
 	Pages with renderable text are left alone and reported as skipped	صفحه‌های دارای متن قابل رندر بدون تغییر می‌مانند و ردشده گزارش می‌شوند
 	Pages without a TrimBox	صفحه‌های بدون TrimBox
+	pages {list}	صفحه‌های {list}
+	Pages {pages}	صفحه‌های {pages}
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	صفحه‌های {pages} پس از افزودن پس‌زمینه تغییر کرده‌اند، بنابراین زمینهٔ سفید خودشان خاموش می‌ماند. روی کاغذ سفید همان ظاهر را دارند.
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	صفحه‌های {pages} زمینهٔ سفید خودشان را می‌کشند که پس‌زمینه را پنهان می‌کند. جایگزین کن
 	Pages:	صفحه‌ها:
@@ -2680,6 +2848,7 @@ animation effects	On	روشن
 	Paper:	کاغذ:
 	Paragraph spacing	فاصله بند‌ها
 	Part of	بخشی از
+	part of the content isn't drawn	بخشی از محتوا ترسیم نمی‌شود
 	Part of this page isn't shown: its content goes past the most PdfCraft draws for one page.	بخشی از این صفحه نمایش داده نمی‌شود: محتوای آن از بیشترین مقداری که PdfCraft برای یک صفحه می‌کشد فراتر می‌رود.
 	Passed	موفق
 	Password & Security	گذرواژه و امنیت
@@ -2714,8 +2883,10 @@ animation effects	On	روشن
 	PDF version	نگارش PDF
 	PDF, images and text	PDF، تصاویر و متن
 	PDF, images, text and Office documents	PDF، تصاویر، متن و اسناد Office
+	PDF/A and PDF/UA	PDF/A و PDF/UA
 	PDF/A and standards advice	راهنمای PDF/A و استانداردها
 	PDF/A embeds the output intent's ICC profile: choose a profile file	PDF/A نمایهٔ ICC هدف خروجی را تعبیه می‌کند: فایل نمایه‌ای انتخاب کنید
+	PDF/A problems	مشکلات PDF/A
 	PDF/A…	PDF/A…
 	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 نمایهٔ ICC شرایط چاپ را تعبیه می‌کند: فایل نمایه‌ای انتخاب کنید
 	PDF/X…	PDF/X…
@@ -2742,6 +2913,9 @@ animation effects	On	روشن
 	Photometric	نورسنجی
 	Pick a tool in the quick bar, or type above.	ابزاری در نوار سریع انتخاب کنید، یا در بالا تایپ کنید.
 	Pick page position	انتخاب موقعیت صفحه
+	Picked picture	تصویر انتخاب‌شده
+	Picture	تصویر
+	Pictures	تصاویر
 	Pictures cover pages {pages} (scans?), so the background won't show there.	تصاویر صفحه‌های {pages} را پوشانده‌اند (اسکن‌اند؟)، بنابراین پس‌زمینه آنجا دیده نمی‌شود.
 	Pictures need alternate text that describes them, or must be marked decorative. Add alternate text to each figure.	تصویر‌ها به متن جای‌گزینی نیاز دارند که آن‌ها را توصیف کند، یا باید تزئینی علامت‌گذاری شوند. به هر شکل متن جایگزین بی‌فزایید.
 	Pictures on those pages are recognized too; words already in the page's text are not added again	تصویر‌های آن صفحه‌ها نیز تشخیص داده می‌شوند؛ واژه‌هایی که از قبل در متن صفحه هستند دوباره افزوده نمی‌شوند
@@ -2753,6 +2927,7 @@ animation effects	On	روشن
 	Pin a folder…	سنجاق کردن پوشه…
 	Pin a tool…	سنجاق‌کردن ابزار…
 	Pin folder to Home…	سنجاق کردن پوشه به خانه…
+	Pin tab	سنجاق کردن زبانه
 	Pin to Home	سنجاق‌کردن به خانه
 	Pin tools to Home	سنجاق‌کردن ابزارها به خانه
 	Pin your favorite tools here for quick access.	ابزارهای دلخواه را برای دسترسی سریع اینجا سنجاق کنید.
@@ -2830,6 +3005,7 @@ animation effects	On	روشن
 	Print (⌘P)	چاپ (⌘P)
 	Print area…	ناحیهٔ چاپ…
 	Print as image	چاپ به‌صورت تصویر
+	Print colours as black	چاپ رنگ‌ها به‌صورت سیاه
 	Print in grayscale	چاپ در مقیاس خاکستری
 	Print page border	چاپ حاشیه صفحه
 	Print pages	چاپ صفحه‌ها
@@ -2851,6 +3027,7 @@ animation effects	On	روشن
 	Printing allowed	چاپ مجاز
 	Printing condition:	شرایط چاپ:
 	Prints only the area you dragged on the page, fitted to the sheet without stretching.	فقط ناحیهٔ کشیده‌شده روی صفحه را بدون کشیدگی متناسب با برگ چاپ می‌کند.
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	صفحه‌ها را به‌صورت تصاویر کاملاً سیاه‌وسفید چاپ می‌کند: هرچیز غیرسفید، سیاه یکدست چاپ می‌شود و شبکهٔ خاکستری ندارد.
 	Privacy	حریم خصوصی
 	Private data of other applications	داده‌های خصوصی سایر برنامه‌ها
 	Producer	تولید‌کننده
@@ -2866,6 +3043,7 @@ animation effects	On	روشن
 	Protect with password	محافظت با گذرواژه
 	Protected: the combined file won't keep its security settings	محافظت‌شده: فایل ترکیب‌شده تنظیمات امنیتی خود را حفظ نخواهد کرد
 	Provider	ارائه‌دهنده
+	pt	pt
 	Public domain	مالکیت عمومی
 	Public key	کلید عمومی
 certificate	Public key	کلید عمومی
@@ -2919,6 +3097,7 @@ certificate	Public key	کلید عمومی
 	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	{names} را می‌خواند که به نوبه خود آن را می‌خوانند. هیچ ترتیبی حلقه را اصلاح نمی‌کند: یکی از فرمول‌ها را تغییر دهید.
 	Reads {name}, which calculates later, so it shows an old value.	{name} را می‌خواند که بعد‌تر محاسبه می‌شود، پس مقدار قدیمی را نشان می‌دهد.
 	Reads {name}, which the form doesn't have, so it gets no value there.	{name} را می‌خواند که در فرم وجود ندارد، پس از آن مقداری نمی‌گیرد.
+	Real distance	فاصلهٔ واقعی
 	Real length	طول واقعی
 	Reason	دلیل
 	Reason: 	دلیل: 
@@ -2941,6 +3120,7 @@ certificate	Public key	کلید عمومی
 	Recognized {n} words	{n} واژه باز‌شناسی شد
 	Recognized {w} words in 1 file	{w} واژه در ۱ فایل باز‌شناسی شد
 	Recognized {w} words in {n} files	{w} واژه در {n} فایل باز‌شناسی شد
+	Recognizing text	در حال تشخیص متن
 	Recognizing text… file {d} of {t}	در حال باز‌شناسی متن… فایل {d} از {t}
 	Recognizing text… page {d} of {t}	در حال باز‌شناسی متن… صفحه {d} از {t}
 	Recolour images	رنگ‌آمیزی دوبارهٔ تصاویر
@@ -2954,6 +3134,7 @@ certificate	Public key	کلید عمومی
 	Redact pages	سیاه‌کردن صفحه‌ها
 	Redact pages…	سیاه‌کردن صفحه‌ها…
 	Redact text and images	سیاه‌کردن متن و تصاویر
+	Redacted area	ناحیهٔ اطلاعات‌زدایی‌شده
 	Redacted area fill colour:	رنگ پر‌کردن ناحیه سیاه‌شده:
 	Redaction checklist	فهرست بررسی پوشاندن اطلاعات
 	Redaction code:	کد سیاه‌کردن:
@@ -3003,6 +3184,7 @@ certificate	Public key	کلید عمومی
 	Remove control point	حذف نقطهٔ کنترل
 	Remove Crop	حذف برش
 	Remove crop	حذف برش
+	Remove from group	حذف از گروه
 	Remove from hotbar	حذف از نوار دسترسی سریع
 	Remove from Recent	حذف از موارد اخیر
 	Remove header & footer	حذف سرصفحه و پاصفحه
@@ -3071,6 +3253,7 @@ certificate	Public key	کلید عمومی
 	Replace document colours	جای‌گزینی رنگ‌های سند
 	Replace image	جای‌گزینی تصویر
 	Replace Image…	جای‌گزینی تصویر…
+	Replace it	جایگزینی آن
 	Replace page	جای‌گزینی صفحه
 	Replace Pages	جای‌گزینی صفحه‌ها
 	Replace pages	جای‌گزینی صفحه‌ها
@@ -3086,6 +3269,7 @@ review-suggestion	Replace text	جایگزینی متن
 review-suggestion	Replacement text	متن جایگزین
 	Replacement: pages of {name}	جایگزین: صفحه‌های {name}
 	Replaces the existing one on those pages.	مورد موجود در آن صفحه‌ها را جایگزین می‌کند.
+	Replaces this header and footer, and no other.	فقط این سرصفحه و پابرگ را جایگزین می‌کند، نه بقیه را.
 	Replace…	جایگزینی…
 	Replacing images arrives on the web with image file pickers	جای‌گزینی تصویر‌ها در نسخه وب با انتخابگر فایل تصویر ارائه می‌شود
 	Replacing images on page {p} arrives on the web with image pickers ({i})	جای‌گزینی تصویر‌ها در صفحه {p} در نسخه وب با انتخابگر تصویر ارائه می‌شود ({i})
@@ -3147,6 +3331,7 @@ review-suggestion	Replacement text	متن جایگزین
 	Right Edge	لبه راست
 	Right Footer Text	متن پاصفحه راست
 	Right Header Text	متن سرصفحه راست
+	Right margin	حاشیهٔ راست
 	Right to left (RTL)	راست به چپ (RTL)
 	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	برای رنگ، ویژگی‌ها… (رنگ، ضخامت، برچسب، همهٔ صفحه‌ها) و حذف، روی راهنما راست‌کلیک کنید. دوبار کلیک نیز ویژگی‌ها را باز می‌کند.
 	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	راست‌کلیک روی خط‌کش > ذخیرهٔ راهنماها به‌عنوان مجموعه…، راهنماها، واحد و در صورت تمایل شبکه را با نام و میان‌بر حفظ می‌کند. {first} … {last} مجموعه را روی هر سند نشان یا پنهان می‌کند؛ «ویرایش در سند» آن را به راهنماهای جابه‌جاشدنی تبدیل می‌کند.
@@ -3179,6 +3364,7 @@ review-suggestion	Replacement text	متن جایگزین
 	Rotate view clockwise ({key})	چرخش نما در جهت ساعتگرد ({key})
 	Rotate view clockwise (⇧⌘+)	چرخش نما در جهت عقربه‌های ساعت (⇧⌘+)
 	Rotate view counterclockwise	چرخش نما در جهت پادساعتگرد
+	Rotation presets	پیش‌تنظیم‌های چرخش
 	Rounded	گرد
 	ROVER vote	رأی ROVER
 	Row spacing	فاصله سطر‌ها
@@ -3188,6 +3374,7 @@ review-suggestion	Replacement text	متن جایگزین
 	Rule	قاعده
 	Rule Name	نام قاعده
 	Rulers, guides and grid	خط‌کش‌ها، راهنماها و شبکه
+	Rules	قواعد
 	Run	اجرا
 	Run a JavaScript	اجرای یک JavaScript
 	Run form script	اجرای اسکریپت فرم
@@ -3233,13 +3420,16 @@ calendar weekday	Sa	شن
 	Save as…	ذخیره به‌عنوان…
 	Save attachment…	ذخیره پیوست…
 	Save changes to “{name}” before closing?	تغییرات «{name}» پیش از بستن ذخیره شود؟
+	Save changes to “{name}” before quitting?	تغییرات «{name}» پیش از خروج ذخیره شوند؟
 	Save changes?	تغییرات ذخیره شود؟
+	Save copies	ذخیرهٔ نسخه‌ها
 	Save email draft…	ذخیرهٔ پیش‌نویس ایمیل…
 	Save file	ذخیره فایل
 	Save guides as a set	ذخیرهٔ راهنماها به‌عنوان مجموعه
 	Save guides as a set…	ذخیرهٔ راهنماها به‌عنوان مجموعه…
 	Save image	ذخیره تصویر
 	Save Image As…	ذخیره تصویر به‌عنوان…
+	Save image as…	ذخیرهٔ تصویر با نام…
 	Save initials first	ابتدا حروف اول را ذخیره کن
 	Save measurement	ذخیرهٔ اندازه‌گیری
 	Save model file	ذخیرهٔ فایل مدل
@@ -3260,7 +3450,9 @@ calendar weekday	Sa	شن
 	Saved measurements	اندازه‌گیری‌های ذخیره‌شده
 	Saved measurements keep their original scale.	اندازه‌گیری‌های ذخیره‌شده مقیاس اصلی خود را حفظ می‌کنند.
 	Saved measurements.	اندازه‌گیری‌های ذخیره‌شده.
+	Saved measurements: {n}	اندازه‌گیری‌های ذخیره‌شده: {n}
 	Saved Settings	تنظیمات ذخیره‌شده
+	Saved signatures	امضاهای ذخیره‌شده
 	Saved the print-ready PDF to {path}	PDF آماده چاپ در {path} ذخیره شد
 	Saved {name}	{name} ذخیره شد
 	Saved {name} and verified it: it conforms to {level}.	{name} ذخیره و تأیید شد: با {level} سازگار است.
@@ -3278,7 +3470,9 @@ calendar weekday	Sa	شن
 	Scale corner {n}	تغییر مقیاس گوشهٔ {n}
 	Scale description	توضیح مقیاس
 	Scale object	تغییر مقیاس شیء
+	Scale Pages	تغییر مقیاس صفحه‌ها
 	Scale relative to target page	مقیاس نسبت به صفحه هدف
+	Scaled pages use	صفحه‌های تغییرمقیاس‌یافته استفاده می‌کنند از
 	Scan	اسکن
 	Scan & OCR	پویش و OCR
 	Scan and text recognition	اسکن و تشخیص متن
@@ -3333,6 +3527,7 @@ calendar weekday	Sa	شن
 	Search all tools…	جست‌وجوی همهٔ ابزارها…
 	Search comments	جستوجوی یادداشت‌ها
 	Search complete.	جست‌وجو کامل شد.
+	Search for	جست‌وجوی
 	Search panel	پنل جست‌وجو
 	Search printers	جست‌وجوی چاپگرها
 	Search results	نتایج جستوجو
@@ -3356,6 +3551,7 @@ calendar weekday	Sa	شن
 	Security settings must allow assistive technology to read the content ("Enable text access for screen reader devices"). Change the document's security to allow it.	تنظیمات امنیت باید به فناوری کمکی اجازه دهد محتوا را بخواند («فعال‌کردن دسترسی متنی برای دستگاه‌های صفحه خوان»). امنیت سند را تغییر دهید تا اجازه داده شود.
 	Security will be removed when you save	با ذخیره کردن، امنیت برداشته می‌شود
 	Select (V)	انتخاب (V)
+	Select a comment to copy	نظری برای کپی انتخاب کنید
 	Select a file first	نخست یک فایل انتخاب کنید
 	Select a file for the stamp	یک فایل برای مهر انتخاب کنید
 	Select a password-protected file first	نخست یک فایل محافظت‌شده با گذرواژه انتخاب کنید
@@ -3366,17 +3562,21 @@ calendar weekday	Sa	شن
 	Select Action:	انتخاب کنش:
 	Select all	انتخاب همه
 	Select all pages (Organize)	انتخاب همه صفحه‌ها (سازمان‌دهی)
+	Select an image to see its properties.	برای دیدن ویژگی‌ها تصویری انتخاب کنید.
 	Select at least one other page.	دست‌کم یک صفحهٔ دیگر انتخاب کنید.
 	Select at most 1000 objects at a time.	حداکثر ۱۰۰۰ شیء را در یک زمان انتخاب کنید.
 	Select data files to merge	فایل‌های داده برای ادغام را انتخاب کنید
 	Select files to compare	انتخاب فایل‌ها برای مقایسه
 	Select format category:	دسته قالب را انتخاب کنید:
 	Select Icon	انتخاب آیکون
+	Select one field to copy it into a grid	یک فیلد برای کپی در شبکه انتخاب کنید
 	Select page {label}	انتخاب صفحه {label}
 	Select pages	انتخاب صفحه‌ها
 	Select text on one page to use this action	برای این کنش، متن را در یک صفحه انتخاب کنید
+	Select text, a picture or a comment to copy	متن، تصویر یا نظری برای کپی انتخاب کنید
 	Select text, a text box or an image first	ابتدا متن، کادر متن یا تصویر انتخاب کنید
 	Select the items to remove from this document.	مواردی را برای حذف از این سند انتخاب کنید.
+	Select the text it should mark first	ابتدا متنی را که باید علامت بزند انتخاب کنید
 	Select the {n} pages with a match, for Extract, Print or Delete	انتخاب {n} صفحهٔ دارای نتیجه، برای استخراج، چاپ یا حذف
 	Select Tool	ابزار انتخاب
 	Select tool	ابزار انتخاب
@@ -3385,6 +3585,9 @@ calendar weekday	Sa	شن
 	Selected area	ناحیهٔ انتخاب‌شده
 	Selected area (page {page}, {size})	ناحیهٔ انتخاب‌شده (صفحهٔ {page}، {size})
 	Selected image files: {count}	فایل‌های تصویری انتخاب‌شده: {count}
+	Selected link	پیوند انتخاب‌شده
+	Selected object	شیء انتخاب‌شده
+	Selected objects	اشیای انتخاب‌شده
 	Selected points: {n}	نقطه‌های انتخاب‌شده: {n}
 	Selected unit	واحد انتخاب‌شده
 	Selecting a result applies this query to the destination’s Find.	انتخاب نتیجه این پرس‌وجو را در «یافتن» مقصد اعمال می‌کند.
@@ -3457,6 +3660,7 @@ certificate	SHA-1 digest	چکیده SHA-1
 certificate	SHA-256 digest	چکیده SHA-256
 	Shadings	سایه زنی‌ها
 	Shared Field Properties	ویژگی‌های مشترک فیلد‌ها
+	Shared Measuring Scale	مقیاس اندازه‌گیری مشترک
 	Sheet {s} of {n}	برگ {s} از {n}
 	Sheets	برگ‌ها
 	Sheets printed: {done} of {total}	برگ‌های چاپ‌شده: {done} از {total}
@@ -3468,6 +3672,7 @@ key	Shift	Shift
 	Shift- or Ctrl/Command-click to select several fields.	برای انتخاب چند فیلد، با Shift یا Ctrl/Command کلیک کنید.
 	Shift-click to select several objects. Drag empty space to select an area.	برای انتخاب چند شیء، با Shift کلیک کنید. برای انتخاب یک ناحیه، فضای خالی را بکشید.
 	ships in milestone {m}	در نقطهعطف {m} ارائه می‌شود
+	Show a basic title bar for the window buttons instead of the tab strip.	نمایش نوار عنوان ساده برای دکمه‌های پنجره به‌جای نوار زبانه‌ها.
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	به‌جای نوار زبانه‌ها، یک نوار عنوان ساده برای دکمه‌های پنجره نمایش دهید. GNOME برای برنامه‌ها نوار عنوان نمی‌کشد، بنابراین این یکی از پوسته آن پیروی نمی‌کند.
 	Show a field	نمایش یک فیلد
 	Show a notice when a document is secured	نمایش اعلان وقتی سند محافظت شده است
@@ -3536,6 +3741,8 @@ key	Shift	Shift
 	Signature is valid:	امضا معتبر است:
 	Signature locked into the page.	امضا در صفحه قفل شد.
 	Signature panel	پنل امضا
+	Signature photo	عکس امضا
+	Signature preview	پیش‌نمایش امضا
 	Signature valid	امضای معتبر
 	Signature validity is unknown	اعتبار امضا ناشناخته است
 	Signature validity is UNKNOWN:	اعتبار امضا ناشناخته است:
@@ -3579,6 +3786,7 @@ key	Shift	Shift
 	Skip files that already have text	ردکردن فایل‌های دارای متن
 	Skip pages that already have text	ردکردن صفحه‌های دارای متن
 	Skip Rule	نادیده‌گرفتن قانون
+	Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page.	هنگام انتخاب و کپی، متن پایین هر صفحه را رد کن. برای شامل کردن کل صفحه ۰ بگذارید.
 	Skipped	نادیده‌گرفته‌شده
 	skipped	ردشده
 	Slash	اسلش
@@ -3586,6 +3794,7 @@ scroll speed	Slow	کند
 	Smaller files for screens and email. Images above 225 ppi are reduced to 150 ppi, JPEG quality 60; line art may lose detail.	فایل‌های کوچک‌تر برای نمایشگر و ایمیل. وضوح تصاویر بالاتر از ۲۲۵ پیکسل در اینچ به ۱۵۰ و کیفیت JPEG به ۶۰ کاهش می‌یابد؛ طرح خطی ممکن است جزئیات از دست بدهد.
 	Smaller pages	صفحه‌های کوچک‌تر
 	Smaller text	متن کوچک‌تر
+	Smaller Thumbnails	بندانگشتی‌های کوچک‌تر
 	Smaller thumbnails	بندانگشتی‌های کوچک‌تر
 	Smart card  ·  	کارت هوشمند ·
 	Snap	چسبیدن
@@ -3596,6 +3805,7 @@ scroll speed	Slow	کند
 	Snap to grid	چسبیدن به شبکه
 	Snap to points and lines (Alt skips it)	چسبیدن به نقطه‌ها و خط‌ها (Alt موقتاً غیرفعال می‌کند)
 	Snapping	چسبیدن
+	Snapshot area	ناحیهٔ عکس فوری
 	Social Security Number	شماره امنیت اجتماعی
 	Social Security Numbers	شماره‌های امنیت اجتماعی
 	Soft dark	تیرهٔ ملایم
@@ -3620,6 +3830,7 @@ key	Space	فاصله
 	Spacing between copies	فاصلهٔ میان نسخه‌ها
 	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	فاصله‌گذاری، افست، زیربخش‌ها، رنگ و ضخامت در تنظیمات > واحدها و راهنماها هستند.
 	spans two paragraphs	دو پاراگراف را در بر می‌گیرد
+	Special:	ویژه:
 	Speed:	سرعت:
 	Spelling checks stay on this device.	بررسی املا روی همین دستگاه می‌ماند.
 	Spelling dictionary unavailable	واژه‌نامهٔ املا موجود نیست
@@ -3627,11 +3838,13 @@ key	Space	فاصله
 	Spelling marks do not change the document. Right-click an underlined word for suggestions.	علامت‌های املا سند را تغییر نمی‌دهند. برای پیشنهادها روی واژهٔ زیرخط‌دار راست‌کلیک کنید.
 	Spelling suggestions	پیشنهادهای املا
 	Split	تفکیک
+	Split by	تقسیم بر اساس
 	Split document	تقسیم سند
 	Split document…	تقسیم سند…
 	Split down	تقسیم به پایین
 	Split into files…	تقسیم به فایل‌ها…
 	Split right	تقسیم به راست
+	Split view documents	اسناد نمای تقسیم‌شده
 	Spot colour {}	رنگ نقطه‌ای {}
 	Spot colours	رنگ‌های نقطه‌ای
 	Spreadsheet (.xlsx)	صفحه گسترده (.xlsx)
@@ -3656,7 +3869,9 @@ document scrollbar width	Standard	استاندارد
 	Start	شروع
 action wizard	Start	شروع
 	Start Checking	شروع بررسی
+	Start number	شمارهٔ آغاز
 	Start page number	شماره صفحه شروع
+	Step to add	گام افزودن
 	Steps	گام‌ها
 	Stick to a side:	اتصال به ضلع:
 	Sticky note	یادداشت چسبان
@@ -3676,6 +3891,7 @@ action wizard	Start	شروع
 	Straighten skewed text lines	صاف‌کردن خطوط کج متن
 	Straighten the page	صاف‌کردن صفحه
 	Straightens skewed text lines before reading	پیش از خواندن، خطوط کج متن را صاف می‌کند
+	Strategy	راهبرد
 	Strength: {s}	قدرت: {s}
 	Strikethrough	خط خوردگی
 	Strikethrough text	خط خوردگی متن
@@ -3693,6 +3909,7 @@ certificate	Subject	دارنده
 	Submit XFDF data	ارسال دادهٔ XFDF
 	Subtle background	پس‌زمینهٔ ملایم
 	Success	موفق
+	Suffix	پسوند
 	Suggest edits	پیشنهاد ویرایش
 	Suggestions	پیشنهادها
 	sum (+)	مجموع (+)
@@ -3701,17 +3918,21 @@ certificate	Subject	دارنده
 	Summarize Options	گزینه‌های خلاصه‌سازی
 	Summarize with AI	خلاصه‌سازی با هوش مصنوعی
 	Summary: {errors} errors, {warnings} warnings, {info} information	خلاصه: {errors} خطا، {warnings} هشدار، {info} اطلاع
+	Supported files	پرونده‌های پشتیبانی‌شده
 	Surfaces	سطح‌ها
 	Swap width and height	جابه‌جایی عرض و ارتفاع
 	Switch light / dark theme	تغییر بین پوسته روشن / تیره
 	Switch page theme	تغییر پوستهٔ صفحه
 	Switch the scanner off and on again, wait until it is ready, then choose Continue.	پویشگر را خاموش و روشن کنید، منتظر آماده‌شدن بمانید و «ادامه» را انتخاب کنید.
 	Switch the scanner off and on again, wait until it is ready, then choose Try again.	پویشگر را خاموش و روشن کنید، منتظر آماده‌شدن بمانید و «تلاش دوباره» را انتخاب کنید.
+	Switch to a document tab first	ابتدا به زبانهٔ سند بروید
+	Switch to List view to change the pages it takes	برای تغییر صفحه‌های مورد استفاده به نمای فهرست بروید
 	Switch to List view to change the pages it takes.	برای تغییر صفحه‌هایی که برمی‌دارد، به نمای فهرستی بروید.
 	Switch to two-page view first to show the cover page	برای نمایش صفحهٔ جلد، ابتدا به نمایش دوصفح‌های بروید
 	System default	پیش‌فرض سیستم
 	System font	قلم سیستم
 	System print dialog…	پنجرهٔ چاپ سیستم…
+	Tab group	گروه زبانه‌ها
 	Tab Order	ترتیب زبانه
 	Tab order	ترتیب تب
 	Tab order by columns	ترتیب زبانه بر اساس ستون‌ها
@@ -3722,6 +3943,7 @@ certificate	Subject	دارنده
 	Tab order: by rows	ترتیب زبانه: بر اساس ردیف‌ها
 	Tab order: move a field with its arrows.	ترتیب تب: یک فیلد را با فلش‌هایش جابهجا کنید.
 	Tab: the next target under the pointer	Tab: هدف بعدی زیر نشانگر
+	Table cells	خانه‌های جدول
 	Table cells belong in a row. Fix the table's tags.	خانه‌های جدول درون سطر قرار می‌گیرند. برچسب‌های جدول را اصلاح کنید.
 	Table rows belong directly in a table or its head, body or foot. Fix the table's tags.	سطر‌های جدول مستقیماً به جدول یا سر، بدنه یا پای آن تعلق دارند. برچسب‌های جدول را اصلاح کنید.
 	Tables become cells; numbers, amounts, percentages and dates become values Excel can compute with, shown as on the page.	جدول‌ها به خانه‌ها تبدیل می‌شوند؛ عددها، مبلغ‌ها، درصدها و تاریخ‌ها به مقدارهای قابل محاسبه در Excel، با نمایش مشابه صفحه تبدیل می‌شوند.
@@ -3731,6 +3953,7 @@ certificate	Subject	دارنده
 	Tag annotation	برچسب‌گذاری یادداشت
 	Tag content as {type}	برچسب‌گذاری محتوا به‌عنوان {type}
 	Tag form fields	برچسب‌گذاری فیلد‌های فرم
+	Tag properties	ویژگی‌های برچسب
 	Tag type	نوع برچسب
 	Tagged annotations	یادداشت‌های برچسبدار
 	Tagged content	محتوای برچسبدار
@@ -3749,10 +3972,12 @@ certificate	Subject	دارنده
 	Text alignment:	تراز‌بندی متن:
 	Text and added items can't be deleted with this selection.	متن و موارد افزوده‌شده با این انتخاب حذف نمی‌شوند.
 	Text box	جعبه متن
+	Text box actions	کنش‌های کادر متن
 	Text box width	عرض کادر متن
 	Text box width in millimetres	عرض کادر متن به میلی‌متر
 	Text Color:	رنگ متن:
 	Text direction	جهت متن
+	Text drawn as a clipping mask	متن ترسیم‌شده به‌صورت ماسک برش
 	Text editing line	خط ویرایش متن
 	Text extends outside the frame.	متن از کادر بیرون می‌زند.
 	Text field	فیلد متن
@@ -3794,6 +4019,7 @@ calendar weekday	Th	پن
 	The bed scans one page at a time. Scan one front, flip it, then scan its reverse side.	بستر هر بار یک صفحه را اسکن می‌کند. یک رو را اسکن کنید، برگردانید و پشت آن را اسکن کنید.
 	The bleed is {} mm on its narrowest side	لبهٔ اضافهٔ برش در باریک‌ترین سمت {} میلی‌متر است
 	The bookmarks have no language: the document sets none (Lang)	نشانک‌ها زبان ندارند: سند زبان (Lang) تعیین نکرده است
+	The browser's print dialog decides copies, two-sided printing and colour.	کادر چاپ مرورگر، تعداد نسخه، چاپ دورو و رنگ را تعیین می‌کند.
 	The built-in engine (pure Rust)	موتور داخلی (کاملاً Rust)
 @plural	The calculation order has {n} entry that calculates nothing. Fix order removes it.|The calculation order has {n} entries that calculate nothing. Fix order removes them.	ترتیب محاسبه {n} مورد دارد که چیزی محاسبه نمی‌کند. «اصلاح ترتیب» آن را حذف می‌کند.|ترتیب محاسبه {n} مورد دارد که چیزی محاسبه نمی‌کنند. «اصلاح ترتیب» آن‌ها را حذف می‌کند.
 	The catalog has no metadata stream (XMP)	کاتالوگ جریان فراداده (XMP) ندارد
@@ -3814,11 +4040,15 @@ calendar weekday	Th	پن
 	The comment being edited no longer exists, so its text was not saved.	نظر در حال ویرایش دیگر وجود ندارد، بنابراین متن آن ذخیره نشد.
 	The copied comments are larger than this page; they were placed as they are	یادداشت‌های رونوشت‌شده از این صفحه بزرگ‌ترند؛ همان‌طور که هستند قرار گرفتند
 	The copy to attach couldn't be written: {e}	نوشتن نسخهٔ پیوست ممکن نشد: {e}
+	the copy {name} would replace an original	نسخهٔ {name} جایگزین یک اصل می‌شود
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	برای این تعداد صفحه، خزش صفحه‌های داخلی‌ترین برگ را بیش از حد جابه‌جا می‌کند. خزش را کاهش دهید.
+	The date language can't be used.	زبان تاریخ قابل‌استفاده نیست.
+	The date pattern can't be used.	الگوی تاریخ قابل‌استفاده نیست.
 	The default optional content configuration (D) has no Name	پیکربندی پیش‌فرض محتوای اختیاری (D) فاقد Name است
 	The desktop portal's file chooser isn't running ({packages}). Check it with systemctl --user status {first}, or log out and back in.	انتخابگر فایل درگاه رومیزی اجرا نیست ({packages}). با systemctl --user status {first} بررسی کنید یا خارج و دوباره وارد شوید.
 	The device's digital ID isn't available any more; start signing again to list it.	شناسهٔ دیجیتال دستگاه دیگر موجود نیست؛ برای فهرست‌کردن دوباره، امضا را از نو آغاز کنید.
 	The display datum transformation is approximate.	تبدیل مبنای مختصات نمایش تقریبی است.
+	The dock does not allow that change to this panel	چیدمان پنل‌ها اجازهٔ این تغییر را نمی‌دهد
 	The Dock shows it the next time PdfCraft opens.	Dock در اجرای بعدی PdfCraft آن را نشان می‌دهد.
 	The document can't be converted: {}	تبدیل سند ممکن نیست: {}
 	The document changed while it was being signed, so the signature wasn't saved.	سند هنگام امضا تغییر کرد، بنابراین امضا ذخیره نشد.
@@ -3856,6 +4086,7 @@ calendar weekday	Th	پن
 	The document isn't tagged, so none of its content is	سند برچسبدار نیست، بنابراین هیچ یک از محتوای آن نیز برچسب ندارد
 	The document now conforms to {level}; save it to keep the changes	سند اکنون با {level} منطبق است؛ برای حفظ تغییرات آن را ذخیره کنید
 	The document opens without a password; this password is needed to change the restrictions. It's applied when you save.	سند بدون گذرواژه باز می‌شود؛ این گذرواژه برای تغییر محدودیت‌ها لازم است. هنگام ذخیره اعمال می‌شود.
+	The document refused these properties. Correct them and try again.	سند این ویژگی‌ها را نپذیرفت. اصلاح کنید و دوباره تلاش کنید.
 	The document sets no language (Lang), and neither do its tags	سند و برچسب‌هایش هیچ زبانی (Lang) تعیین نکرده‌اند
 	The document uses both H and numbered headings (H1–H6)	سند هم از H و هم از عنوان‌های شماره‌دار (H1–H6) استفاده می‌کند
 	The document uses CMYK colour: choose the ICC profile of a CMYK printing condition for its output intent	سند از رنگ CMYK استفاده می‌کند: نمایهٔ ICC شرایط چاپ CMYK را برای هدف خروجی انتخاب کنید
@@ -3869,6 +4100,7 @@ calendar weekday	Th	پن
 	The document's security settings don't allow filling in form fields	تنظیمات امنیتی سند اجازه پر کردن فیلد‌های فرم را نمی‌دهد
 	The document's security settings don't allow printing	تنظیمات امنیتی سند چاپ را مجاز نمی‌داند
 	The document's security settings don't allow this change	تنظیمات امنیتی سند این تغییر را مجاز نمی‌داند
+	The document's XMP metadata held the redacted text and was removed.	فرادادهٔ XMP سند حاوی متن اطلاعات‌زدایی‌شده بود و حذف شد.
 	The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself.	پیش‌نویس پیوست‌های PDF دارد. آن را با برنامهٔ ایمیل پشتیبان پیش‌نویس ‎.eml باز کنید؛ در Outlook.com پیامی بسازید و PDFهای ذخیره‌شده را خودتان پیوست کنید.
 	The driver may accept a turn and leave the picture as it was.	ممکن است درایور چرخش را بپذیرد اما تصویر را بدون تغییر بگذارد.
 	The driver reports a paper jam.	درایور گیرکردن کاغذ را گزارش می‌کند.
@@ -3883,18 +4115,23 @@ calendar weekday	Th	پن
 	The feeder took more than one sheet.	تغذیه‌کننده بیش از یک برگ برداشت.
 	The field properties could not be changed.	ویژگی‌های فیلد تغییر نکردند.
 	The field properties dialog is no longer open.	پنجرهٔ ویژگی‌های فیلد دیگر باز نیست.
+	The field table could not be added.	افزودن جدول فیلد ممکن نشد.
 	The field {name} no longer exists.	فیلد {name} دیگر وجود ندارد.
 	The fields this signature locked ({names}) can be changed again.	فیلدهای قفل‌شده توسط این امضا ({names}) دوباره تغییرپذیرند.
 	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	فایل با خط سرآیند %PDF-1.0 تا %PDF-1.7 آغاز نمی‌شود
 	The file has a reference XObject (Ref)	فایل XObject ارجاعی (Ref) دارد
+	the file has no content	پرونده محتوا ندارد
 	The file header isn't followed by a comment of four bytes above 127	پس از سرآیند فایل، توضیحی با چهار بایت بالاتر از ۱۲۷ نیست
 	The file identifier (ID) in the trailer isn't two non-empty strings	شناسهٔ فایل (ID) در دنباله از دو رشتهٔ غیرخالی تشکیل نشده است
 	The file is encrypted but its encryption dictionary has no permissions (P)	فایل رمزگذاری شده اما فرهنگ رمزگذاری آن مجوز (P) ندارد
 	The file is PDF {v}, not PDF 2.0	فایل PDF {v} است، نه PDF 2.0
 	The file is PDF {}	فایل PDF {} است
 	The file is PDF {}, newer than the profile allows	فایل PDF {} است، جدیدتر از حد مجاز نمایه
+	the file says {size}	پرونده اندازهٔ {size} را اعلام می‌کند
 	The file trailer has no document ID	دنبالهٔ فایل شناسهٔ سند ندارد
+	the files come to more than {n} MB at {name}	مجموع پرونده‌ها در {name} از {n} مگابایت بیشتر می‌شود
 	the first heading is an H{n}; headings should not skip levels	نخستین سرفصل یک H{n} است؛ سرفصل‌ها نباید سطوح را جا بی‌ندازند
+	The first page is numbered {label}.	صفحهٔ اول شمارهٔ {label} دارد.
 	the first row number can be at most {max}	شماره نخستین سطر حداکثر می‌تواند {max} باشد
 	the font can't draw it	قلم نمی‌تواند آن را ترسیم کند
 	The font must include Latin letters and numbers for interface controls.	قلم باید برای کنترل‌های رابط، حروف لاتین و اعداد داشته باشد.
@@ -3938,10 +4175,15 @@ calendar weekday	Th	پن
 	The metadata identifies the file as PDF/UA-{n}, not PDF/UA-{want}	فراداده فایل را PDF/UA-{n} معرفی می‌کند، نه PDF/UA-{want}
 	The model viewport is too narrow to display.	ناحیهٔ دید مدل برای نمایش بیش از حد باریک است.
 	The module's tokens hold no digital ID PdfCraft can sign with.	توکن‌های ماژول شناسهٔ دیجیتال قابل امضا با PdfCraft ندارند.
+	The name ending can't contain / \\ : * ? " < > |	پسوند نام نمی‌تواند شامل / \\ : * ? " < > | باشد
 	the name is not a plain file name	نام یک نام فایل ساده نیست
+	the new document could not be opened	باز کردن سند جدید ممکن نشد
 	The new file has no signature left and no earlier revision holding it.	فایل جدید هیچ امضای باقی‌مانده یا ویرایش قبلی حاوی آن ندارد.
 	The newest {n} of {total} PDFs	{n} PDF جدید‌تر از {total} PDF
+	The number of digits must be from 1 to 12.	تعداد ارقام باید از ۱ تا ۱۲ باشد.
+	the numbers run out at {name}	شماره‌ها در {name} تمام می‌شوند
 	The objects are already aligned.	اشیا از قبل ترازند.
+	The opacity of this image can't be read.	خواندن تیرگی این تصویر ممکن نیست.
 	The operation failed.	عملیات ناموفق بود.
 	The order saved in the PDF needs tidying	ترتیب ذخیره‌شده در PDF نیاز به مرتب‌سازی دارد
 	The originals are not changed. A file of the same name in the output folder is kept, and the new one gets a number.	فایل‌های اصلی تغییر نمی‌کنند. فایلی با همان نام در پوشهٔ خروجی حفظ می‌شود و فایل جدید یک شماره می‌گیرد.
@@ -3955,6 +4197,7 @@ calendar weekday	Th	پن
 	The output intent's profile isn't a valid ICC profile	نمایهٔ هدف خروجی نمایهٔ ICC معتبری نیست
 	The output intent's profile isn't an output (printer) profile	نمایهٔ هدف خروجی نمایهٔ خروجی (چاپگر) نیست
 	The output profile can't convert colour to CMYK ({})	نمایهٔ خروجی نمی‌تواند رنگ را به CMYK تبدیل کند ({})
+	The page can't be previewed	صفحه پیش‌نمایش‌پذیر نیست
 	The page could not be separated: {error}	تفکیک صفحه ممکن نشد: {error}
 	the page flattening model is not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds it)	مدل صاف‌کردن صفحه نصب نیست (PdfCraft را دوباره نصب کنید یا PDFCRAFT_MODELS را روی پوشهٔ حاوی آن تنظیم کنید)
 	The page has both a TrimBox and an ArtBox	صفحه هم TrimBox و هم ArtBox دارد
@@ -3967,6 +4210,8 @@ calendar weekday	Th	پن
 	The page's words were applied as one undoable step ({n} words)	واژه‌های صفحه در یک گام واگردپذیر اعمال شدند ({n} واژه)
 	The page's words were cleared (undo in the panel)	واژه‌های صفحه پاک شدند (واگرد در پنل)
 	The pages already scanned were kept in the document.	صفحه‌های اسکن‌شده در سند حفظ شدند.
+	The pages are scaled by different amounts, so no one scale matches them all.	صفحه‌ها به میزان‌های متفاوت تغییر مقیاس یافته‌اند، پس یک مقیاس با همه مطابقت ندارد.
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	صفحه‌های استفاده‌کننده از {scale} به میزان‌های متفاوت تغییر مقیاس یافته‌اند، پس یک مقیاس با همه مطابقت ندارد و مقیاس اختصاصی می‌گیرند.
 	The pages use {} spot colours	صفحه‌ها از {} رنگ نقطه‌ای استفاده می‌کنند
 	The pages were extracted but not deleted, because the document changed while you were choosing a folder.	صفحه‌ها استخراج شدند اما حذف نشدند، زیرا سند در حین انتخاب پوشه تغییر کرد.
 	the paragraph can't be rewritten	بازنویسی پاراگراف ممکن نیست
@@ -3981,9 +4226,11 @@ calendar weekday	Th	پن
 	The PDF/X output intent has neither an embedded profile nor a characterization in the ICC registry	هدف خروجی PDF/X نه نمایهٔ تعبیه‌شده دارد و نه توصیف در فهرست ICC
 	The PDF/X output intent has no embedded profile (DestOutputProfile)	هدف خروجی PDF/X نمایهٔ تعبیه‌شده ندارد (DestOutputProfile)
 	The PDF/X output intent has no OutputConditionIdentifier	هدف خروجی PDF/X فاقد OutputConditionIdentifier است
+	The photo could not be read.	خواندن عکس ممکن نشد.
 	The PIN goes only to the card; PdfCraft doesn't keep it.	پین فقط به کارت می‌رود؛ PdfCraft آن را نگه نمی‌دارد.
 	The PIN is incorrect.	پین نادرست است.
 	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	فهرست‌کردن شناسه‌های دیجیتال توکن‌های PKCS #11 ممکن نشد: {e}
+	The prefix and suffix can have at most 128 characters, and no # or >>.	پیشوند و پسوند حداکثر ۱۲۸ نویسه می‌توانند داشته باشند، بدون # یا >>.
 	The preview could not be shown.	نمایش پیش‌نمایش ممکن نشد.
 	The print job stopped unexpectedly	کار چاپ به‌طور غیرمنتظره متوقف شد
 	The printer accepts none of the formats this document can be sent in	چاپگر هیچ‌یک از قالب‌های قابل ارسال این سند را نمی‌پذیرد
@@ -3996,6 +4243,7 @@ calendar weekday	Th	پن
 	The printer paused the job; it needs attention	چاپگر کار را متوقف کرده و به رسیدگی نیاز دارد
 	The printer refused the request	چاپگر درخواست را رد کرد
 	The printer stopped the job	چاپگر کار را متوقف کرد
+	The printer's paper sizes are still being read	اندازه‌های کاغذ چاپگر هنوز در حال خواندن‌اند
 	The printer's reply couldn't be understood	پاسخ چاپگر قابل فهم نبود
 	The provider's page didn't come back in time. Try again.	صفحهٔ ارائه‌دهنده به‌موقع بازنگشت. دوباره تلاش کنید.
 	the range selects more than {limit} pages	بازه بیش از {limit} صفحه انتخاب می‌کند
@@ -4095,11 +4343,14 @@ calendar weekday	Th	پن
 	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	قلم‌های استاندارد نمی‌توانند «{c}» را بکشند ({code}). فعلاً فقط نویسه‌های اروپای غربی می‌توانند به‌عنوان متن افزوده شوند.
 	The standard it must meet and where the file goes	استاندارد لازم و مقصد فایل
 	The standard structure type {} is mapped to a type that isn't standard	نوع ساختاری استاندارد {} به نوع غیراستاندارد نگاشت شده است
+	The start number must be at least 1.	شمارهٔ آغاز باید دست‌کم ۱ باشد.
 	The structure type {} isn't standard and isn't mapped to a standard type	نوع ساختاری {} استاندارد نیست و به نوع استاندارد نگاشت نشده است
 	the tesseract engine is not available in the web build	موتور tesseract در نسخهٔ وب موجود نیست
 	the tesseract program was not found (install it, or add it to the PATH)	برنامهٔ tesseract یافت نشد (نصبش کنید یا به PATH بیفزایید)
 	The tesseract program, run as an external process	برنامهٔ tesseract، اجراشده به‌صورت فرایند خارجی
 	The text is the same	متن یکسان است
+	The text is too small to draw as subscript.	متن برای ترسیم زیرنویس بیش از حد کوچک است.
+	The text is too small to draw as superscript.	متن برای ترسیم بالانویس بیش از حد کوچک است.
 	the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)	مدل‌های تشخیص متن نصب نشدهاند (PdfCraft را دوباره نصب کنید، یا PDFCRAFT_MODELS را روی پوش‌های که آن‌ها را نگه می‌دارد تنظیم کنید)
 	The text reflows to the reader's screen and font size, in chapters, with the bookmarks as the contents.	متن با نمایشگر و اندازهٔ قلم خواننده در فصل‌ها بازچینی می‌شود و نشانک‌ها فهرست مطالب می‌شوند.
 	The text's own font can't show {chars}, so the edited text is set in {font}.	قلم خود متن {chars} را نمایش نمی‌دهد، بنابراین متن ویرایش‌شده با {font} تنظیم می‌شود.
@@ -4144,12 +4395,14 @@ calendar weekday	Th	پن
 	The {} extends beyond the CropBox	{} از CropBox بیرون می‌رود
 	The {} extends beyond the MediaBox	{} از MediaBox بیرون می‌رود
 	their appearances as well as the page	ظاهر آن‌ها به‌همراه صفحه
+@plural	then {n} more action|then {n} more actions	سپس {n} کنش دیگر|سپس {n} کنش دیگر
 	There are no other pages in that range.	صفحهٔ دیگری در آن بازه نیست.
 	there are no pages to print	هیچ صفح‌های برای چاپ وجود ندارد
 	There are no redaction marks (mark text, areas or pages first)	هیچ علامت سیاهکردنی وجود ندارد (ابتدا متن، ناحیه یا صفحه‌ها را علامت بزنید)
 	There are no redaction marks to apply	هیچ علامت سیاه کردنی برای اعمال وجود ندارد
 	there are no redaction marks to apply	هیچ علامت سیاهکردنی برای اعمال وجود ندارد
 	There is more than one PDF/X output intent	بیش از یک هدف خروجی PDF/X وجود دارد
+	There is no document to print.	سندی برای چاپ وجود ندارد.
 	There is no folder to save the digital ID in.	هیچ پوش‌های برای ذخیره شناسه دیجیتال وجود ندارد.
 	There is no PDF/X output intent (GTS_PDFX)	هدف خروجی PDF/X وجود ندارد (GTS_PDFX)
 	There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it.	متن انتخاب‌پذیری در این صفحه نیست. اگر اسکن یا تصویر متن است، برای انتخاب، متنش را تشخیص دهید.
@@ -4177,11 +4430,15 @@ calendar weekday	Th	پن
 	This document contains {n} interactive form fields.	این سند {n} فیلد فرم تعاملی دارد.
 	This document does not allow adding form fields	این سند افزودن فیلد فرم را مجاز نمی‌داند
 	This document does not allow measurement edits.	این سند ویرایش اندازه‌گیری را مجاز نمی‌داند.
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	این سند بیش از {n} برچسب دارد که بیشینهٔ خواندن PdfCraft است. شکل‌های برچسب‌های بعدی فهرست نمی‌شوند.
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	این سند بیش از {n} برچسب دارد که بیشینهٔ خواندن PdfCraft است. برچسب‌های بعدی فهرست نمی‌شوند.
 	This document has no attachments.	این سند پیوست ندارد.
 	This document has no bookmarks.	این سند نشانک ندارد.
+	This document has no comments to export	این سند نظری برای صدور ندارد
 	This document has no comments to flatten	این سند هیچ یادداشتی برای مسطح‌کردن ندارد
 	This document has no document-level scripts.	این سند اسکریپت سطح سند ندارد.
 	This document has no editable structure tags.	این سند هیچ برچسب ساختاری قابل ویرایشی ندارد.
+	This document has no form fields to export	این سند فیلد فرمی برای صدور ندارد
 	This document has no form fields to flatten	این سند هیچ فیلد فرمی برای مسطح‌کردن ندارد
 	This document has no form fields you can fill in	این سند هیچ فیلد فرمی ندارد که بتوانید پر کنید
 	This document has no form fields.	این سند هیچ فیلد فرمی ندارد.
@@ -4208,13 +4465,17 @@ calendar weekday	Th	پن
 	This document is trying to open a local file:	این سند تلاش می‌کند یک فایل محلی را باز کند:
 	This document isn't in a folder yet: save it first	این سند هنوز در پوشه‌ای نیست: ابتدا ذخیره کنید
 	This document isn't password-protected	این سند با گذرواژه محافظت نشده است
+	This document lists no layers to show.	این سند لایه‌ای برای نمایش فهرست نمی‌کند.
+	This document's script is asking	اسکریپت این سند می‌پرسد
 	This drawing exceeds the snapping limit; only the first paths are used.	این ترسیم از حد چسبیدن فرا‌تر می‌رود؛ فقط مسیر‌های اول استفاده می‌شوند.
 	This field is locked. Unlock it to change its properties.	این فیلد قفل است. برای تغییر ویژگی‌هایش آن را باز کنید.
+	This field is read-only, so it can't be signed.	این فیلد فقط‌خواندنی است، پس امضاشدنی نیست.
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	قلم این فیلد نمی‌تواند «{c}» را بکشد ({code})، بنابراین PdfCraft به‌جای آن ? نشان می‌دهد. مقدار ذخیره می‌شود و سایر نمایشگر‌های PDF فیلد را از آن باز‌ترسیم می‌کنند.
 	This file can't be used as the logo: it's larger than {max} MB.	این فایل برای نشان قابل استفاده نیست: بزرگ‌تر از {max} مگابایت است.
 	This file can't be used as the logo: its path isn't valid UTF-8, so it couldn't be saved with the settings.	این فایل برای نشان قابل استفاده نیست: مسیرش UTF-8 معتبر نیست و با تنظیمات ذخیره نمی‌شود.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	این فایل روی دیسک تغییر کرده است. برای دیدن نسخه جدید آن را دوباره بار‌گذاری کنید؛ تغییرات ذخیره‌نشده شما از دست خواهد رفت.
 	This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version.	این فایل روی دیسک تغییر کرد. «بار‌گذاری مجدد» نسخهٔ جدید را نشان می‌دهد و تغییرات ذخیره‌نشدهٔ شما را از دست می‌دهد؛ «ذخیره» آن را با این نسخه جایگزین می‌کند.
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	این پرونده نسخهٔ موقت پیوست ایمیل است و ممکن است از دست برود. محل ذخیره را انتخاب کنید.
 	This file is already as small as it can be made ({size}). No copy was saved.	این فایل از قبل تا حد امکان کوچک است ({size}). هیچ نسخ‌های ذخیره نشد.
 	this file isn't XFDF, FDF, XML or text form data	این فایل داده فرم XFDF، FDF، XML یا متنی نیست
 	This file was damaged and has been repaired. Saving keeps the repaired version.	این فایل آسیب دیده بود و ترمیم شده است. ذخیره کردن نسخه ترمیم‌شده را حفظ می‌کند.
@@ -4255,6 +4516,7 @@ calendar weekday	Th	پن
 	This printer only prints in black and white.	این چاپگر فقط سیاه و سفید چاپ می‌کند.
 	This printer only prints one-sided.	این چاپگر فقط یک‌رو چاپ می‌کند.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	درایور این چاپگر تنظیمات دوطرفه را از برنامه‌های دیگر نمی‌پذیرد، بنابراین تنظیم خودش اعمال می‌شود. آن را در «ویژگی‌ها…» تغییر دهید…
+	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	این درخواست از سند است، نه از PdfCraft. فقط در صورتی گذرواژه وارد کنید که به این سند اعتماد دارید.
 	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	این اسکریپت برای ویرایش اینجا بیش از حد بلند است ({kib} کیبی‌بایت)؛ آغاز آن نمایش می‌یابد. بدون تغییر حفظ می‌شود.
 	this signature can't be removed on its own	این امضا به‌تنهایی حذف نمی‌شود
 	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	این امضا مجوزهای گواهی دارد، اما سند آن را گواهی خود معرفی نکرده است، بنابراین به‌عنوان امضای تأیید بررسی می‌شود.
@@ -4264,6 +4526,7 @@ calendar weekday	Th	پن
 	this signing service can't be used: it needs OAuth sign-in in a browser, which PdfCraft doesn't support yet	این سرویس امضا قابل استفاده نیست: به ورود OAuth در مرورگر نیاز دارد که PdfCraft هنوز پشتیبانی نمی‌کند
 	This tab is already first	این زبانه از قبل نخستین است
 	This tab is already last	این زبانه از قبل آخرین است
+	This text is drawn as a clipping mask for the artwork behind it, so it can't be edited.	این متن به‌صورت ماسک برش طرح پشت آن ترسیم می‌شود، پس قابل‌ویرایش نیست.
 	This token's PIN is locked. Signing will not work until it is unlocked.	پین این توکن قفل است. تا بازشدن قفل، امضا کار نمی‌کند.
 	This token's PIN is low on tries remaining.	تلاش‌های باقی‌ماندهٔ پین این توکن کم است.
 	This web address mixes letters from different alphabets, a common way to imitate another site's name.	این نشانی وب حروفی از الفبا‌های مختلف را با هم می‌آمیزد؛ روشی رایج برای جعل نام سایت دیگر.
@@ -4277,7 +4540,9 @@ calendar weekday	Th	پن
 	Timestamps and revocation information need the desktop app. Turn them off in Preferences ▸ Signatures to sign here.	مهر زمانی و اطلاعات ابطال به برنامهٔ رومیزی نیاز دارند. برای امضا اینجا آن‌ها را در تنظیمات > امضاها خاموش کنید.
 	Tint Strength	شدت ته‌رنگ
 	to	تا
+	to (of {n})	تا (از {n})
 	To change locked fields, also set Locked to No.	برای تغییر فیلد‌های قفل‌شده، «قفل‌شده» را هم روی «خیر» بگذارید.
+	To page	تا صفحه
 	To print this large file, load all of it first with Load to edit.	برای چاپ این فایل بزرگ ابتدا همهٔ آن را با «بارگذاری برای ویرایش» بارگذاری کنید.
 	to {n}	تا {n}
 	To:	تا:
@@ -4293,6 +4558,7 @@ calendar weekday	Th	پن
 	Too many windows are open	پنجره‌های زیادی باز است
 	Too many windows for this document	تعداد پنجره‌های این سند زیاد است
 	Took too long to read	خواندن بیش از حد طول کشید
+	Toolbar	نوارابزار
 	Toolbar size	اندازهٔ نوارابزار
 	Tools	ابزار‌ها
 	Tools panel side	سمت پنل ابزار‌ها
@@ -4300,6 +4566,7 @@ calendar weekday	Th	پن
 	Tooltip	نکتهٔ ابزار
 	Tooltip:	راهنمای ابزار:
 	Top left	بالا چپ
+	Top margin	حاشیهٔ بالا
 	Top right	بالا راست
 	Top-left	بالا چپ
 	Top-level bookmarks ({n})	نشانک‌های سطح بالا ({n})
@@ -4332,6 +4599,7 @@ calendar weekday	Tu	سه
 	Turned off by your administrator.	توسط سرپرست شما خاموش شده است.
 	Turns pages scanned sideways or upside down upright before reading	صفحه‌های اسکن‌شده به پهلو یا وارونه را پیش از خواندن راست می‌کند
 	two cells would both be named {name}	دو خانه هر دو با نام {name} نام‌گذاری می‌شوند
+	two copies would be named {name}	نام دو نسخه {name} می‌شود
 	Two-page view	نمای دو صفح‌های
 	Two-sided:	دورو:
 	Two-Up (Cover Page)	دوصفحه (صفحه جلد)
@@ -4375,8 +4643,10 @@ signature pad	Type	تایپ
 	Unlocked {n} of {m} files	قفل {n} از {m} فایل باز شد
 	Unlocked: the combined file won't be password-protected	قفل باز شد: فایل ترکیب‌شده محافظت‌شده با گذرواژه نخواهد بود
 	Unlock…	باز کردن قفل…
+	unnamed scale (object {n})	مقیاس بی‌نام (شیء {n})
 	Unpin	برداشتن سنجاق
 	Unpin from Home	برداشتن سنجاق از خانه
+	Unpin tab	برداشتن سنجاق زبانه
 	Unpin tool	برداشتن سنجاق ابزار
 	Unpin {folder}	برداشتن سنجاق {folder}
 	Unpinned {tool} from Home	{tool} از خانه جدا شد
@@ -4387,6 +4657,7 @@ signature pad	Type	تایپ
 	Unsigned signature field: {name}	فیلد امضای بدون امضا: {name}
 	Unspecified	نامشخص
 	Unsupported measurements	اندازه‌گیری‌های پشتیبانی‌نشده
+	Unsupported measurements: {n}	اندازه‌گیری‌های پشتیبانی‌نشده: {n}
 	Untagged content	محتوای بدون برچسب
 	Update	به‌روز‌رسانی
 	Update background	به‌روز‌رسانی پس‌زمینه
@@ -4409,6 +4680,7 @@ signature pad	Type	تایپ
 	Use a Digital ID from a file	استفاده از یک شناسه دیجیتال از یک فایل
 	Use a signature creation device (PKCS #11 module: smart card, token, CloudSigner for mSzafir)	استفاده از دستگاه ایجاد امضا (ماژول PKCS #11: کارت هوشمند، توکن، CloudSigner برای mSzafir)
 	Use a smart card or token	استفاده از کارت هوشمند یا توکن
+	Use an existing scale that matches	استفاده از مقیاس موجود مطابق
 	Use basic detection	استفاده از تشخیص پایه
 	Use Column Order	استفاده از ترتیب ستون
 	Use Current Properties as New Defaults	استفاده از ویژگی‌های جاری به‌عنوان پیش‌فرض‌های جدید
@@ -4427,6 +4699,7 @@ signature pad	Type	تایپ
 	Use projected coordinate matrix	استفاده از ماتریس مختصات تصویری
 	Use Row Order	استفاده از ترتیب سطر
 	Use system setting	استفاده از تنظیمات سیستم
+animation effects	Use system setting	استفاده از تنظیم سیستم
 	Use system title bar	استفاده از نوار عنوان سیستم
 	Use the chosen engine's reading alone	فقط از خوانش موتور انتخاب‌شده استفاده کن
 	Use the default	استفاده از پیش‌فرض
@@ -4455,6 +4728,7 @@ certificate	Valid to	معتبر تا
 	validated: invalid	اعتبارسنجی شد: نامعتبر
 	validated: valid	اعتبارسنجی شد: معتبر
 	validated: validity unknown	اعتبارسنجی شد: اعتبار نامشخص
+	Validation	اعتبارسنجی
 	Validity ends	پایان اعتبار
 certificate	Validity ends	پایان اعتبار
 	Validity starts	آغاز اعتبار
@@ -4477,6 +4751,7 @@ certificate	Version	نگارش
 	Vertex snapping	چسبیدن به رأس‌ها
 	Vertical coordinates	مختصات عمودی
 	Vertical layout	چیدمان عمودی
+	Vertical offset from centre	جابجایی عمودی از مرکز
 	Vertical resolution	وضوح عمودی
 	Vertical reversed	عمودی معکوس
 	Vertical text cannot be moved with this selection.	متن عمودی را نمی‌توان با این انتخاب جابهجا کرد.
@@ -4521,6 +4796,7 @@ calendar weekday	We	چه
 	What word or phrase would you like to search for?	چه واژه یا عبارتی را می‌خواهید جستوجو کنید؟
 	What you want to end up with (order, extract, split, combine)	نتیجهٔ مورد نظر (ترتیب، استخراج، تقسیم، ترکیب)
 	Where the file is going and what matters (size, quality, compatibility)	مقصد فایل و اولویت‌ها (اندازه، کیفیت، سازگاری)
+	Which header and footer:	کدام سرصفحه و پابرگ:
 	White on black	سفید روی سیاه
 	Whole words only	فقط واژه‌های کامل
 document scrollbar width	Wide	پهن
@@ -4541,6 +4817,7 @@ document scrollbar width	Wide	پهن
 	Word, PowerPoint and Excel (converted to PDF)	Word، PowerPoint و Excel (تبدیل‌شده به PDF)
 	Words or phrases to redact	واژه‌ها یا عبارت‌ها برای پوشاندن
 	Work, Personal, a name…	کاری، شخصی، یک نام…
+	Working	در حال کار
 	Workspace modes	حالت‌های فضای کار
 	Write this email?	این ایمیل نوشته شود؟
 	Writes a new document of visible text; the scan is not changed	سند جدیدی از متن دیدنی می‌نویسد؛ اسکن تغییر نمی‌کند
@@ -4587,6 +4864,7 @@ document scrollbar width	Wide	پهن
 	Zoom to page level	بزرگنمایی تا سطح صفحه
 	Zoom — type a percentage and press Enter	بزرگنمایی — یک درصد وارد کنید و Enter را فشار دهید
 	{0}: {1}	{0}: {1}
+	{action} (signature action)	{action} (کنش امضا)
 	{batch} — 1 field renamed	{batch} — ۱ فیلد تغییر نام یافت
 	{batch} — fields renamed	{batch} — فیلد‌ها تغییر نام یافتند
 	{chars} can't be written into the PDF yet: Fill & Sign text is Western European only. Pick a numeric format such as dd.mm.yyyy.	{chars} هنوز نمی‌تواند در PDF نوشته شود: متن Fill & Sign فقط اروپای غربی است. قالبی عددی مانند dd.mm.yyyy انتخاب کنید.
@@ -4627,6 +4905,7 @@ document scrollbar width	Wide	پهن
 	{key} was taken from “{other}”, which now has no shortcut.	{key} از «{other}» گرفته شد که اکنون میان‌بری ندارد.
 	{kind} field	فیلد {kind}
 	{kind} Properties	ویژگی‌های {kind}
+	{kind} {n}	{kind} {n}
 	{kind} · page {p}	{kind} · صفحه {p}
 	{kind} — click to show it on the page	{kind} — برای نمایش آن روی صفحه کلیک کنید
 	{k} of {n}	{k} از {n}
@@ -4634,6 +4913,7 @@ document scrollbar width	Wide	پهن
 	{label} (1 issue)	{label} (۱ مشکل)
 	{label} ({n} issues)	{label} ({n} مشکل)
 	{label} failed: {e}	{label} ناموفق بود: {e}
+	{list} and {last}	{list} و {last}
 	{mib} MiB ({bytes} bytes)	{mib} مبی‌بایت ({bytes} بایت)
 	{month} {day}, {y}	{day} {month} {y}
 	{month} {y}	{month} {y}
@@ -4642,18 +4922,26 @@ document scrollbar width	Wide	پهن
 	{names} certifies this document without allowing comments, and will report this change.	{names} این سند را بدون اجازهٔ نظرگذاری گواهی می‌کند و این تغییر را گزارش خواهد کرد.
 	{names} certifies this document, and removing a signature is not a change its certification permits.	{names} این سند را گواهی می‌کند و حذف امضا از تغییرهای مجاز گواهی آن نیست.
 	{name} (default)	{name} (پیش‌فرض)
+	{name} (pinned)	{name} (سنجاق‌شده)
 	{name} (you)	{name} (شما)
+	{name} already exists	{name} از پیش وجود دارد
 	{name} can't be combined: {why}	{name} ترکیب نمی‌شود: {why}
 	{name} has no action	{name} هیچ کنشی ندارد
+	{name} has no pages	{name} صفحه ندارد
+	{name} is password-protected	{name} دارای گذرواژه است
 	{name} is read-only	{name} فقط خواندنی است
+	{name} is signed, and numbering it would break the signature	{name} امضا شده و شماره‌گذاری امضا را نامعتبر می‌کند
 	{name} is too large for a word list (at most 1 MB).	{name} برای فهرست واژه‌ها بیش‌از‌حد بزرگ است (حداکثر ۱ مگابایت).
 	{name} submits the form to {url}; PdfCraft doesn't send form data. Save the document to keep your entries.	{name} فرم را به {url} ارسال می‌کند؛ PdfCraft داده‌های فرم را ارسال نمی‌کند. سند را ذخیره کنید تا ورودی‌هایتان حفظ شوند.
 	{name} — unsaved changes	{name} — تغییر‌های ذخیره‌نشده
 	{name}, {date} and {time} become your name, the date and the time.	{name}، {date} و {time} به نام شما، تاریخ و ساعت تبدیل می‌شوند.
 	{name}: choosing images arrives on the web with file pickers for images	{name}: انتخاب تصویر‌ها در نسخه وب با انتخابگر فایل برای تصویر‌ها ارائه می‌شود
+	{name}: Click to collapse, right-click to edit	{name}: کلیک برای جمع کردن، کلیک راست برای ویرایش
+	{name}: Click to expand	{name}: کلیک برای گسترش
 	{name}: the {other} action isn't supported yet	{name}: کنش {other} هنوز پشتیبانی نمی‌شود
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}: {n} واژه با اطمینان پایین در صفحه‌های {pages}
 	{name}_unsigned.pdf	{name}_بدون‌امضا.pdf
+	{notice} — Document: {name}	{notice}، سند: {name}
 @plural	{n} calculation now uses the new name.|{n} calculations now use the new name.	{n} محاسبه اکنون از نام جدید استفاده می‌کند.|{n} محاسبه اکنون از نام جدید استفاده می‌کنند.
 @plural	{n} comment|{n} comments	{n} یادداشت|{n} یادداشت
 	{n} contributors · {c} commits	{n} هم‌کار · {c} کامیت
@@ -4678,18 +4966,21 @@ document scrollbar width	Wide	پهن
 	{n} measurements use an unsupported format and are left out.	{n} اندازه‌گیری از یک قالب پشتیبانی‌نشده استفاده می‌کنند و کنار گذاشته می‌شوند.
 @plural	{n} more field calculates too early.|{n} more fields calculate too early.	{n} فیلد دیگر زود‌تر از موعد محاسبه می‌شود.|{n} فیلد دیگر زود‌تر از موعد محاسبه می‌شوند.
 @plural	{n} more formula reads a missing field.|{n} more formulas read missing fields.	{n} فرمول دیگر یک فیلد ناموجود را می‌خواند.|{n} فرمول دیگر فیلد‌های ناموجود را می‌خوانند.
+@plural	{n} more message from the form's scripts was left out.|{n} more messages from the form's scripts were left out.	{n} پیام دیگر از اسکریپت‌های فرم حذف شد.|{n} پیام دیگر از اسکریپت‌های فرم حذف شد.
 @plural	{n} object selected|{n} objects selected	{n} شیء انتخاب‌شده|{n} شیء انتخاب‌شده
 	{n} of {m} pages were scanned.	{n} صفحه از {m} صفحه اسکن شد.
 @plural	{n} page is not a scan.|{n} pages are not scans.	{n} صفحه اسکن نیست.|{n} صفحه اسکن نیستند.
 	{n} pages	{n} صفحه
 	{n} pages and no bookmarks	{n} صفحه و بدون نشانک
 	{n} pages could not be searched; results are incomplete.	جست‌وجوی {n} صفحه ممکن نشد؛ نتایج ناقص‌اند.
+	{n} pages have render warnings, page {page} first: {what}.	{n} صفحه هشدار رندر دارند، صفحهٔ {page} نخست: {what}.
 	{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	محتوای {n} صفحه بیش از توان خواندن PdfCraft است، نخست صفحهٔ {page}: بخش‌هایی ترسیم نمی‌شوند و فقط بخشی از متنشان یافتنی یا قابل رونوشت است.
 	{n} pages scanned	{n} صفحه اسکن شد
 	{n} pages selected	{n} صفحه انتخاب شد
 	{n} pages selected.	{n} صفحه انتخاب شده است.
 	{n} pages were scanned.	{n} صفحه اسکن شد.
 @plural	{n} page|{n} pages	{n} صفحه|{n} صفحه
+@plural	{n} pasted bookmark points past the last page of this document and has no destination.|{n} pasted bookmarks point past the last page of this document and have no destination.	{n} نشانک چسبانده‌شده به پس از آخرین صفحهٔ این سند اشاره می‌کند و مقصد ندارد.|{n} نشانک چسبانده‌شده به پس از آخرین صفحهٔ این سند اشاره می‌کند و مقصد ندارد.
 @plural	{n} pixel|{n} pixels	{n} پیکسل|{n} پیکسل
 @plural	{n} reply|{n} replies	{n} پاسخ|{n} پاسخ
 @plural	{n} result|{n} results	{n} نتیجه|{n} نتیجه
@@ -4698,9 +4989,13 @@ document scrollbar width	Wide	پهن
 	{n} word(s) or phrase(s)	{n} واژه یا عبارت
 	{n} word(s) to review	{n} واژه برای بازبینی
 	{n} {kind}	{n} {kind}
+	{pages} and {n} more	{pages} و {n} مورد دیگر
 	{page} is not a page number or label	{page} یک شماره یا برچسب صفحه نیست
+	{ppi} ppi	{ppi} پیکسل در اینچ
 	{program} can't take a file from PdfCraft.	{program} نمی‌تواند از PdfCraft فایل بگیرد.
 	{rule} - {status}	{rule} - {status}
+	{scale} ({pages})	{scale} ({pages})
+	{scale} is also used on {kept}, which keeps it as it is.	{scale} در {kept} هم استفاده می‌شود که آن را دست‌نخورده حفظ می‌کند.
 	{signers} signers; details of the first are shown	{signers} امضاکننده؛ جزئیات نخستین نمایش می‌یابد
 	{s} action	کنش {s}
 	{s} actions run in the JavaScript engine (M6)	{s} کنش در موتور JavaScript اجرا شد (M6)
@@ -4713,6 +5008,7 @@ document scrollbar width	Wide	پهن
 	{verb} Background	{verb} پس‌زمینه
 	{verb} Header and Footer	{verb} سرصفحه و پاصفحه
 	{verb} Watermark	{verb} واترمارک
+	{what} from {name}	{what} از {name}
 	{what}. Saved {file}, checked to reopen with every page. {history}	{what}. فایل {file} ذخیره و بازشدن همهٔ صفحه‌هایش بررسی شد. {history}
 	{who} in this document tried to open an address PdfCraft won't open: {e}.	{who} در این سند تلاش کرد نشانیای را باز کند که PdfCraft باز نمی‌کند: {e}.
 	{who} in this document tried to open an address PdfCraft won't open: {e}. Only web (http, https) and email (mailto) links open from documents.	{who} در این سند تلاش کرد نشانیای را باز کند که PdfCraft باز نمی‌کند: {e}. از میان سند‌ها فقط پیوند‌های وب (http، https) و ایمیل (mailto) باز می‌شوند.
@@ -4746,6 +5042,3 @@ document scrollbar width	Wide	پهن
 	− Page {p}	− صفحهٔ {p}
 	−Bin	−Bin
 	−LOC	−LOC
-	This document's script is asking	اسکریپت این سند می‌پرسد
-	Document: {name}	سند: {name}
-	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	این درخواست از سند است، نه از PdfCraft. فقط در صورتی گذرواژه وارد کنید که به این سند اعتماد دارید.

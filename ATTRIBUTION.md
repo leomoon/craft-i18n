@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian PdfCraft catalog coverage additions
+
+OpenAI Codex added 2,005 rows to `locales/fa/pdfcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. Twenty-seven existing English-only rows were translated, and seven redundant English overrides were removed so the Persian shared translations apply. All 2,005 additions and 27 corrections are listed in `drafts/fa/pdfcraft.tsv` for review.

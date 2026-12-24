@@ -136,7 +136,7 @@ dictionary	Add	افزودن
 	Align On:	تراز بر اساس:
 	Align Only First Line to Grid	تراز فقط خط اول با شبکه
 	Align right edges	تراز لبه‌های راست
-	Align Stroke:	تراز ضربه:
+	Align Stroke:	تراز دورخط:
 	Align To	تراز با
 	Align to Baseline Grid	تراز با شبکهٔ خط مبنا
 	Align to baseline grid	تراز با شبکهٔ خط مبنا
@@ -629,8 +629,8 @@ grid	Columns:	ستون‌ها:
 	Decorative	تزئینی
 	Decrease Point Size	کاهش اندازهٔ قلم
 	Default Figure Style	سبک پیش‌فرض ارقام
-	Default Fill and Stroke	پُرکننده و ضربهٔ پیش‌فرض
-	Default Fill and Stroke (D)	پُرکننده و ضربهٔ پیش‌فرض (D)
+	Default Fill and Stroke	پُرکننده و دورخط پیش‌فرض
+	Default Fill and Stroke (D)	پُرکننده و دورخط پیش‌فرض (D)
 	Default Rules	قواعد پیش‌فرض
 	Default View:	نمای پیش‌فرض:
 	Default: {chord}	پیش‌فرض: {chord}
@@ -922,7 +922,7 @@ grid	Columns:	ستون‌ها:
 	Files to export: {n}	پرونده‌ها برای صدور: {n}
 	Fill	پُرکردن
 	Fill (X)	پُرکردن (X)
-	Fill and Stroke	پُرکننده و ضربه
+	Fill and Stroke	پُرکننده و دورخط
 	Fill Frame Proportionally	پُرکردن متناسب قاب
 	Fill proportionally	پُرکردن متناسب
 	Fill with Placeholder Text	پُر کردن با متن جانگهدار
@@ -1723,7 +1723,7 @@ count	Number:	تعداد:
 	Overprint Fill	چاپ روی هم پُرکننده
 	Overprint Gap	چاپ روی همِ فاصله
 	Overprint Preview	پیش‌نمایش چاپ روی هم
-	Overprint Stroke	چاپ روی هم ضربه
+	Overprint Stroke	چاپ روی هم دورخط
 	Override All Parent Page Items	بازنویسی همهٔ موارد صفحهٔ والد
 	OVERSET	سرریز
 	Package	بسته‌بندی
@@ -2389,7 +2389,7 @@ paragraphLayout	Span Columns	گستردن بر چند ستون
 	Stroke Behind Fill	دورخط پشت پُرکردن
 	Stroke Styles	سبک‌های دورخط
 	Stroke Type	نوع دورخط
-	Stroke Weight	وزن ضربه
+	Stroke Weight	ضخامت دورخط
 	Strokes and Fills…	دورخط‌ها و پُرکردن‌ها…
 	Structure	ساختار
 	Style Mapping	نگاشت سبک
@@ -2420,8 +2420,8 @@ paragraphLayout	Span Columns	گستردن بر چند ستون
 	Super	بالانویس
 	Superscript:	بالانویس:
 	Suppress Text Wrap When Layer is Hidden	جلوگیری از پیچش متن هنگام پنهان بودن لایه
-	Swap Fill and Stroke	جابه‌جایی پُرکننده و ضربه
-	Swap Fill and Stroke (Shift+X)	جابه‌جایی پُرکننده و ضربه (Shift+X)
+	Swap Fill and Stroke	جابه‌جایی پُرکننده و دورخط
+	Swap Fill and Stroke (Shift+X)	جابه‌جایی پُرکننده و دورخط (Shift+X)
 	Swap Text Fill and Stroke	تعویض پُرکردن و دورخط متن
 	Swash	دنباله‌دار
 	Swatch Name	نام نمونه‌رنگ

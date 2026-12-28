@@ -52,7 +52,7 @@
 	a dictionaries folder	پوشهٔ واژه‌نامه‌ها
 	A fixed copy that keeps its layout on any device	نسخه‌ای ثابت که چیدمان خود را در هر دستگاه حفظ می‌کند
 	A photo album holds at most 48 pictures or text boxes	آلبوم عکس حداکثر 48 تصویر یا کادر متنی می‌پذیرد
-	A+	A +
+	A+	A+
 	A-	A-
 	AaBbCcDd	AaBbCcDd
 	About DeckCraft	دربارهٔ DeckCraft
@@ -266,7 +266,7 @@
 	Choose a Diagram Graphic	انتخاب نگارهٔ نمودارواره‌ای
 	Choose a font	یک فونت را انتخاب کنید
 	Choose a heading font.	قلم عنوان را انتخاب کنید.
-	Choose a slide to show it, or press G to return.	یک اسلاید را انتخاب کنید تا آن را نشان دهد یا G را برای بازگشت فشار دهید.
+	Choose a slide to show it, or press G to return.	برای نمایش یک اسلاید، آن را انتخاب کنید؛ برای بازگشت G را فشار دهید.
 	Choose a SmartArt Graphic	انتخاب نگارهٔ SmartArt
 	Choose where to save	انتخاب کنید که کجا ذخیره کنید
 	Choosing a presentation to reuse needs the desktop app	انتخاب ارائه برای استفادهٔ دوباره به برنامهٔ دسکتاپ نیاز دارد
@@ -275,7 +275,7 @@
 	Clear the tab at {pos}	پاک کردن ایستگاه تب در {pos}
 	Click	کلیک
 	Click a colour in the picture to make it transparent	روی یک رنگ در تصویر کلیک کنید تا شفاف باشد.
-	Click a symbol to insert it at the insertion point.	یک نماد را کلیک کنید تا آن را در نقطه ورودی قرار دهید.
+	Click a symbol to insert it at the insertion point.	برای درج یک نماد در محل نشانگر متن، روی آن کلیک کنید.
 	Click icon to add chart	برای اضافه کردن نمودار روی آیکون کلیک کنید.
 	Click icon to add media	برای افزودن رسانه روی نماد کلیک کنید
 	Click icon to add picture	برای اضافه کردن تصویر بر روی آیکون کلیک کنید
@@ -298,7 +298,7 @@
 	Clustered Bar	میله‌ای خوشه‌ای
 	Clustered Column	ستونی خوشه‌ای
 	Collapse the Ribbon	جمع کردن نوار فرمان
-	Color At	رنگ در
+	Color At	رنگ در نقطه
 	Color Pulse	تپش رنگ
 	Colorful	رنگارنگ
 	Colorful Range - Accent Colors 2 to 3	محدودهٔ رنگارنگ، رنگ‌های تأکیدی 2 تا 3
@@ -335,7 +335,7 @@
 	Convex	محدب
 	Conveyor	نوار انتقال
 	Cool slant	شیب سرد
-	Copied the path	کپی کردن مسیر
+	Copied the path	مسیر کپی شد
 	Copy path	رونوشت مسیر
 	Copy shapes to keep their source formatting.	برای حفظ قالب‌بندی مبدأ، شکل‌ها را کپی کنید.
 	Copy shapes to paste them as a picture.	شکل ها را کپی کنید تا آنها را به عنوان یک تصویر قرار دهید.
@@ -346,7 +346,7 @@
 	Corrections	اصلاحات
 	Couldn't save AutoRecover information: {error}	ذخیرهٔ اطلاعات بازیابی خودکار ممکن نشد: {error}
 	Counterclockwise	پادساعت‌گرد
-	Cover	جلد
+	Cover	پوشاندن
 	Create a PDF Document	ایجاد یک سند PDF
 	Create Graphic	ساختن نگاره
 	Create Handouts	ایجاد برگه‌های توزیعی
@@ -517,7 +517,7 @@ dash style	Dash	خط‌چین
 	End Review	پایان بازبینی
 	End Show	پایان نمایش
 	End show	پایان نمایش
-	End size	اندازه نهایی
+	End size	اندازهٔ انتهای خط
 	End trim (s):	برش از انتها (ثانیه):
 	End\nReview	پایان\nبازبینی
 	English (United Kingdom)	انگلیسی (بریتانیا)
@@ -666,7 +666,7 @@ dash style	Dash	خط‌چین
 	Heading sample  {font}	نمونهٔ عنوان  {font}
 	Heading:	عنوان:
 	Heartbeat	ضربان قلب
-	Heavy	سنگین
+	Heavy	ضخیم
 	Height (in):	ارتفاع (اینچ):
 	Height ({abbr}):	ارتفاع ({abbr}):
 	Hexagons From Top	شش‌ضلعی‌ها از بالا
@@ -892,7 +892,7 @@ dash style	Dash	خط‌چین
 	No Border	بدون حاشیه
 	No comments.	نظری وجود ندارد.
 	No contributor data was built into this copy.	دادهٔ مشارکت‌کنندگان در این نسخه گنجانده نشده است.
-	No differences left.	هیچ تفاوت باقی نمانده است.
+	No differences left.	تفاوتی باقی نمانده است.
 	No Fill	بدون پُرکننده
 	No fill	بدون پُرکننده
 	No Glow	بدون درخشش
@@ -925,7 +925,7 @@ dash style	Dash	خط‌چین
 	Notes Placeholders	جای‌نگهدارهای یادداشت
 	Notes\nMaster	الگوی اصلی\nیادداشت‌ها
 	Notes\nPage	صفحهٔ\nیادداشت‌ها
-	Nothing to print: every slide in the range is hidden.	هیچ چیز برای چاپ نیست: هر اسلاید در محدوده پنهان است.
+	Nothing to print: every slide in the range is hidden.	چیزی برای چاپ نیست: همهٔ اسلایدهای این محدوده پنهان هستند.
 	nothing to print: no presentation is open	چیزی برای چاپ نیست: ارائه‌ای باز نیست
 	Nudge	جابه‌جایی ریز
 	Number must be a whole number from 1 to 16	تعداد باید عدد صحیحی از 1 تا 16 باشد
@@ -950,7 +950,7 @@ dash style	Dash	خط‌چین
 	On Click	با کلیک
 	On Click Of	با کلیک بر روی
 	On Click of {name}	با کلیک بر روی {name}
-	On Click of… (none)	با کلیک بر روی ... (هیچ)
+	On Click of… (none)	با کلیک روی… (هیچ‌کدام)
 	On Mouse Click	با کلیک ماوس
 	open a presentation first	ابتدا یک ارائه باز کنید
 	Open a presentation from a folder (Ctrl+O)	باز کردن ارائه از پوشه (Ctrl+O)
@@ -1002,7 +1002,7 @@ dash style	Dash	خط‌چین
 	Paste (⌘V)	چسباندن (⌘V)
 	Paste and Match Formatting	جایگذاری و تطبیق قالب‌بندی
 	Paste Formatting	جایگذاری قالب‌بندی
-	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	طرح کلی را جایگذاری یا تایپ کنید. خط‌های بدون تورفتگی به عنوان اسلایدها تبدیل می‌شوند؛ خط‌هایی با تورفتگی Tab به موارد فهرست نشانه‌دار تبدیل می‌شوند.
+	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	طرح کلی را جایگذاری یا تایپ کنید. خط‌های بدون تورفتگی عنوان اسلایدها می‌شوند؛ خط‌های دارای تورفتگی با Tab به موارد فهرست نشانه‌دار تبدیل می‌شوند.
 	Paste Special…	چسباندن ویژه…
 	Pattern fill	پرکردن با الگو
 	Pause animated GIF	مکث GIF پویانما
@@ -1176,7 +1176,7 @@ dash style	Dash	خط‌چین
 	Replace with:	جایگزینی با:
 @plural	Replaced {n} occurrence.|Replaced {n} occurrences.	{n} مورد جایگزین شد.|{n} مورد جایگزین شد.
 	Replaced “{font}” with “{replacement}”.	«{font}» با «{replacement}» جایگزین شد.
-	Replacements	جایگزین
+	Replacements	جایگزینی‌ها
 	Replace…	جایگزینی…
 	Reply…	پاسخ…
 	Rescan Installed Fonts	اسکن دوبارهٔ قلم‌های نصب‌شده
@@ -1191,7 +1191,7 @@ dash style	Dash	خط‌چین
 	Reset timer	بازنشانی زمان‌سنج
 	Reset to Defaults	بازنشانی به پیش‌فرض‌ها
 	Resize shape to fit text	تغییر اندازهٔ شکل متناسب با متن
-	Resolve	رفع
+	Resolve	بستن گفتگو
 	Resolve Thread	بستن رشتهٔ گفتگو
 	Return	بازگشت
 	Return to the audience window to resume the connection.	برای برقراری دوبارهٔ اتصال به پنجرهٔ مخاطبان بازگردید.
@@ -1201,7 +1201,7 @@ dash style	Dash	خط‌چین
 	Reuse Slides…	استفاده مجدد از اسلاید…
 	Reveal	نمایان کردن
 	Review	بازبینی
-	Revisions	بازبینی‌ها
+	Revisions	بازنگری‌ها
 	Rewind after Playing	بازگشت به ابتدا پس از پخش
 	Ribbon Tab	زبانهٔ نوار فرمان
 	Riblet	برجستگی باریک
@@ -1250,7 +1250,7 @@ dash style	Dash	خط‌چین
 	Scheme name	نام طرح
 	Screenshot	تصویر صفحه
 	Screenshot (not available yet)	تصویر صفحه (هنوز در دسترس نیست)
-	ScreenTip:	نکتهٔ صفحه:
+	ScreenTip:	راهنمای شناور:
 	Scroll ribbon left	پیمایش نوار فرمان به چپ
 	Scroll ribbon right	پیمایش نوار فرمان به راست
 	Search commands	جست‌وجوی فرمان‌ها
@@ -1268,7 +1268,7 @@ dash style	Dash	خط‌چین
 	Segment Type	نوع قطعهٔ مسیر
 	Select a chart first.	ابتدا نموداری انتخاب کنید.
 	Select a Diagram graphic to edit its text.	برای ویرایش متن، یک نگارهٔ نمودارواره‌ای انتخاب کنید.
-	Select a picture to rotate it or change brightness and contrast	یک تصویر را انتخاب کنید تا آن را چرخانید یا درخشش و کنتراست را تغییر دهید.
+	Select a picture to rotate it or change brightness and contrast	برای چرخاندن تصویر یا تغییر روشنایی و کنتراست آن، یک تصویر انتخاب کنید
 	Select a shape to format it.	برای قالب‌بندی، شکلی انتخاب کنید.
 	Select a SmartArt graphic to edit its text.	برای ویرایش متن، یک نگارهٔ SmartArt انتخاب کنید.
 	Select a word on the slide, or type one above.	یک کلمه را روی اسلاید انتخاب کنید یا یکی را در بالا تایپ کنید.
@@ -1455,13 +1455,13 @@ dash style	Dash	خط‌چین
 	Subtle	ظریف
 	Subtle Effect	جلوهٔ ظریف
 	Summary Zoom	بزرگ‌نمایی خلاصه
-	Sunburst	پرتو خورشیدی
+	Sunburst	نمودار حلقه‌ای سلسله‌مراتبی
 	Sunrise	طلوع
 	Sunset	غروب
 	Surface	سطح
 	Swedish	سوئدی
 	Switch	تعویض
-	Swivel	چرخاندن جهت دید
+	Swivel	چرخش محوری
 	Swoosh	حرکت سریع
 	System language	زبان سیستم
 	Tab stop position (in):	موقعیت ایستگاه تب (اینچ):
@@ -1527,7 +1527,7 @@ dash style	Dash	خط‌چین
 	This slide has no title placeholder.	این اسلاید جای‌نگهدار عنوان ندارد.
 	Three a page leaves lines for notes	سه اسلاید در هر صفحه همراه با خطوط یادداشت
 	Three pt	۳ پوینت
-	Through Black	از طریق سیاه
+	Through Black	با گذر از صفحهٔ سیاه
 	Tick at least one slide to insert	برای درج، دست‌کم یک اسلاید را علامت بزنید
 	Tight	فشرده
 	Tile picture as texture	تکرار تصویر به‌صورت بافت
@@ -1620,7 +1620,7 @@ dash style	Dash	خط‌چین
 	Wind	باد
 	Window status bar	نوار وضعیت پنجره
 	Window title bar	نوار عنوان پنجره
-	Wipe	پاک‌شدن تدریجی
+	Wipe	حرکت جاروبی
 	With	با
 	With Previous	همراه قبلی
 	With:	با:
@@ -1636,7 +1636,7 @@ dash style	Dash	خط‌چین
 	Zigzag	زیگزاگ
 	Zoom and Rotate	بزرگ‌نمایی و چرخش
 	Zoom level	سطح زوم
-	Zoom on	بزرگ‌نمایی روشن
+	Zoom on	بزرگ‌نمایی فعال است
 	Zoom to	بزرگ‌نمایی به
 	Zoom…	بزرگ‌نمایی…
 	{char}  Bullet	{char}  نشانهٔ فهرست

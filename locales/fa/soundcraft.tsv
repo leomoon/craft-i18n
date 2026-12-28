@@ -19,7 +19,7 @@
 	 The files stay on disk.	فایل ها روی دیسک باقی می مانند.
 	 The tracks inside the folder stay in the session.	ترک های داخل پوشه در جلسه باقی می ماند.
 	 They are used by {users}	از {users} استفاده می شود
-	 {n} of the files are used by {users}	{n} از فایل ها توسط {users} استفاده می شود
+	 {n} of the files are used by {users}	 {n} فایل مورد استفادهٔ {users} است
 	"{name}" is used by {users}	"{name}" توسط {users} استفاده می شود
 	(redo) {r}	(بازانجام) {r}
 	+	+
@@ -111,19 +111,19 @@
 	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: تعداد درخواست‌های ادغام: {}، تعداد ثبت‌ها: {}، خطوط: +{} / −{} (تغییر: {})، فایل‌های دودویی: +{} / −{}، از {} تا {}
 @msg	`at` required	`at` مورد نیاز
 @msg	`bars`/`beats` must describe a positive length	`bars`/`beats` باید طول مثبت را توصیف کند
-@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` باید یک عدد در 16 باشد.=8192 یا صفر
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` باید عددی در بازهٔ 16..=8192 یا null باشد
 @msg	`bus` required	`bus` مورد نیاز
 @msg	`by` is required	`by` مورد نیاز است
 @msg	`clip` id required	`clip` ID مورد نیاز
 @msg	`clip` required	`clip` مورد نیاز
-@msg	`clips` must be an array of ids	`clips` باید مجموعه ای از شناسه ها باشد.
-@msg	`color` components must be integers 0..=255	`color` اجزای باید شامل 0..=255 باشد
-@msg	`color` must be [r,g,b] or a palette index	`color` باید [r،g،b] یا شاخص پالت باشد.
-@msg	`color` must be [r,g,b] or null	`color` باید [r،g،b] یا صفر باشد.
+@msg	`clips` must be an array of ids	`clips` باید آرایه‌ای از شناسه‌ها باشد
+@msg	`color` components must be integers 0..=255	مؤلفه‌های `color` باید عدد صحیح در بازهٔ 0..=255 باشند
+@msg	`color` must be [r,g,b] or a palette index	`color` باید [r,g,b] یا یک شاخص پالت باشد
+@msg	`color` must be [r,g,b] or null	`color` باید [r,g,b] یا null باشد
 @msg	`db` (number) required	`db` (رقم) مورد نیاز
 @msg	`db` or `delta_db` required	`db` یا `delta_db` مورد نیاز
 @msg	`db` required	`db` مورد نیاز
-@msg	`device` must be a string or null	`device` باید یک ردیف یا صفر باشد.
+@msg	`device` must be a string or null	`device` باید یک رشته یا null باشد
 @msg	`dir` required	`dir` مورد نیاز
 @msg	`end_bpm` required	`end_bpm` مورد نیاز
 @msg	`feet_frames` required (F+FF)	`feet_frames` مورد نیاز (F+FF)
@@ -141,27 +141,27 @@
 @msg	`pan` (number) required	`pan` (رقم) مورد نیاز
 @msg	`param` required	`param` مورد نیاز
 @msg	`params` must be an object	`params` باید یک شیء باشد
-@msg	`params` must be an object of numbers	`params` باید موضوع اعداد باشد.
+@msg	`params` must be an object of numbers	`params` باید شیئی با مقادیر عددی باشد
 @msg	`path` or `paths` required	`path` یا `paths` مورد نیاز
 @msg	`path` required	`path` مورد نیاز
 @msg	`playlist` index required	شاخص `playlist` مورد نیاز
 @msg	`plugin` required	`plugin` مورد نیاز
 @msg	`process` required	`process` مورد نیاز
-@msg	`rows` must be an array	`rows` باید یک مجموعه باشد
+@msg	`rows` must be an array	`rows` باید یک آرایه باشد
 @msg	`rows` must contain 1–128 rows	`rows` باید حاوی 1 تا 128 ردیف باشد.
-@msg	`slot` must be 0..{n} or a..j	`slot` باید از ۰ تا {n} یا از a تا j باشد
-@msg	`slot` must be 0..{n} or a..{m}	`slot` باید از ۰ تا {n} یا از a تا {m} باشد
-@msg	`slot` must be a number or a letter	`slot` باید یک شماره یا نامه باشد.
+@msg	`slot` must be 0..{n} or a..j	`slot` باید در بازهٔ 0..{n} یا a..j باشد
+@msg	`slot` must be 0..{n} or a..{m}	`slot` باید در بازهٔ 0..{n} یا a..{m} باشد
+@msg	`slot` must be a number or a letter	`slot` باید یک عدد یا حرف باشد
 @msg	`slot` required	`slot` مورد نیاز
 @msg	`source` id required	`source` ID مورد نیاز
 @msg	`state` is not valid base64 (or is too large)	`state` معتبر نیست base64 (یا بیش از حد بزرگ است)
-@msg	`state` must be a base64 string or null	`state` باید یک ردیف base64 یا صفر باشد.
+@msg	`state` must be a base64 string or null	`state` باید یک رشتهٔ base64 یا null باشد
 @msg	`timecode` required (HH:MM:SS:FF)	`timecode` مورد نیاز (HH:MM:SS:FF)
 @msg	`to` required	`to` مورد نیاز
 @msg	`to` slot	جایگاه `to`
 @msg	`track` is not a MIDI or instrument track	`track` یک MIDI یا ترک ساز نیست
 @msg	`track` required	`track` مورد نیاز
-@msg	`tracks` must be an array of track ids or names	`tracks` باید مجموعه ای از شناسه های ترک یا نام باشد.
+@msg	`tracks` must be an array of track ids or names	`tracks` باید آرایه‌ای از شناسه‌ها یا نام‌های ترک باشد
 @msg	`value` must be a number	`value` باید یک عدد باشد.
 @msg	`value` required	`value` مورد نیاز
 @msg	`vca` must be a VCA Master track	`vca` باید یک ترک VCA الگوی اصلی باشد
@@ -170,7 +170,7 @@
 	`{item}` isn't available yet: {why}	`{item}` هنوز در دسترس نیست: {why}
 @msg	`{k}` must be a number	`{k}` باید عدد باشد
 @msg	`{k}` must be a whole number from 0 to {max}	`{k}` باید عددی صحیح از ۰ تا {max} باشد
-@msg	`{k}` must be an array of ids	`{k}` باید مجموعه ای از شناسه ها باشد.
+@msg	`{k}` must be an array of ids	`{k}` باید آرایه‌ای از شناسه‌ها باشد
 @msg	`{k}` must be text	`{k}` باید متن باشد
 @msg	`{k}` required	`{k}` مورد نیاز
 @msg	`{name}` has more than a day of clips to scan	`{name}` دارای بیش از یک روز کلیپ برای اسکن
@@ -324,7 +324,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	Auto-update configuration	تنظیمات خود به روز
 	Automatic Analysis on Tick-Based Tracks	تجزیه و تحلیل خودکار ترک‌های مبتنی بر تیک
 	Automatically Copy Files on Import	فایل ها را به صورت خودکار در وارد کردن کپی کنید
-	Automatically Create Click Track in New Sessions	به طور خودکار در جلسات جدید کلیک کنید
+	Automatically Create Click Track in New Sessions	ایجاد خودکار ترک مترونوم در جلسه‌های جدید
 	Automatically Create Fades	ایجاد خودکار محوهای تدریجی
 	Automatically Download New Shared Tracks	دانلود خودکار ترک‌های اشتراکی جدید
 	Automation	اتوماسیون
@@ -367,7 +367,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 @msg	bad feet	پاهای بد
 @msg	bad frames	فریم های بد
 @msg	bad parameters for `{c}`: {why}	پارامترهای بد برای `{c}`: {why}
-	bar(s)	بایگانی برچسب ها:
+	bar(s)	میزان
 	Bars per system	تعداد میزان در هر سطر نت‌نویسی
 	Bars|Beats	میزان|ضرب
 	Basics	پایه ها
@@ -378,7 +378,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	Big Counter	شمارندهٔ بزرگ
 	Bit Depth	عمق بیت
 	Bit depth	عمق بیت
-@msg	bit_depth must be 16, 24 or 32f	عمق بیت باید 16، 24 یا 32f باشد.
+@msg	bit_depth must be 16, 24 or 32f	bit_depth باید 16، 24 یا 32f باشد
 	blocks	بلوک ها
 	Bounce	رندر صوتی
 	Bounce cancelled	رندر صوتی لغو شد
@@ -396,7 +396,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	bpm	BPM
 	Brought {n} recording(s) online.	{n} ضبط آنلاین شد.
 	Browse… isn't available on this page yet: type the folder's path.	«مرور…» هنوز در این صفحه در دسترس نیست: مسیر پوشه را تایپ کنید.
-	Buffer size	حجم بوفر
+	Buffer size	اندازهٔ بافر
 	Built-in	داخلی
 @msg	bundle: {why}	بسته: {why}
 	Bus	باس
@@ -477,7 +477,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Clip	کلیپ
 	clip	کلیپ
 	Clip Auto Fade In/Out Length	طول محو ورود/خروج خودکار کلیپ
-	Clip Color	کلیپ رنگ
+	Clip Color	رنگ کلیپ
 	Clip Effects	جلوه‌های کلیپ
 	Clip effects gain (dB)	بهرهٔ جلوه‌های کلیپ (دسی‌بل)
 	Clip Effects Status	وضعیت اثر کلیپ
@@ -600,7 +600,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Current Session Surround to Stereo	تبدیل صدای فراگیر جلسهٔ فعلی به استریو
 	Current Time	زمان فعلی
 	Current Timecode Position...	موقعیت تایم‌کد فعلی...
-@msg	curvature must be a finite number from -1 to 1	محدوده باید یک عدد نهایی از -1 تا 1 باشد.
+@msg	curvature must be a finite number from -1 to 1	curvature باید عددی متناهی از -1 تا 1 باشد
 @msg	curvature requires a clip and side	پوسته نیاز به یک کلیپ و یک طرف
 	custom	سفارشی
 	Custom Fast Forward/Rewind Speed	سرعت سفارشی جلو/عقب‌بردن سریع
@@ -623,7 +623,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Default ({default})	پیش فرض ({default})
 	Default Automatic Naming to English	نام گذاری خودکار به زبان انگلیسی
 	default buffer	بافر پیش‌فرض
-	Default Clip Color Coding	کدگذاری رنگ کلیپ پیش‌فرض
+	Default Clip Color Coding	رنگ‌بندی پیش‌فرض کلیپ‌ها
 	Default Crossfade	هم‌پوشانی محوشوندهٔ پیش‌فرض
 	Default Dynamics	داینامیک پیش‌فرض
 	Default Dynamics Insert Slot	جایگاه درج افکت داینامیک پیش‌فرض
@@ -653,7 +653,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Delete the track "{name}"?	حذف ترک "{name}"؟
 	Delete Unused Playlists	حذف فهرست‌های پخش استفاده‌نشده
 	Delete Unused...	حذف موارد استفاده‌نشده...
-	Delete {n} tracks ({names})?	حذف ترک های {n} ({names})
+	Delete {n} tracks ({names})?	حذف {n} ترک ({names})؟
 @msg	designate a target playlist first (Track › Designate as Target Playlist)	برای اولین بار یک لیست پخش هدف را تعیین کنید (ترک › Designate as Target فهرست پخش)
 	Designate as Target Playlist	تعیین به‌عنوان فهرست پخش هدف
 	Desktop Drag-and-Drop Conforms to Session Tempo	دسکتاپ Drag-and-Drop با سرعت جلسه سازگار است
@@ -663,7 +663,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	DestructivePunch	ضبط پانچ مخرب
 	Detailed Tool Tips	نکات مفصل ابزار
 	Device default	دستگاه های پیش فرض
-	Device default ({} samples)	دستگاه پیش فرض (نمونه های {})
+	Device default ({} samples)	پیش‌فرض دستگاه ({} نمونه)
 	Digital VU	دیجیتال VU
 	Direct Gain	بهرهٔ مستقیم
 	Direct Solo	تک‌نوازی مستقیم
@@ -682,9 +682,9 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Divergence (0 = point source)	واگرایی (۰ = منبع نقطه‌ای)
 	Do Not Convert Sample Rate on Import	نرخ نمونه را در وارد کردن تغییر ندهید
 	Docked MIDI Editor	ویرایشگر MIDI متصل به پنل
-	Done: {action}	بایگانی برچسب ها: {action}
+	Done: {action}	انجام شد: {action}
 	Double Edit	دوگانه Edit
-	Double-Click Selects Automation Breakpoints	Double-مترونوم گزینه های اتوماسیون را انتخاب می کند
+	Double-Click Selects Automation Breakpoints	دوبار کلیک، نقاط شکست اتوماسیون را انتخاب می‌کند
 	Double-click to import audio/MIDI at the insertion point or open a session.	دو کلیک برای وارد کردن صدا/MIDI در نقطه ورودی یا باز کردن یک جلسه.
 	Double-Clicking a MIDI Clip Opens	کلیک دوگانه یک MIDI کلیپ باز می شود
 	Double-Clicking an Audio Clip Opens	با کلیک دوگانه یک کلیپ صوتی باز می شود
@@ -700,7 +700,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Drums	درام ها
 	DSP Management	مدیریت DSP
 	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	MIT یا Apache 2.0 با مجوز دوگانه ساخته شده با Rust و egui.
-	Duplicate and Extend Edit	تکرار و گسترش Edit
+	Duplicate and Extend Edit	تکثیر و گسترش انتخاب ویرایش
 	Duplicate Dolby Atmos Plugin Automation to Pan Automation	کپی اتوماسیون افزونهٔ Dolby Atmos به اتوماسیون پن
 	Duplicate Group	تکثیر گروه
 	Duplicate of Main Playlist	کپی فهرست پخش اصلی
@@ -715,7 +715,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Dynamic Transport Follows Selection During Playback	حمل و نقل دینامیک در طول پخش باز می گردد
 	Dynamics	داینامیک
 @msg	each note needs `start` or `start_ticks`	هر نت نیاز به `start` یا `start_ticks` دارد.
-@msg	each row must be an object without nested rows	هر ردیف باید یک شی باشد بدون ردیف های نازک.
+@msg	each row must be an object without nested rows	هر ردیف باید شیئی بدون ردیف‌های تودرتو باشد
 	Edit group	ویرایش گروه
 	Edit Insertion Follows Scrub and Shuttle	همراهی محل درج ویرایش با پخش پیمایشی و متغیر
 	Edit Lock/Unlock	قفل/باز کردن ویرایش
@@ -779,17 +779,17 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Export — Selected Tracks as New Session	خروجی‌گیری ترک‌های انتخاب‌شده به‌عنوان جلسهٔ جدید
 	Exported {} clip(s) to {}	خروجی‌گیری {} کلیپ(ها) به {}
 	Extend	امتداد دادن
-	Extend Edit Down	دانلود Edit Down
-	Extend Edit Down to Members	Edit Down به اعضای
-	Extend Edit Selection To Marker Lane Above	انتخاب ویرایش را به نشانگر Lane Up اضافه کنید
-	Extend Edit Selection To Marker Lane Below	انتخاب ویرایش را به نشانگر Lane Below اضافه کنید
-	Extend Edit Up	اضافه کردن Edit Up
-	Extend Edit Up to Members	Edit Up به اعضای
+	Extend Edit Down	گسترش انتخاب ویرایش به ترک پایینی
+	Extend Edit Down to Members	گسترش انتخاب ویرایش به اعضای پوشه
+	Extend Edit Selection To Marker Lane Above	گسترش انتخاب ویرایش به ردیف نشانگر بالایی
+	Extend Edit Selection To Marker Lane Below	گسترش انتخاب ویرایش به ردیف نشانگر پایینی
+	Extend Edit Up	گسترش انتخاب ویرایش به ترک بالایی
+	Extend Edit Up to Members	گسترش انتخاب ویرایش به پوشهٔ والد و اعضای آن
 	External Timecode Offset...	تامکود خارجی...
 	Extract Chords from Selection	استخراج آکوردها از انتخاب
 	Extract MIDI to New Track	استخراج MIDI به ترک جدید
 	extreme	افراط
-@msg	factor must be a positive number	باید یک عدد مثبت باشد.
+@msg	factor must be a positive number	factor باید عددی مثبت باشد
 	Factory Default	پیش‌فرض کارخانه
 	Fade to End	فید تا پایان
 	Fade to Start	فید برای شروع
@@ -797,12 +797,12 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Fades Dialog Preview Post-Roll	پس‌پخش پیش‌نمایش پنجرهٔ محوها
 	Fades Dialog Preview Pre-Roll	پیش‌پخش پیش‌نمایش پنجرهٔ محوها
 	Failed {count}	ناامید شدن {count}
-	Failed: {reason}	برچسب ها: {reason}
+	Failed: {reason}	ناموفق: {reason}
 	Fast Forward	جلو‌بردن سریع
 	Favorite	علاقه‌مندی
 	Favorites and hidden plugins are kept for this run only.	محبوبیت ها و افزونه های پنهان فقط برای این اجرا ذخیره می شوند.
 	Feedback	بازخورد
-@msg	feet must be 0.. and frames 0..15	پاها باید 0 باشد و چارچوب ها باید 0 باشد.
+@msg	feet must be 0.. and frames 0..15	feet باید 0 یا بیشتر و frames باید از 0 تا 15 باشد
 	Feet+Frames	فوت+فریم
 	file	فایل ها
 	File path	مسیر فایل
@@ -822,8 +822,8 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Fine	خوب
 	Fine Tune	کوک دقیق
 	Finish or cancel the bounce first	اول بونس را تمام کنید یا لغو کنید.
-	First clip: {name}	برچسب ها: {name}
-	First clip: {}	برچسب ها: {}
+	First clip: {name}	نخستین کلیپ: {name}
+	First clip: {}	نخستین کلیپ: {}
 	First Invite Shares All Tracks	اولین دعوت به اشتراک گذاری تمام ترک‌ها
 	Fit To	مناسب برای
 	Fit to Window	متناسب با پنجره
@@ -878,7 +878,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Grab bag	کیسهٔ برگزیده
 	Grabber	ابزار گرفتن
 	GRID	شبکه
-	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	حالت شبکه ({fkey}؛ دوباره برای Relative)؛ Shift-مترونوم: اسنپ به شبکه در حالت های دیگر
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	حالت شبکه ({fkey}؛ بار دیگر برای شبکهٔ نسبی)؛ Shift-کلیک: چسبیدن به شبکه در حالت‌های دیگر
 @msg	Grid mode always snaps	حالت شبکه همیشه به شبکه می‌چسبد
 	Grid Value	مقدار شبکه
 	Grid: {value}	شبکه : {value}
@@ -958,8 +958,8 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Infinite	بی نهایت
 	Input	ورودی
 	Input device	دستگاه ورودی
-	Input for {name}	برچسب ها: {name}
-	Input for {}	برچسب ها: {}
+	Input for {name}	ورودیِ {name}
+	Input for {}	ورودیِ {}
 	Input Monitoring	شنود ورودی
 	Input monitoring	شنود ورودی
 	Input monitoring for {}	کنترل ورودی برای {}
@@ -980,7 +980,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Insert {slot} {param}	افکت درج‌شدهٔ {slot}، پارامتر {param}
 	Insert {} for {}	{} برای {} وارد کنید
 	Inserted {plugin} on 1 track	{plugin} در یک ترک قرار داده شده است
-	Inserted {plugin} on {n} tracks	{plugin} در ترک های {n} قرار داده شده است
+	Inserted {plugin} on {n} tracks	{plugin} روی {n} ترک درج شد
 	Insertion Follows Playback	همراهی محل درج با پخش
 	INSERTS A-E	افکت‌های درج‌شدهٔ A-E
 	Inserts A-E	افکت‌های درج‌شدهٔ A-E
@@ -1019,11 +1019,11 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Key Signature	سرکلید
 	Key Signature Staff	خط حامل سرکلید
 	Key Tracking	دنبال کردن زیرایی نت
-	key:Down	بایگانی برچسب ها: Down
-	key:Left	کلید : چپ
-	key:Right	برچسب ها: راست
-	key:Space	برچسب ها: فضا
-	key:Up	کلید : بالا
+	key:Down	کلید پایین
+	key:Left	کلید چپ
+	key:Right	کلید راست
+	key:Space	کلید فاصله
+	key:Up	کلید بالا
 	Keyboard Focus	فوکوس صفحه‌کلید
 	Keyboard Shortcuts...	میان‌برهای صفحه‌کلید...
 	Kick Decay	زمان افت کیک
@@ -1043,7 +1043,7 @@ automation	latch	لچ
 	Learn	یادگیری
 @msg	leave Shuffle mode before locking it	حالت Shuffle را ترک کنید قبل از قفل کردن آن
 	Legato	لگاتو
-@msg	length must be a positive sample count	طول باید یک نمونه مثبت باشد.
+@msg	length must be a positive sample count	length باید تعداد مثبتی از نمونه‌ها باشد
 	Length ratio	نسبت طول
 	less than a minute ago	کمتر از یک دقیقه پیش
 	Let AI agents use this window	اجازهٔ استفادهٔ عامل‌های هوش مصنوعی از این پنجره
@@ -1146,10 +1146,10 @@ automation	latch	لچ
 	Marker Displays	مارکر نمایش
 	Marker Target Follows First Selected Track	همراهی هدف نشانگر با نخستین ترک انتخاب‌شده
 	Markers	نشانگرها
-	Markers 2	برچسب ها 2
-	Markers 3	برچسب ها 3
-	Markers 4	برچسب ها 4
-	Markers 5	برچسب ها 5
+	Markers 2	نشانگرها 2
+	Markers 3	نشانگرها 3
+	Markers 4	نشانگرها 4
+	Markers 5	نشانگرها 5
 	Markers Follow Edit	همراهی نشانگرها با ویرایش
 	master	اصلی
 	Master Fader	فیدر اصلی
@@ -1202,7 +1202,7 @@ automation	latch	لچ
 @msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	فایل MIDI از محدودیت {events} رویداد، {tracks} ترک یا {bytes} بایت دادهٔ SysEx فراتر می‌رود
 @msg	MIDI file: more than {n} meter changes	MIDI فایل: بیش از {n} تغییر اندازه گیری
 @msg	MIDI file: more than {n} tempo changes	MIDI فایل: بیش از {n} تغییر سرعت
-@msg	MIDI file: more than {n} tracks	فایل MIDI: بیش از ترک های {n}
+@msg	MIDI file: more than {n} tracks	فایل MIDI: بیش از {n} ترک
 	MIDI in: all	ورودی MIDI: همه
 	MIDI input	ورودی MIDI
 	MIDI Input Devices...	MIDI دستگاه های ورودی...
@@ -1235,7 +1235,7 @@ automation	latch	لچ
 	minute	دقیقه
 	Mirrored MIDI Editing	ویرایش آینه‌ای MIDI
 	Miscellaneous	متفرقه
-@msg	missing media: {list}	برچسب های ارشیو: {list}
+@msg	missing media: {list}	رسانه‌های یافت‌نشده: {list}
 	Mix	میکس
 	Mix group	گروه میکس
 	Mix in Separate Window	میکس در پنجرهٔ جداگانه
@@ -1250,8 +1250,8 @@ automation	latch	لچ
 	Mod Rate	نرخ مدولاسیون
 	Mod Source	منبع مدولاسیون
 	ModDly	تأخیر مدوله‌شده
-@msg	mode must be shuffle|slip|spot|grid|relative_grid	حالت باید shuffle♰Slip♰Slip♰شبکه♰Relative_grid باشد
-@msg	mode must be strip, extract or separate	حالت باید کشیده، استخراج یا جدا باشد.
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	mode باید یکی از مقدارهای shuffle|slip|spot|grid|relative_grid باشد
+@msg	mode must be strip, extract or separate	mode باید یکی از مقدارهای strip، extract یا separate باشد
 	modified	اصلاح شده است
 	Modify Group	گروه اصلاحات
 	Modify Group…	گروه اصلاحات…
@@ -1261,8 +1261,8 @@ automation	latch	لچ
 	Move Clips	جابجایی کلیپ‌ها
 	Move Edit Left	انتقال انتخاب ویرایش به چپ
 	Move Edit Right	انتقال انتخاب ویرایش به راست
-	Move Edit Selection To Marker Lane Above	Move انتخاب ویرایش به نشانگر Lane Up
-	Move Edit Selection To Marker Lane Below	حرکت ویرایش انتخاب به علامت پایین
+	Move Edit Selection To Marker Lane Above	انتقال انتخاب ویرایش به ردیف نشانگر بالایی
+	Move Edit Selection To Marker Lane Below	انتقال انتخاب ویرایش به ردیف نشانگر پایینی
 	Move Insert	حرکت وارد
 	Move Notes	جابجایی یادداشت‌ها
 	Move or Copy Insert	حرکت یا کپی کردن ورودی
@@ -1353,7 +1353,7 @@ automation	latch	لچ
 	no instrument	بدون ساز
 	No markers in view.	هیچ نشانه ای در نظر گرفته نشده است.
 	no markers on the clipboard	نشانگری در حافظهٔ موقت وجود ندارد
-@msg	no markers on the clipboard (copy a range that contains markers)	هیچ برچسب بر روی کلیپ (کپی یک محدوده که حاوی برچسب ها)
+@msg	no markers on the clipboard (copy a range that contains markers)	نشانگری در کلیپ‌بورد نیست (محدوده‌ای شامل نشانگرها را کپی کنید)
 	No markers on this track.	هیچ نشانه ای در این ترک وجود ندارد.
 	No matches	بدون تطابق
 	No MIDI input device found	هیچ دستگاه ورودی MIDI یافت نشد
@@ -1512,7 +1512,7 @@ automation	off	خاموش
 	Place on New Track	موقعیت در ترک جدید
 	Place on Selected Track	موقعیت در ترک انتخاب شده
 	Plate	لوح
-	Plate Reverb	ریورب صفحه‌ای
+	Plate Reverb	طنین صفحه‌ای
 	Play (Space)	پخش (Space)
 	Play Edit	پخش انتخاب ویرایش
 	Play from this folder when several hold the same recording.	پخش از این پوشه زمانی که چندین ضبط یکسان را نگه می دارد.
@@ -1631,7 +1631,7 @@ automation	read	خواندن
 	Recording stopped: {cause}. The take is kept up to there. {then}	ضبط متوقف شد: {cause}. ضبط تا آنجا حفظ می شود. {then}
 	Recording stopped: {what} The take is kept up to there. {then}	ضبط متوقف شد: {what} ضبط تا آنجا حفظ می شود. {then}
 	Recover Unsaved Work	کار ذخیره نشده را بازیابی کنید
-	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	بازگردانده شده “{name}”, اما {n} فایل های صوتی از دست رفته.
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	«{name}» بازیابی شد، اما {n} فایل صوتی پیدا نمی‌شود. برای حفظ تغییرات، آن را ذخیره کنید.
 	Recovered “{name}”. Save it to keep the changes.	بازگردانده شده “{name}”. آن را ذخیره کنید تا تغییرات را حفظ کنید.
 	Recti-Fi	Recti-Fi
 	Rectified	یکسوشده
@@ -1705,7 +1705,7 @@ automation	read	خواندن
 	Return to Zero (Home)	بازگشت به صفر (Home)
 	reusable window	پنجره های قابل استفاده
 	Reveal Track	نمایان کردن ترک
-	Reverb	پژواک
+	Reverb	طنین
 	Revert Session to Saved...	بازگرداندن جلسه به نسخهٔ ذخیره‌شده...
 	Revert to Saved	بازگرداندن به نسخهٔ ذخیره‌شده
 	Revert “{name}” to its last saved version?	آیا “{name}” به آخرین نسخه ذخیره شده آن تبدیل می شود؟
@@ -1715,7 +1715,7 @@ automation	read	خواندن
 	RingMod	مدولاسیون حلقوی
 	RMS	RMS
 	Room	اتاق
-	Room Reverb	ریورب اتاق
+	Room Reverb	طنین اتاق
 	Room Tone	صدای محیط
 	Root Note	نت پایه
 	Route as an immersive object or to the bed	مسیریابی به‌عنوان شیء صدای فراگیر یا به بستر
@@ -1772,7 +1772,7 @@ automation	read	خواندن
 	Score Setup	تنظیمات نت‌نویسی
 	Score Setup...	تنظیمات نت‌نویسی...
 	Score title	عنوان نت‌نویسی
-@msg	score too large: over {n} bytes	نمره بیش از حد بزرگ: بیش از بایت های {n}
+@msg	score too large: over {n} bytes	پارتیتور بیش از حد بزرگ است: بیش از {n} بایت
 	score too large: over {} bytes	نمره بیش از حد بزرگ: بیش از بایت های {}
 	Scroll Into View	پیمایش تا نمایش در نما
 	Scroll Timeline	پیمایش خط زمان
@@ -1788,7 +1788,7 @@ automation	read	خواندن
 	Search outputs…	جستجوی خروجی‌ها…
 	Search plugins and presets	جستجوی افزونه‌ها و پیش‌تنظیم‌ها
 	Search plugins…	جستجو برای افزونه ها…
-	Search {n} commands	جستجو {n} دستورالعمل ها
+	Search {n} commands	جست‌وجوی {n} فرمان
 @msg	select a clip	یک کلیپ را انتخاب کنید
 	select a clip in the Clip List	یک کلیپ را در لیست کلیپ انتخاب کنید
 @msg	select a clip in the Clip List, or pass `clips`	یک کلیپ را در لیست کلیپ انتخاب کنید یا از `clips` عبور کنید.
@@ -1851,8 +1851,8 @@ automation	read	خواندن
 	Send {which} for {name}	ارسال {which} برای {name}
 	Send {which} level for {name}	ارسال {which} سطح برای {name}
 	Send {which} level for {track}	ارسال {which} سطح برای {track}
-	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · Shift-drag for fine control · Alt-click for 0 dB · right-click for options	ارسال {which} به {name}: {db} dB\nClick for the ارسال fader · drag vertically to adjust · Shift-drag for fine control · Alt-مترونوم for 0 dB · right-مترونوم for options
-	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	ارسال {which} به {name}: {db} dB\nClick for the ارسال fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-مترونوم for 0 dB · right-مترونوم for options
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · Shift-drag for fine control · Alt-click for 0 dB · right-click for options	ارسال {which} به {name}: {db} dB\nبرای نمایش فیدر ارسال کلیک کنید · برای تنظیم، عمودی بکشید · کشیدن همراه Shift برای کنترل دقیق · Alt-کلیک برای 0 dB · راست‌کلیک برای گزینه‌ها
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	ارسال {which} به {name}: {db} dB\nبرای نمایش فیدر ارسال کلیک کنید · برای تنظیم، عمودی بکشید · {fine_drag} یا کشیدن همراه Shift برای کنترل دقیق · Alt-کلیک برای 0 dB · راست‌کلیک برای گزینه‌ها
 	Send {which} · Choose destination	ارسال {which} · مقصد را انتخاب کنید
 	Send {which} · {name}	ارسال {which} · {name}
 	Send {} for {}	ارسال {} برای {}
@@ -1904,7 +1904,7 @@ automation	read	خواندن
 	Set Volume	تنظیم بلندی صدا
 	Set Zoom	تعیین بزرگ‌نمایی
 	Setup	راه‌اندازی
-@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	شکل باید خطی باشد، قدرت مساوی، قرمز، قرمز و غیره.
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	shape باید یکی از مقدارهای linear|equal power|s-curve|exponential|logarithmic باشد
 	Shift (seconds)	تغییر در ثانیه (Seconds)
 	Shift...	تغییر...
 	Show / Hide...	نمایش / پنهان کردن...
@@ -1937,7 +1937,7 @@ automation	read	خواندن
 	Shuttle	پخش با سرعت متغیر
 	Sibelius	سیبری
 	Sibelius...	سیبلیوس...
-@msg	side must be in or out	باید در داخل یا خارج باشد.
+@msg	side must be in or out	side باید in یا out باشد
 	SigGen	سیگنال
 	Sign In	ثبت نام در
 	Signal Generator	ژنراتور سیگنال
@@ -1949,7 +1949,7 @@ automation	read	خواندن
 	Slewing	خوابیدن
 	SLIP	اسلاید
 	Slip	لغزش
-	Slip mode ({fkey}); Shift-click adds Snap to Grid	حالت اسلپ ({fkey})؛ Shift-مترونوم اضافه کردن اسلپ به شبکه
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	حالت اسلپ ({fkey})؛ Shift-کلیک، چسبیدن به شبکه را فعال می‌کند
 @msg	slot out of range	خروجی از محدوده
 	Slow Down	آهسته پایین
 	small	کوچک
@@ -1977,7 +1977,7 @@ automation	read	خواندن
 	SoundFlow	SoundFlow
 @msg	source channel unavailable	کانال منبع در دسترس نیست
 	Source Locations	منبع مکان ها
-@msg	source_bpm must be 5..1000	منبع_bpm باید 5..1000 باشد
+@msg	source_bpm must be 5..1000	source_bpm باید در بازهٔ 5..1000 باشد
 	Space Clips…	تنظیم فاصلهٔ کلیپ‌ها…
 	Speed Ramp	تغییر تدریجی سرعت
 	Speed Up	سرعت بالا
@@ -1986,7 +1986,7 @@ automation	read	خواندن
 @msg	split would copy too much audio	تقسیم می تواند بیش از حد صدا را کپی کند
 	SPOT	جایابی
 	Spot	جایابی
-	Spot mode ({fkey}); Shift-click adds Snap to Grid	حالت نقطه ({fkey})؛ Shift-مترونوم اضافه کردن Snap به شبکه
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	حالت نقطه ({fkey})؛ Shift-کلیک، چسبیدن به شبکه را فعال می‌کند
 	Spot to where it was recorded	جایابی در محل ضبط اولیه
 	Spread	گستره
 	Standard VCA Logic for Group Attributes	VCA Logic برای ویژگی های گروهی
@@ -2065,10 +2065,10 @@ automation	read	خواندن
 	the clipboard is empty	حافظهٔ موقت خالی است
 @msg	the clips can't land there: past the last track, or on a track that can't hold them	کلیپ ها نمی توانند در آنجا فرود بیایند: از آخرین ترک عبور می کنند یا در یک ترک که نمی تواند آنها را نگه دارد.
 	The demo session, at its own sample rate of {hz} Hz.	جلسه دمو، با نرخ نمونه خود از {hz} Hz.
-	The device allows {}–{} samples; it runs at its default buffer, {} samples.	این دستگاه نمونه های {}-{} را امکان پذیر می سازد؛ در بوفه پیش فرض خود، نمونه های {} اجرا می شود.
-	The device allows {}–{} samples; it runs at its default buffer.	این دستگاه نمونه های {}-{} را امکان پذیر می سازد؛ در بوفه پیش فرض خود اجرا می شود.
-	The device did not take {} samples; it runs at its default buffer, {} samples.	این دستگاه نمونه های {} را دریافت نکرده است؛ در بوفه پیش فرض خود، نمونه های {} اجرا می شود.
-	The device did not take {} samples; it runs at its default buffer.	این دستگاه نمونه های {} را دریافت نکرده است؛ در بوفه پیش فرض خود اجرا می شود.
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	دستگاه اندازهٔ بافر بین {} تا {} نمونه را می‌پذیرد؛ اکنون با بافر پیش‌فرضِ {} نمونه کار می‌کند.
+	The device allows {}–{} samples; it runs at its default buffer.	دستگاه اندازهٔ بافر بین {} تا {} نمونه را می‌پذیرد؛ اکنون با بافر پیش‌فرض خود کار می‌کند.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	دستگاه اندازهٔ بافرِ {} نمونه را نپذیرفت؛ اکنون با بافر پیش‌فرضِ {} نمونه کار می‌کند.
+	The device did not take {} samples; it runs at its default buffer.	دستگاه اندازهٔ بافرِ {} نمونه را نپذیرفت؛ اکنون با بافر پیش‌فرض خود کار می‌کند.
 	The device runs at {} samples, not {}.	این دستگاه در نمونه های {} اجرا می شود، نه {}.
 	The device runs only at {} samples.	این دستگاه فقط در نمونه های {} اجرا می شود.
 	The disk is too slow: this take has lost {lost} ms of input so far.	دیسک بسیار آهسته است: این برداشت تا کنون از دست داده است {lost} ms از ورودی.
@@ -2080,7 +2080,7 @@ Beat Analysis	The end cannot be beyond {max} samples.	پایان نمی توان
 	the file "{name}"	فایل «{name}»
 	The file stays on disk.	این فایل روی دیسک باقی می ماند.
 	The files stay on disk.	فایل ها روی دیسک باقی می مانند.
-	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	مخلوط در بلوک های نمونه 512 اجرا می شود؛ اندازه بوفر، تاخیر دستگاه را تعیین می کند.
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	میکس در بلوک‌های 512 نمونه‌ای پردازش می‌شود؛ اندازهٔ بافر، تأخیر خود دستگاه را تعیین می‌کند.
 	The notes changed during the drag; nothing was erased	نت ها در طول کشیدن تغییر کرده اند؛ هیچ چیز حذف نشده است
 	the plugin isn't on the track	افزونه در ترک نیست
 	the preset has no settings	پیش‌تنظیم تنظیماتی ندارد
@@ -2103,7 +2103,7 @@ Beat Analysis	The end cannot be beyond {max} samples.	پایان نمی توان
 	The start cannot be negative.	ابتدا نمی‌تواند منفی باشد.
 Beat Analysis	The start cannot be negative.	ابتدا نمی‌تواند منفی باشد.
 	The start is not a position.	شروع یک موقعیت نیست.
-@msg	the target length must be between 1 sample and {secs} s	طول هدف باید بین 1 نمونه و {secs} باشد.
+@msg	the target length must be between 1 sample and {secs} s	طول هدف باید بین 1 نمونه و {secs} ثانیه باشد
 @msg	the target playlist is the main playlist	فهرست پخش هدف اصلی است.
 	The template's tracks, routing and settings, with no clips, at the template's sample rate.	ترک ها، ترک‌ها و تنظیمات قالب، بدون کلیپ ها، در نرخ نمونه قالب.
 @msg	the track has no instrument	ترک هیچ سازی ندارد.
@@ -2130,8 +2130,8 @@ Beat Analysis	The start cannot be negative.	ابتدا نمی‌تواند من�
 	Time Compression Expansion	فشرده‌سازی و کشش زمانی
 	Time Lock/Unlock	قفل/باز کردن زمان
 	Time Mode	زمان مد
-	Time Operations	زمان عملیات
-	Time Operations Window	زمان عملیات پنجره
+	Time Operations	عملیات زمان
+	Time Operations Window	پنجرهٔ عملیات زمان
 	Time Scale	مقیاس زمان
 	Time Shift	تغییر زمان
 	Time Stretch	زمان کشش
@@ -2196,8 +2196,8 @@ automation	touch/latch	لمس/لچ
 	Tracks	ترک‌ها
 	Tracks and Groups	ترک‌ها و گروه ها
 	Tracks Using Path	ترک با استفاده از ترک
-	Tracks: {n}	برچسب ها: {n}
-	Tracks: {}	برچسب ها: {}
+	Tracks: {n}	ترک‌ها: {n}
+	Tracks: {}	ترک‌ها: {}
 	Transcript	متن رونویسی
 	Transcription Settings...	تنظیمات رونویسی...
 	Transmit Play Selections	ارسال انتخاب‌های پخش
@@ -2232,8 +2232,8 @@ automation	trim	تریم
 	UI Theme	پوستهٔ رابط کاربری
 	UNDO HISTORY	تاریخچهٔ واگرد
 	Undo History	تاریخچهٔ واگرد
-	Undo steps: {n}	بایگانی برچسب ها: {n}
-	Undo steps: {}	بایگانی برچسب ها: {}
+	Undo steps: {n}	گام‌های واگرد: {n}
+	Undo steps: {}	گام‌های واگرد: {}
 	Undo {l}	واگرد {l}
 	Unfreeze	رفع تثبیت
 	Ungroup All	باز کردن همهٔ گروه‌ها
@@ -2374,7 +2374,7 @@ automation	write	نوشتن
 	{label}, {count} plugins	{label}، {count} افزونه
 	{letter}, Send {which} for {track}	{letter}، ارسال {which} برای {track}
 	{menu} — {command}	{menu} — {command}
-	{mode} mode ({fkey}); Shift-click adds Snap to Grid	حالت {mode} ({fkey})؛ Shift-مترونوم اضافه کردن Snap به شبکه
+	{mode} mode ({fkey}); Shift-click adds Snap to Grid	حالت {mode} ({fkey})؛ Shift-کلیک، چسبیدن به شبکه را فعال می‌کند
 	{names} and {n} more	{names} و {n} مورد دیگر
 	{name} (not connected)	{name} (بدون اتصال)
 @msg	{name} (video): {why}	{name} (ویدئو): {why}
@@ -2382,7 +2382,7 @@ automation	write	نوشتن
 	{name} clip light	{name} نور کلیپ
 	{name} clip preview	{name} کلیپ پیش نمایش
 	{name} loaded into the sampler	{name} بارگذاری شده در نمونه
-	{name} markers	{name} برچسب ها
+	{name} markers	نشانگرهای {name}
 	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{name} در {track} صدا نادرست را منتشر می کند، بنابراین تا زمانی که پخش متوقف شود یا دوباره شروع شود، از آن عبور می کند.
 	{name} send level	{name} ارسال سطح
 	{name} starts at {start}.	{name} از {start} شروع می شود.
@@ -2402,21 +2402,21 @@ automation	write	نوشتن
 	{note} dotted	{note} درخشان
 	{note} dotted triplet	{note} سه گانه
 	{note} triplet	{note} سه گانه
-	{n} bar	{n} نوار
-	{n} bars	{n} نوار
+	{n} bar	{n} میزان
+	{n} bars	{n} میزان
 @plural	{n} bar|{n} bars	{n} میزان|{n} میزان
 	{n} ch	{n} ch
 	{n} clip	{n} کلیپ
 	{n} clips	{n} کلیپ
-	{n} clips on the timeline, which are removed too.	{n} کلیپ ها در خط زمانی، که نیز حذف می شود.
+	{n} clips on the timeline, which are removed too.	{n} کلیپ روی خط زمانی که آن‌ها نیز حذف می‌شوند.
 @plural	{n} clip|{n} clips	{n} کلیپ|{n} کلیپ
 	{n} day ago	{n} روز پیش
 @plural	{n} day ago|{n} days ago	{n} روز پیش|{n} روز پیش
 	{n} days ago	{n} روز پیش
 	{n} file	{n} پرونده
 @plural	{n} file|{n} files	{n} فایل|{n} فایل
-	{n} frame	فریم {n}
-	{n} frames	فریم های {n}
+	{n} frame	{n} فریم
+	{n} frames	{n} فریم
 @plural	{n} frame|{n} frames	{n} فریم|{n} فریم
 	{n} hour ago	{n} ساعت پیش
 @plural	{n} hour ago|{n} hours ago	{n} ساعت پیش|{n} ساعت پیش
@@ -2424,16 +2424,16 @@ automation	write	نوشتن
 	{n} minute ago	{n} دقیقه پیش
 @plural	{n} minute ago|{n} minutes ago	{n} دقیقه پیش|{n} دقیقه پیش
 	{n} minutes ago	{n} دقیقه پیش
-	{n} object track	{n} ترک اشیاء
-	{n} object tracks	{n} ترک اشیاء
+	{n} object track	{n} ترک شیءمحور
+	{n} object tracks	{n} ترک شیءمحور
 @plural	{n} object track|{n} object tracks	{n} ترک شیءمحور|{n} ترک شیءمحور
-	{n} of the files are used by {users}	{n} از فایل ها توسط {users} استفاده می شود
-	{n} samples	نمونه های {n}
-	{n} take	{n} استفاده می شود
-	{n} takes	{n} می خواهد
+	{n} of the files are used by {users}	{n} فایل مورد استفادهٔ {users} است
+	{n} samples	{n} نمونه
+	{n} take	{n} برداشت
+	{n} takes	{n} برداشت
 @plural	{n} take|{n} takes	{n} برداشت|{n} برداشت
 	{n} track	{n} ترک
-	{n} track(s) using this path are nested in too many folders to be shown.	{n} ترک ها(ها) با استفاده از این ترک در پوشه های بیش از حد برای نمایش قرار می گیرند.
+	{n} track(s) using this path are nested in too many folders to be shown.	{n} ترکِ استفاده‌کننده از این مسیر به‌دلیل عمق زیاد پوشه‌های تودرتو قابل نمایش نیستند.
 	{n} tracks	{n} ترک
 @plural	{n} track|{n} tracks	{n} ترک|{n} ترک
 	{n} {unit} ago	{n} {unit} پیش
@@ -2485,7 +2485,7 @@ automation	write	نوشتن
 	{}  (missing)	{} (نادرست)
 	{} / {} / {}{}	{} / {} / {}{}
 	{} @ {} Hz	{} @ {} هرتز
-	{} audio clips checked · {} issues	{} کلیپ های صوتی بررسی شده · مشکلات {}
+	{} audio clips checked · {} issues	{} کلیپ صوتی بررسی شد · {} مورد مشکل
 	{} ch	{} ch
 	{} contributors · {} commits	{} مشارکت‌کننده · {} کامیت
 	{} folder	پوشه {}
@@ -2495,7 +2495,7 @@ automation	write	نوشتن
 	{} for {}	{} برای {}
 	{} object track(s)	{} ترک اشیاء(ها)
 	{} pan {}	{} پان {}
-	{} samples	نمونه های {}
+	{} samples	{} نمونه
 	{} track name	{} نام ترک
 	{} volume	{} حجم
 	{} · {} Hz · {} ch	{} · {} هرتز · {} کانال
@@ -2504,7 +2504,7 @@ automation	write	نوشتن
 	{} — {} from channel {}	{} — {} از کانال {}
 	{}, active	{}، فعال
 	{}, bypassed	{}، بی فایده
-	{}: click to open or close · Shift-click to keep an extra window · right-click to change	{}: برای باز کردن یا بستن کلیک کنید · برای حفظ یک پنجره اضافی کلیک کنید · برای تغییر کلیک راست
+	{}: click to open or close · Shift-click to keep an extra window · right-click to change	{}: برای باز یا بسته‌کردن کلیک کنید · برای باز نگه‌داشتن یک پنجرهٔ اضافی Shift-کلیک کنید · برای تغییر راست‌کلیک کنید
 	{}: missing	{}: از دست رفته
 	·	·
 	· Insert {slot}	· اضافه کردن {slot}

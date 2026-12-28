@@ -889,7 +889,7 @@
 	Reflection	بازتاب
 	Relative to input	در رابطه با ورودی
 	Relative to parent	نسبت به والد
-	Release notes...	انتشار یادداشت ها...
+	Release notes...	یادداشت‌های انتشار...
 	Reload library	بارگیری دوبارهٔ کتابخانه
 	Reload package	بارگیری دوبارهٔ بسته
 	Reload resources	بارگیری دوبارهٔ منابع
@@ -1035,7 +1035,7 @@
 	Set parameter	تنظیم پارامتر
 	Set parameter function	تنظیم تابع پارامتر
 	Shader	سایه‌زن
-	Shadow color	سایه رنگ
+	Shadow color	رنگ سایه
 	Sharpens local contrast with a four-neighbor Laplacian.	کنتراست موضعی را با لاپلاسین چهارهمسایه تیز می‌کند.
 	Sheen color	رنگ جلای پارچه‌ای
 	Sheen opacity	ماتی جلای پارچه‌ای
@@ -1134,7 +1134,7 @@
 	The copies are numbered files in	کپی ها فایل های شماره گذاری شده در
 	The export package changed. Reopen the Export window	بستهٔ خروجی‌گیری تغییر کرد. پنجرهٔ خروجی‌گیری را دوباره باز کنید
 	The export stopped unexpectedly	خروجی‌گیری به‌طور غیرمنتظره متوقف شد
-	The file dialog could not be shown	فایلهای دیالوگ قابل نمایش نیست
+	The file dialog could not be shown	پنجرهٔ انتخاب فایل نمایش داده نشد
 	The full-resolution image is not ready yet	تصویر کامل هنوز آماده نیست
 	The graph view export stopped: another graph was opened	خروجی‌گیری نمای گراف متوقف شد: گراف دیگری باز شد
 	The graph view export stopped: the canvas moved or changed size	خروجی‌گیری نمای گراف متوقف شد: بوم جابجا شد یا تغییر اندازه داد
@@ -1144,7 +1144,7 @@
 	The graph view is too large to export at 1:1	نمای گراف برای خروجی‌گیری با مقیاس 1:1 بیش از حد بزرگ است
 	The image could not be copied	این تصویر نمی تواند کپی شود
 	The image could not be read from the GPU	تصویر را نمی توان از GPU خواند
-	The input could not be added.	این ورودی ها اضافه نمی شد.
+	The input could not be added.	افزودن ورودی ممکن نشد.
 	The instanced graph is missing	گراف نمونه‌سازی‌شده موجود نیست
 	The interface could not start completely: {error}	رابط کاربری نمی توانست به طور کامل شروع شود: {error}
 	The log could not be saved	ذخیرهٔ گزارش ممکن نشد
@@ -1200,7 +1200,7 @@
 	Transmissive	انتقال دهنده
 	Transparency (alpha)	شفافیت ( آلفا )
 	Triangles	مثلث‌ها
-	Troubleshooting...	مشکل حل...
+	Troubleshooting...	عیب‌یابی...
 	True	درست
 	Turn the environment	محیط را چرخانید
 	Tutorials	آموزش‌ها
@@ -1283,7 +1283,7 @@
 	Woven fabric	پارچهٔ بافته‌شده
 	Z	Z
 	Zoom at the pointer	زوم در شاخص
-	Zoom the graph and the views	زوم نمودار و دیدگاه ها
+	Zoom the graph and the views	بزرگ‌نمایی گراف و نماها
 	{count} GPU operations	{count} عملیات GPU
 	{count} node(s) failed: see the graph	{count} گره(ها) شکست خورده است: نمودار را ببینید
 	{format} export isn't available yet	خروجی‌گیری {format} هنوز در دسترس نیست

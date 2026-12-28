@@ -143,7 +143,7 @@
 	Applies to this presentation's theme colours.	بر رنگ‌های تم این ارائه اعمال می‌شود.
 	Apply Animation	اعمال پویانمایی
 	Apply Design Idea	ایده طراحی را اعمال کنید
-	Apply only to this picture	فقط برای این تصویر استفاده کنید
+	Apply only to this picture	فقط روی این تصویر اعمال شود
 	Apply to	اعمال به
 	Apply To All	اعمال به همه
 	Apply to All	اعمال بر همه
@@ -157,7 +157,7 @@
 	Artistic\nEffects	جلوه‌های\nهنری
 	As One Object	به‌صورت یک شیء
 	As:	به‌صورت:
-	At	در
+	At	مقدار
 	Audio	صوت
 	Audio from File…	صوت از فایل…
 	AutoCorrect	تصحیح خودکار
@@ -169,7 +169,7 @@
 	Available formats:	فرمت های موجود :
 	Back	بازگشت
 	Back (Esc)	بازگشت (Esc )
-	Back 0.25 seconds	بازگشت 0.25 ثانیه
+	Back 0.25 seconds	0.25 ثانیه به عقب
 	Back or Previous	بازگشت یا قبلی
 	Background Styles	سبک‌های پس‌زمینه
 	Background\nStyles	سبک‌های\nپس‌زمینه
@@ -210,7 +210,7 @@
 	Bright room	اتاق روشن
 	Brightness {pct}	روشنایی {pct}
 	Brightness {pct}%	درخشندگی {pct}%
-	Bring to Front	آوردن به رو
+	Bring to Front	آوردن به جلوی همه
 	Bring\nForward	آوردن\nبه جلو
 	Browse for Themes needs the desktop app for now	مرور تم‌ها در حال حاضر به برنامهٔ دسکتاپ نیاز دارد
 	Browse for Themes…	مرور تم‌ها…
@@ -222,7 +222,7 @@
 	Bullets	نشانه‌های فهرست
 	Bullets and Numbering	نشانه‌های فهرست و شماره‌گذاری
 	Bullets and Numbering…	نشانه‌های فهرست و شماره‌گذاری…
-	By	با
+	By	به‌اندازهٔ
 	By Paragraph	به تفکیک پاراگراف
 	Cameo	قاب دوربین
 	Camera	دوربین
@@ -270,25 +270,25 @@
 	Choose a SmartArt Graphic	انتخاب نگارهٔ SmartArt
 	Choose where to save	انتخاب کنید که کجا ذخیره کنید
 	Choosing a presentation to reuse needs the desktop app	انتخاب ارائه برای استفادهٔ دوباره به برنامهٔ دسکتاپ نیاز دارد
-	Choosing a sound file needs the desktop app	انتخاب یک فایل صوتی نیاز به برنامه دسکتاپ دارد
+	Choosing a sound file needs the desktop app	انتخاب فایل صوتی به برنامهٔ دسکتاپ نیاز دارد
 	Clear All Formatting	پاک‌کردن همهٔ قالب‌بندی
 	Clear the tab at {pos}	پاک کردن ایستگاه تب در {pos}
 	Click	کلیک
-	Click a colour in the picture to make it transparent	روی یک رنگ در تصویر کلیک کنید تا شفاف باشد.
+	Click a colour in the picture to make it transparent	برای شفاف‌کردن یک رنگ در تصویر، روی آن کلیک کنید
 	Click a symbol to insert it at the insertion point.	برای درج یک نماد در محل نشانگر متن، روی آن کلیک کنید.
-	Click icon to add chart	برای اضافه کردن نمودار روی آیکون کلیک کنید.
+	Click icon to add chart	برای افزودن نمودار روی نماد کلیک کنید
 	Click icon to add media	برای افزودن رسانه روی نماد کلیک کنید
-	Click icon to add picture	برای اضافه کردن تصویر بر روی آیکون کلیک کنید
+	Click icon to add picture	برای افزودن تصویر روی نماد کلیک کنید
 	Click icon to add SmartArt graphic	برای افزودن نگارهٔ SmartArt روی نماد کلیک کنید.
-	Click icon to add table	کلیک کنید برای اضافه کردن جدول
+	Click icon to add table	برای افزودن جدول روی نماد کلیک کنید
 	Click the preview to zoom.	برای بزرگ‌نمایی روی پیش‌نمایش کلیک کنید.
 	Click the slide to take the colour under the pointer	برای برداشتن رنگ زیر نشانگر، روی اسلاید کلیک کنید
 	Click the slide to zoom in. Esc cancels.	برای بزرگ‌نمایی روی اسلاید کلیک کنید. Esc لغو می‌کند.
-	Click to add first slide	برای اضافه کردن اولین اسلاید کلیک کنید
-	Click to add notes	کلیک کنید برای اضافه کردن یادداشت ها
+	Click to add first slide	برای افزودن نخستین اسلاید کلیک کنید
+	Click to add notes	برای افزودن یادداشت‌ها کلیک کنید
 	Click to add subtitle	برای افزودن زیرعنوان کلیک کنید
 	Click to add text	برای افزودن متن کلیک کنید
-	Click to add title	کلیک کنید برای اضافه کردن عنوان
+	Click to add title	برای افزودن عنوان کلیک کنید
 	Click to change this one; Shift-click to change all	برای تغییر این مورد کلیک کنید؛ برای تغییر همه Shift را نگه دارید و کلیک کنید
 	Clock	ساعت
 	Clockwise	ساعتگرد
@@ -309,18 +309,18 @@
 	Comb	شانه‌ای
 	Combo	ترکیبی
 	Command Palette	پالت فرمان
-	Commit Composition	اعمال ترکیب متن
+	Commit Composition	ثبت نهایی متن پیش‌ویرایش‌شده
 	Community Links	لینک های جامعه
 	Compare needs the desktop app for now	مقایسه در حال حاضر به برنامهٔ دسکتاپ نیاز دارد
 	Compare this presentation with a revised copy from Review › Compare.	برای مقایسهٔ این ارائه با نسخهٔ بازنگری‌شده، از «بازبینی › مقایسه» استفاده کنید.
 	Compared with {name}	مقایسه با {name}
 	Compare…	مقایسه…
 	Complementary Color	رنگ مکمل
-	Compose Text	ترکیب متن
+	Compose Text	پیش‌ویرایش متن
 	Compound type	نوع خط مرکب
 	Compress	فشرده سازی
 	Compress Pictures	فشرده‌سازی تصاویر
-	Compression options	گزینه های فشرده
+	Compression options	گزینه‌های فشرده‌سازی
 	Connect Shapes	اتصال شکل‌ها
 	Connection Sites	نقاط اتصال
 	Content	محتوا
@@ -338,10 +338,10 @@
 	Copied the path	مسیر کپی شد
 	Copy path	رونوشت مسیر
 	Copy shapes to keep their source formatting.	برای حفظ قالب‌بندی مبدأ، شکل‌ها را کپی کنید.
-	Copy shapes to paste them as a picture.	شکل ها را کپی کنید تا آنها را به عنوان یک تصویر قرار دهید.
+	Copy shapes to paste them as a picture.	شکل‌ها را کپی کنید تا آن‌ها را به‌صورت تصویر جایگذاری کنید.
 	Coral Reef	صخرهٔ مرجانی
 	Corner Point	نقطهٔ گوشه‌ای
-	Correct accidental use of cAPS LOCK key	اصلاح استفادهٔ تصادفی از کلید cAPS LOCK
+	Correct accidental use of cAPS LOCK key	اصلاح استفادهٔ سهوی از کلید cAPS LOCK
 	Correct TWo INitial CApitals	اصلاح دو حرف بزرگ ابتدایی
 	Corrections	اصلاحات
 	Couldn't save AutoRecover information: {error}	ذخیرهٔ اطلاعات بازیابی خودکار ممکن نشد: {error}
@@ -500,7 +500,7 @@ dash style	Dash	خط‌چین
 	Edit Shape	ویرایش شکل
 	Edit SmartArt Text	ویرایش متن SmartArt
 	Edit Text	ویرایش متن
-	Edit the data: first row = series names, first column = categories.	ویرایش داده ها: اولین ردیف = نام سری، ستون اول = دسته ها.
+	Edit the data: first row = series names, first column = categories.	داده‌ها را ویرایش کنید: سطر نخست = نام سری‌ها، ستون نخست = دسته‌ها.
 	Edit\nData	ویرایش\nداده
 	Edit\nShape	ویرایش\nشکل
 	Editor	ویرایشگر
@@ -513,7 +513,7 @@ dash style	Dash	خط‌چین
 	End	پایان
 	End arrow	پیکان انتهایی
 	End of slide show	پایان نمایش اسلاید
-	End of slide show, click to exit.	پایان نمایش اسلاید، کلیک کنید برای خروج.
+	End of slide show, click to exit.	پایان نمایش اسلاید؛ برای خروج کلیک کنید.
 	End Review	پایان بازبینی
 	End Show	پایان نمایش
 	End show	پایان نمایش
@@ -533,7 +533,7 @@ dash style	Dash	خط‌چین
 	Exciting	هیجان انگیز
 	Exit Edit Points	خروج از ویرایش نقاط
 	Export the presentation as:	خروجی‌گیری از ارائه به‌صورت:
-	Exported {name}	{name} خروجی گرفته شد
+	Exported {name}	خروجی {name} ایجاد شد
 	Extra Large (1920 px wide)	بسیار بزرگ (عرض 1920 پیکسل)
 	Eyedropper: click the slide (Esc cancels)	قطره‌چکان: روی اسلاید کلیک کنید (Esc لغو می‌کند)
 	Fade	محو تدریجی
@@ -546,7 +546,7 @@ dash style	Dash	خط‌چین
 	Fill & Line	پرکردن و خط
 	Fill Color	رنگ پُرکننده
 	Filled Radar	راداری پرشده
-	Find what:	یافتن چه:
+	Find what:	متن مورد جست‌وجو:
 	Find whole words only	فقط کلمات کامل را پیدا کنید
 	First Column	ستون اول
 	First line	خط اول
@@ -562,7 +562,7 @@ dash style	Dash	خط‌چین
 	Flood	سیل
 	Fly In	پرواز به داخل
 	Fly Out	پرواز به بیرون
-	Fly Through	پرواز از طریق
+	Fly Through	پرواز از میان
 	Follow Path	پیروی از مسیر
 	Follow the layout	پیروی از چیدمان
 	Font Color	رنگ قلم
@@ -585,7 +585,7 @@ dash style	Dash	خط‌چین
 	Format\nBackground	قالب‌بندی\nپس‌زمینه
 	Format\nPane	پنل\nقالب‌بندی
 	Formatting State	وضعیت قالب‌بندی
-	Forward 0.25 seconds	به جلو 0.25 ثانیه
+	Forward 0.25 seconds	0.25 ثانیه به جلو
 	Forward or Next	جلو یا بعدی
 	Fracture	شکاف
 	Fragment	قطعه‌قطعه کردن
@@ -650,7 +650,7 @@ dash style	Dash	خط‌چین
 	Handouts (4 slides per page)	برگه‌های توزیعی (4 اسلاید در هر صفحه)
 	Handouts (6 slides per page)	برگه‌های توزیعی (6 اسلاید در هر صفحه)
 	Handouts (9 slides per page)	برگه‌های توزیعی (9 اسلاید در هر صفحه)
-	Hanging	آویز
+	Hanging	آویخته
 	Harbor	بندر
 	Hard edge	لبهٔ سخت
 	Harsh	خشن
@@ -685,12 +685,12 @@ dash style	Dash	خط‌چین
 	Horizontal Figure 8	شکل افقی 8
 	How would you describe this object and its context to someone who is blind or has low vision?	این شیء و زمینهٔ آن را چگونه برای فردی نابینا یا کم‌بینا توصیف می‌کنید؟
 	Hyperlink to:	پیوند به:
-	Icon Gallery	گالری آیکون‌ها
+	Icon Gallery	گالری نمادها
 	Icons	نمادها
 	Illustrations	تصویرسازی‌ها
 	In	داخل
 	in	اینچ
-	Include hidden slides	شامل اسلاید های پنهان
+	Include hidden slides	شامل اسلایدهای پنهان
 	Increase List Level	افزایش سطح فهرست
 	Increase {label}	افزایش {label}
 	Indent after text must be a number of inches	تورفتگی پس از متن باید عددی برحسب اینچ باشد
@@ -721,7 +721,7 @@ dash style	Dash	خط‌چین
 	Insert Placeholder	درج جای‌نگهدار
 	Insert Right	درج در راست
 	Insert Shapes	درج شکل‌ها
-	Insert slides from {name} after the current slide:	اسلاید های {name} را پس از اسلاید فعلی وارد کنید:
+	Insert slides from {name} after the current slide:	اسلایدهای {name} را پس از اسلاید فعلی درج کنید:
 	Insert Synonym	درج مترادف
 	Insert Table	درج جدول
 	Insert Table…	درج جدول…
@@ -828,7 +828,7 @@ dash style	Dash	خط‌چین
 	Match case	تطبیق حالت حروف
 	Match {n} of {total} on slide {slide} (notes).	نتیجهٔ {n} از {total} در اسلاید {slide} (یادداشت‌ها).
 	Match {n} of {total} on slide {slide}.	نتیجهٔ {n} از {total} در اسلاید {slide}.
-	Maximize content (else ensure fit)	بزرگ‌ترین اندازهٔ محتوا (در غیر این صورت، جا دادن کامل)
+	Maximize content (else ensure fit)	بزرگ‌کردن محتوا تا حد ممکن (در غیر این صورت، جا دادن کامل)
 	Meadow	چمن‌زار
 	Measurement units	واحد های اندازه گیری
 	Measurement units:	واحدهای اندازه‌گیری:
@@ -845,7 +845,7 @@ dash style	Dash	خط‌چین
 	Missing alternative text	متن جایگزین موجود نیست
 	Missing slide title	عنوان اسلاید موجود نیست
 	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OR Apache-2.0 · © 2026 تیم ArtCraft و مشارکت‌کنندگان DeckCraft
-	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	نام ماه و AM/PM برای زبان انگلیسی ذکر شده است. زبان های دیگر تاریخ عددی و زمان 24 ساعته را ذکر می کنند.
+	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	نام ماه‌ها و نشانگرهای AM/PM برای انگلیسی نمایش داده می‌شوند. برای زبان‌های دیگر، تاریخ عددی و زمان 24 ساعته نمایش داده می‌شود.
 	More Brightness	روشنایی بیشتر
 	More Colors… #	رنگ‌های بیشتر… #
 	More Columns…	ستون‌های بیشتر…
@@ -866,7 +866,7 @@ dash style	Dash	خط‌چین
 	Move Section Down	جابه‌جایی بخش به پایین
 	Move Section Up	جابه‌جایی بخش به بالا
 	Move Slide	جابجایی اسلاید
-	Multiple	چند‌گانه
+	Multiple	چندبرابر
 	Mute	بی‌صدا
 	Narrow	باریک
 	Narrow horizontal	افقی باریک
@@ -879,8 +879,8 @@ dash style	Dash	خط‌چین
 	New Slide	اسلاید جدید
 	New Slide (⇧⌘N)	اسلاید جدید (⇧⌘N)
 	New Text Box	کادر متن جدید
-	New Window needs a slide	پنجره جدید نیاز به یک اسلاید دارد
-	New Window needs an open presentation	پنجره جدید نیازمند ارائه باز است
+	New Window needs a slide	«پنجرهٔ جدید» به یک اسلاید نیاز دارد
+	New Window needs an open presentation	«پنجرهٔ جدید» به ارائه‌ای باز نیاز دارد
 	New\nComment	نظر\nجدید
 	New\nSlide	اسلاید\nجدید
 	New\nWindow	پنجرهٔ\nجدید
@@ -897,7 +897,7 @@ dash style	Dash	خط‌چین
 	No fill	بدون پُرکننده
 	No Glow	بدون درخشش
 	No glow	بدون درخشش
-	No icons match.	آیکون مطابقی وجود ندارد.
+	No icons match.	نماد مطابقی یافت نشد.
 	No line	بدون خط
 	No model credits were built into this copy.	اطلاعات مشارکت مدل‌ها در این نسخه گنجانده نشده است.
 	No notes.	یادداشتی وجود ندارد.
@@ -988,7 +988,7 @@ dash style	Dash	خط‌چین
 	Outlined diamond	لوزی دورخط‌دار
 	Outside Borders	حاشیه‌های بیرونی
 	Oval ends	انتهای بیضی
-	Page Curl	لوله شدن صفحه
+	Page Curl	ورق‌خوردن صفحه
 	Page Number	شمارهٔ صفحه
 	Page Setup…	تنظیم صفحه…
 	Pan	پن
@@ -1102,7 +1102,7 @@ dash style	Dash	خط‌چین
 	Previewing animations	در حال پیش‌نمایش پویانمایی‌ها
 	Previous Comment	نظر پیشین
 	Previous Slide	اسلاید قبلی
-	Print (220 ppi): excellent quality on most printers and screens	چاپ (220ppi): کیفیت عالی در اکثر پرینترها و صفحه نمایش ها
+	Print (220 ppi): excellent quality on most printers and screens	چاپ (220 ppi): کیفیت عالی روی بیشتر چاپگرها و نمایشگرها
 	Print All Slides	همه اسلایدها را چاپ کنید
 	Print Current Slide	چاپ اسلاید فعلی
 	Print Hidden Slides	چاپ اسلایدهای پنهان
@@ -1168,8 +1168,8 @@ dash style	Dash	خط‌چین
 	Repeated word	واژهٔ تکراری
 	Replace All	جایگزینی همه
 	Replace Font	جایگزینی قلم
-	Replace Fonts	جایگزین فونت ها
-	Replace Fonts…	جایگزین کردن فونت ها…
+	Replace Fonts	جایگزینی قلم‌ها
+	Replace Fonts…	جایگزینی قلم‌ها…
 	Replace fractions (1/2) with fraction characters (½)	جایگزینی کسرها (1/2) با نویسه‌های کسری (½)
 	Replace straight quotes with smart quotes	جایگزینی گیومه‌های ساده با گیومه‌های هوشمند
 	Replace text as you type	جایگزینی متن هم‌زمان با تایپ
@@ -1232,10 +1232,10 @@ dash style	Dash	خط‌چین
 	Sample deck: Northern Lights	ارائهٔ نمونه: شفق قطبی
 	Saturation {pct}	اشباع {pct}
 	Saturation {pct}%	اشباع {pct}٪
-	Save as type	نوع ذخیره
+	Save as type	نوع فایل برای ذخیره
 	Save AutoRecover Information	ذخیرهٔ اطلاعات بازیابی خودکار
-	Save to Data	ذخیره به داده ها
-	Save to the page	ذخیره به صفحه
+	Save to Data	ذخیره به‌صورت داده
+	Save to the page	ذخیره در صفحه
 	Saved {name}	{name} ذخیره شد
 	Saving a copy needs a file picker, which this window doesn't have.	ذخیرهٔ رونوشت به انتخاب‌گر فایل نیاز دارد که در این پنجره موجود نیست.
 	Scale Height	تغییر مقیاس ارتفاع
@@ -1260,7 +1260,7 @@ dash style	Dash	خط‌چین
 	Search for a word	جستجو برای یک کلمه
 	Search for themes and templates	جست‌وجوی تم‌ها و قالب‌ها
 	Search icons	جست‌وجوی نمادها
-	Seconds per slide:	ثانیه برای هر اسلاید:
+	Seconds per slide:	ثانیه در هر اسلاید:
 	Seconds per slide: enter {min} to {max}	ثانیه در هر اسلاید: مقداری از {min} تا {max} وارد کنید
 	Section	بخش
 	Section Zoom	بزرگ‌نمایی بخش
@@ -1275,7 +1275,7 @@ dash style	Dash	خط‌چین
 	Select All Text	انتخاب کل متن
 	Select an object on the slide and add an animation from the Animations tab.	شیئی روی اسلاید انتخاب کنید و از زبانهٔ «پویانمایی‌ها» یک پویانمایی اضافه کنید.
 	Select Cells	انتخاب خانه‌ها
-	Select None	انتخاب هیچ
+	Select None	لغو انتخاب همه
 	Select Paragraph	انتخاب پاراگراف
 	Select Slide Range	انتخاب محدودهٔ اسلاید
 	Select Slides	انتخاب اسلایدها
@@ -1286,9 +1286,9 @@ dash style	Dash	خط‌چین
 	Selection Pane…	پنل انتخاب…
 	Selection\nPane	پنل\nانتخاب
 	Send Backward	بردن به عقب
-	Send to Back	بردن به پشت
+	Send to Back	بردن به پشت همه
 	Send\nBackward	بردن به\nعقب
-	Sentence case.	حالت جمله.
+	Sentence case.	بزرگ‌کردن حرف نخست جمله.
 	Set as Default Shape	تنظیم به‌عنوان شکل پیش‌فرض
 	Set Guides	تنظیم راهنماها
 	Set Text	تنظیم متن
@@ -1309,9 +1309,9 @@ dash style	Dash	خط‌چین
 	Shape Styles	سبک‌های شکل
 	Shape\nStyles	سبک‌های\nشکل
 	Show Comments	نمایش نظرها
-	Show Media Controls	نمایش کنترل رسانه ها
+	Show Media Controls	نمایش کنترل‌های پخش رسانه
 	Show Slide	نمایش اسلاید
-	Show smart guides	راهنمای هوشمند را نشان دهید
+	Show smart guides	نمایش راهنماهای هوشمند
 	Show type	نوع نمایش
 	Show without animation	نمایش بدون پویانمایی
 	Show without narration	نمایش بدون گفتار ضبط‌شده
@@ -1328,8 +1328,8 @@ dash style	Dash	خط‌چین
 	Single Right	تکی به راست
 	Sink Down	فرو رفتن
 	Size & Properties	اندازه و ویژگی‌ها
-	Size (% of text)	اندازه (درصدی از متن)
-	Size (% of text):	اندازه (درصدی از متن):
+	Size (% of text)	اندازه (درصدی از اندازهٔ متن)
+	Size (% of text):	اندازه (درصدی از اندازهٔ متن):
 	size (pt)	اندازه (pt )
 	Size and Position	اندازه و موقعیت
 	Size and Position…	اندازه و موقعیت…
@@ -1346,7 +1346,7 @@ dash style	Dash	خط‌چین
 	Slide Size	اندازهٔ اسلاید
 	Slide Sorter	مرتب‌ساز اسلایدها
 	Slide text	متن اسلاید
-	Slide timings recorded.	زمان‌بندی اسلایدها ضبط شد.
+	Slide timings recorded.	زمان‌بندی اسلایدها ثبت شد.
 	Slide title	عنوان اسلاید
 	Slide Zoom	بزرگ‌نمایی اسلاید
 	Slide {number}	اسلاید {number}
@@ -1397,14 +1397,14 @@ dash style	Dash	خط‌چین
 	Soft edge	لبهٔ نرم
 	Soft Edges	لبه‌های نرم
 	Soft round	گردی نرم
-	Softmetal	فلز نرم
+	Softmetal	فلز با درخشش ملایم
 	Solid	پیوسته
 	Solid diamond	لوزی توپر
 	Solid fill	پُرکنندهٔ توپُر
 	Solid line	خط پیوسته
 	Sound	صدا
 	Sound:	صدا :
-	Source on GitHub	منبع در GitHub
+	Source on GitHub	کد منبع در GitHub
 	Spacing (in):	فاصله‌گذاری (اینچ):
 	Spacing (pt):	فاصله‌گذاری (pt):
 	Spacing after	فاصلهٔ پس از پاراگراف
@@ -1508,7 +1508,7 @@ dash style	Dash	خط‌چین
 	The slide titles and bullet text as plain text	عنوان اسلایدها و متن نشانه‌دار به‌صورت متن ساده
 	The slide titles and bullet text for word processors	عنوان اسلایدها و متن نشانه‌دار برای واژه‌پردازها
 	The spelling check is complete. No issues found.	بررسی املا پایان یافت. مشکلی یافت نشد.
-	The web build inserts album pictures from data passed to insert.photoAlbum	نسخهٔ وب، تصاویر آلبوم را از داده‌های داده‌شده به insert.photoAlbum درج می‌کند
+	The web build inserts album pictures from data passed to insert.photoAlbum	نسخهٔ وب تصاویر آلبوم را از داده‌های ارسال‌شده به insert.photoAlbum درج می‌کند
 	Theme Colors	رنگ‌های تم
 	Theme Gallery	گالری تم‌ها
 	Themes	تم‌ها
@@ -1534,7 +1534,7 @@ dash style	Dash	خط‌چین
 	Timing	زمان‌بندی
 	Timing bar {n}	نوار زمان‌بندی {n}
 	To slide:	تا اسلاید:
-	tOGGLE cASE	تغییر حالت حروف
+	tOGGLE cASE	وارونه‌کردن حالت حروف
 	Top bevel	پخ بالا
 	Top Border	حاشیهٔ بالا
 	Top left	بالا چپ
@@ -1566,14 +1566,14 @@ dash style	Dash	خط‌چین
 	Type 7	نوع 7
 	Type 8	نوع 8
 	Type 9	نوع 9
-	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	یک معادله را در شکل خطی (به عنوان مثال a^2+b^2=c^2، x=(-b±√(b^2-4ac))/2a) تایپ کنید.
+	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	معادله‌ای را به‌صورت خطی تایپ کنید (مثلاً a^2+b^2=c^2، x=(-b±√(b^2-4ac))/2a).
 	Type and organise the diagram's text	تایپ و مرتب کردن متن نمودارواره
 	Type Text	تایپ متن
 	Type the text for the new text box	متن کادر متن جدید را تایپ کنید
 	Type your text here	متن خود را اینجا وارد کنید
 	Uncover	آشکارسازی
 	Update automatically	به روز رسانی اتوماتیک
-	updates are handled by the browser: reload the page	به روز رسانی ها توسط مرورگر انجام می شود: صفحه را دوباره بارگذاری کنید
+	updates are handled by the browser: reload the page	مرورگر به‌روزرسانی‌ها را انجام می‌دهد: صفحه را دوباره بارگذاری کنید
 	Upward diagonal	مورب صعودی
 	URL…	URL…
 	Use Destination Theme	استفاده از تم مقصد
@@ -1611,7 +1611,7 @@ dash style	Dash	خط‌چین
 	Wide	پهن
 	Wide downward diagonal	مورب نزولی پهن
 	Wide upward diagonal	مورب صعودی پهن
-	Widescreen (16:9)	نمایشگر گسترده (16:9)
+	Widescreen (16:9)	عریض (16:9)
 	Width (in):	عرض (اینچ):
 	Width (pixels):	عرض (پیکسل):
 	Width ({abbr}):	عرض ({abbr}):

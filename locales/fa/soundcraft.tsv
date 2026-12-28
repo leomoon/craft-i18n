@@ -192,7 +192,7 @@
 	A kept window stays open; the reusable one shows the next insert you click	پنجرهٔ ثابت باز می‌ماند؛ پنجرهٔ قابل استفادهٔ مجدد، جایگاه درج بعدی را که روی آن کلیک کنید نشان می‌دهد
 @msg	a single creation is limited to 128 tracks	در هر بار ایجاد، حداکثر 128 ترک مجاز است
 @msg	a track named `{name}` already exists	یک ترک به نام `{name}` در حال حاضر وجود دارد
-	AAF imported, with {n} recording(s) offline.	AAF وارد شد؛ {n} ضبط آفلاین است.
+	AAF imported, with {n} recording(s) offline.	AAF وارد شد؛ {n} ضبط در دسترس نیست.
 	AAF with embedded audio	AAF با صوت جاسازی‌شده
 	Ableton Link	Ableton Link
 	About SoundCraft	دربارهٔ SoundCraft
@@ -224,7 +224,7 @@
 	Agent Settings	تنظیمات عامل
 	AI Agents	عوامل هوش مصنوعی
 	All audio clips checked	همهٔ کلیپ‌های صوتی بررسی شدند
-	All audio clips have loaded media within source bounds.	رسانهٔ همهٔ کلیپ‌های صوتی بارگذاری شده و در محدودهٔ منبع قرار دارد.
+	All audio clips have loaded media within source bounds.	رسانهٔ همهٔ کلیپ‌های صوتی بارگذاری شده است و محدودهٔ هر کلیپ از مرزهای منبع فراتر نمی‌رود.
 	All Automation	همهٔ اتوماسیون
 	All devices	همهٔ دستگاه‌ها
 	All effects	همهٔ افکت‌ها
@@ -239,7 +239,7 @@
 	All — Summed	همه، جمع‌شده
 	Allow External Track-Arm Commands in Local Mode	اجازهٔ فرمان‌های خارجی آماده‌سازی ضبط ترک در حالت محلی
 	Allow External Transport Commands in Local Mode	اجازهٔ فرمان‌های خارجی کنترل پخش در حالت محلی
-	Allow Latch Prime in Stop	اجازهٔ آماده‌سازی حالت Latch هنگام توقف
+	Allow Latch Prime in Stop	اجازهٔ آماده‌سازی حالت لچ هنگام توقف
 	Allow Sends to Persist During Low-Latency Monitoring	فعال ماندن ارسال‌ها هنگام پایش با تأخیر کم
 	Always Fill Channel Strips when Banking	همیشه هنگام تغییر بانک، نوارهای کانال پر شوند
 	Always On	همیشه روشن
@@ -275,7 +275,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	At Bottom	در پایین
 	At Insertion or Selection	در محل درج یا انتخاب
 	At Selection	در انتخاب
-	At Timecode Lock	در قفل تایم‌کد
+	At Timecode Lock	هنگام قفل شدن روی تایم‌کد
 	At Transients	در گذراها
 	Attack	حمله
 	Audio	صوت
@@ -356,7 +356,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	automation path rejected: path is empty	مسیر خودکارسازی رد شد: مسیر خالی است
 @msg	automation path rejected: reserved device names are not allowed: {path}	مسیر خودکارسازی رد شد: نام‌های رزروشدهٔ دستگاه مجاز نیستند: {path}
 	automation path rejected: reserved device names are not allowed: {}	مسیر خودکارسازی رد شد: نام‌های رزروشدهٔ دستگاه مجاز نیستند: {}
-	Autosave failed: {error}	ذخیره خودکار ناموفق بود: {error}
+	Autosave failed: {error}	ذخیرهٔ خودکار ناموفق بود: {error}
 	Autosave failed: {e}	ذخیرهٔ خودکار ناموفق بود: {e}
 	aux	کمکی
 	Aux Input	ورودی کمکی
@@ -394,7 +394,7 @@ Beat Analysis	Analyze at most {minutes} minutes at a time.	هر بار حداک�
 	Bouncing {path} ({percent}%)	در حال رندر صوتی {path} ({percent}٪)
 	Bouncing {} ({:.0}%)	در حال رندر صوتی {} ({:.0}٪)
 	bpm	BPM
-	Brought {n} recording(s) online.	{n} ضبط آنلاین شد.
+	Brought {n} recording(s) online.	{n} ضبط دوباره در دسترس قرار گرفت.
 	Browse… isn't available on this page yet: type the folder's path.	«مرور…» هنوز در این صفحه در دسترس نیست: مسیر پوشه را تایپ کنید.
 	Buffer size	اندازهٔ بافر
 	Built-in	داخلی
@@ -488,7 +488,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Clip Gain Info	اطلاعات بهرهٔ کلیپ
 	Clip Gain Line	خط بهرهٔ کلیپ
 	Clip Gain Nudge Value	مقدار تغییر جزئی بهرهٔ کلیپ
-@msg	clip group file has too many clips	فایل گروه کلیپ دارای تعداد زیادی کلیپ است.
+@msg	clip group file has too many clips	تعداد کلیپ‌های فایل گروه کلیپ بیش از حد مجاز است
 	Clip Groups...	گروه‌های کلیپ...
 @msg	clip has no length	کلیپ طولی ندارد
 	Clip Indication	نمایش برش دامنه
@@ -545,8 +545,8 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Comp Ratio	نسبت کمپرسور
 	Comp Release	زمان رهایی کمپرسور
 	Comp Thresh	آستانهٔ کمپرسور
-	Compensate Hardware Inputs	جبران ورودی‌های سخت‌افزاری
-	Compensate Side Chains	جبران سایدچین‌ها
+	Compensate Hardware Inputs	جبران تأخیر ورودی‌های سخت‌افزاری
+	Compensate Side Chains	جبران تأخیر سایدچین‌ها
 	Composer	آهنگ‌ساز
 	Composite Playlist	فهرست پخش ترکیبی
 	Compressor/Limiter	کمپرسور/لیمیتِر
@@ -594,8 +594,8 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Current color {code}	رنگ فعلی {code}
 	Current color: nothing selected	رنگ فعلی: چیزی انتخاب نشده است
 	Current Feet+Frames Position...	موقعیت فوت+فریم فعلی...
-	Current Session 5.x to 7.x/9.x	جلسه فعلی 5.x تا 7.x/9.x
-	Current Session 7.x/9.x to 5.x	جلسه فعلی 7.x/9.x تا 5.x
+	Current Session 5.x to 7.x/9.x	جلسهٔ فعلی: از 5.x به 7.x/9.x
+	Current Session 7.x/9.x to 5.x	جلسهٔ فعلی: از 7.x/9.x به 5.x
 	Current Session Fold Down	کاهش کانال‌های جلسهٔ فعلی
 	Current Session Includes LFE in Fold Down	گنجاندن LFE در کاهش کانال‌های جلسهٔ فعلی
 	Current Session Surround to Stereo	تبدیل صدای فراگیر جلسهٔ فعلی به استریو
@@ -606,7 +606,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	custom	سفارشی
 	Custom Fast Forward/Rewind Speed	سرعت سفارشی جلو/عقب‌بردن سریع
 	Custom Shuttle Lock Speed	سرعت سفارشی قفل پخش متغیر
-	cut	قطع
+	cut	بریدن
 	Cut Special	بریدن ویژه
 	Cut Time...	بریدن بازهٔ زمانی...
 	Cutoff	فرکانس قطع
@@ -616,16 +616,16 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Data Collection and Personalization	گردآوری داده‌ها و شخصی‌سازی
 	day	روز
 	DC Offset Removal	حذف آفست DC
-	DC Rmv	حذف DC
+	DC Rmv	حذف آفست DC
 	De-Esser	کاهندهٔ سیبلیانس
 	Decay	افت
 	Decrease Track Height	کاهش ارتفاع ترک
-	DeEss	کاهش صدای س
+	DeEss	کاهش سیبلیانس
 	Default ({default})	پیش‌فرض ({default})
 	Default Automatic Naming to English	استفادهٔ پیش‌فرض از انگلیسی برای نام‌گذاری خودکار
 	default buffer	بافر پیش‌فرض
 	Default Clip Color Coding	رنگ‌بندی پیش‌فرض کلیپ‌ها
-	Default Crossfade	هم‌پوشانی محوشوندهٔ پیش‌فرض
+	Default Crossfade	محو متقاطع پیش‌فرض
 	Default Dynamics	داینامیک پیش‌فرض
 	Default Dynamics Insert Slot	جایگاه درج افکت داینامیک پیش‌فرض
 	Default EQ	EQ پیش‌فرض
@@ -666,7 +666,7 @@ Beat Analysis	Captured analysis range from {start} to {end} samples.	محدود�
 	Device default	پیش‌فرض دستگاه
 	Device default ({} samples)	پیش‌فرض دستگاه ({} نمونه)
 	Diffusion	پراکندگی
-	Digital VU	دیجیتال VU
+	Digital VU	VU دیجیتال
 	Direct Gain	بهرهٔ مستقیم
 	Direct Solo	تک‌نوازی مستقیم
 	Direct to Rear Surrounds	مستقیم به کانال‌های فراگیر پشتی
@@ -799,7 +799,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Fades	محوهای تدریجی
 	Fades Dialog Preview Post-Roll	پس‌پخش پیش‌نمایش پنجرهٔ محوها
 	Fades Dialog Preview Pre-Roll	پیش‌پخش پیش‌نمایش پنجرهٔ محوها
-	Failed {count}	ناموفق {count}
+	Failed {count}	ناموفق: {count}
 	Failed: {reason}	ناموفق: {reason}
 	Fast Forward	جلو‌بردن سریع
 	Favorite	علاقه‌مندی
@@ -812,8 +812,8 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	File — Print Score	فایل، چاپ نت‌نویسی
 	File — Save As Template	فایل، ذخیره به‌عنوان الگو
 	Fill Gaps with Room Tone	پرکردن فاصله‌ها با صدای محیط
-	Fill Window With Session	پر کردن پنجره با جلسه
-	Fill window with session (Alt+A)	پر کردن پنجره با جلسه (Alt+A)
+	Fill Window With Session	نمایش کل جلسه در پنجره
+	Fill window with session (Alt+A)	نمایش کل جلسه در پنجره (Alt+A)
 	Fills the selection on the selected tracks with a new clip.	محدودهٔ انتخاب را در ترک‌های انتخاب‌شده با کلیپی جدید پر می‌کند.
 	Filter Attack	زمان حملهٔ فیلتر
 	Filter Decay	زمان افت فیلتر
@@ -900,7 +900,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	HF Freq	فرکانس HF
 	HF Gain	بهره HF
 	HF Q	Q HF
-	Hidden {count}	مخفی {count}
+	Hidden {count}	پنهان: {count}
 	Hide All Floating Windows	پنهان کردن همهٔ پنجره‌های شناور
 	Hide automation	پنهان کردن اتوماسیون
 	Hide Track	پنهان کردن ترک
@@ -932,7 +932,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	I/O	ورودی/خروجی
 	I/O Setup	تنظیمات ورودی/خروجی
 	I/O...	ورودی/خروجی...
-	Identify beat bars	شناسایی میزان‌های ضرب
+	Identify beat bars	تعداد میزان‌ها برای شناسایی ضرب
 	Identify Beat...	شناسایی ضرب...
 	Identify Beat: selection is	شناسایی ضرب: انتخاب برابر است با
 	Identify Sync Point	مشخص کردن نقطهٔ همگام‌سازی
@@ -949,8 +949,8 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Importing {name}{more}	وارد کردن {name}{more}
 	in	برحسب
 	In 1-{}	ورودی 1-{}
-	In folder {}	در پوشه {}
-	In folder {}, inside {}	در پوشه {}، در داخل {}
+	In folder {}	در پوشهٔ {}
+	In folder {}, inside {}	در پوشهٔ {}، داخل {}
 	In the quick menu, hold {selected} while choosing a plugin to insert it on the selected tracks, {all} on all tracks	در منوی سریع، هنگام انتخاب افزونه برای درج روی ترک‌های انتخاب‌شده {selected} و برای درج روی همهٔ ترک‌ها {all} را نگه دارید
 	In {}	ورودی {}
 	Include Control Changes in Undo Queue	گنجاندن تغییرات کنترل در صف واگرد
@@ -1036,7 +1036,7 @@ Beat Analysis	Enter a start and an end in samples, with the end after the start.
 	Latch	لچ
 	latch	لچ
 automation	latch	لچ
-	Latch Audio Tracks	لچ ترک‌های صوتی
+	Latch Audio Tracks	حفظ آمادگی ضبط ترک‌های صوتی
 	Latch Fast Forward and Rewind	فعال ماندن جلو و عقب‌بردن سریع پس از رها کردن کنترل
 	Latch Switch Controls in Touch Mode	فعال ماندن کنترل‌های کلیدی در حالت لمس
 	Latch Until Next Event	فعال ماندن تا رویداد بعدی
@@ -1054,7 +1054,7 @@ automation	latch	لچ
 	LF Freq	فرکانس LF
 	LF Gain	بهره LF
 	LF Q	Q LF
-	Limit	حد
+	Limit	لیمیتِر
 	linear	خطی
 	Linear Extended	خطی گسترش‌یافته
 	Linear...	خطی...
@@ -1067,7 +1067,7 @@ automation	latch	لچ
 	Link Track and Edit Selection	پیوند انتخاب ترک و ویرایش
 	Link {name}	لینک {name}
 	Linked Media	رسانه‌های پیوندشده
-	Linked Media ({n} offline)	رسانه‌های پیوندشده ({n} آفلاین)
+	Linked Media ({n} offline)	رسانه‌های پیوندشده ({n} مورد در دسترس نیست)
 	Linked Systems	سیستم‌های پیوندشده
 	Linked {name}	{name} پیوند داده شد
 	List CLAP Plugins	فهرست افزونه‌های CLAP
@@ -1106,7 +1106,7 @@ automation	latch	لچ
 	Loop Until End of Session or Next Clip	تکرار حلقه‌ای تا پایان جلسه یا کلیپ بعدی
 	Loop-recorded {} take(s)	{} برداشت به‌صورت حلقه‌ای ضبط شد
 	Loop...	حلقه...
-	Low Cut	فیلتر قطع پایین
+	Low Cut	قطع فرکانس‌های پایین
 	Low Freq	فرکانس بخش پایین
 	Low Gain	بهره بخش پایین
 	Low Latency Monitoring	پایش با تأخیر کم
@@ -1294,7 +1294,7 @@ automation	latch	لچ
 	Mute Sends	بی‌صدا کردن ارسال‌ها
 	MXF recordings are not copied. They play from where they are, and are found in the Media Folders by their file package.	ضبط‌های MXF کپی نمی‌شوند. از محل فعلی خود پخش می‌شوند و با بستهٔ فایلشان در پوشه‌های رسانه شناسایی می‌شوند.
 	Name Dialog	پنجرهٔ نام‌گذاری
-	Narrow Mix	میکس فشرده
+	Narrow Mix	نمای فشردهٔ میکس
 	NEW	جدید
 	new	جدید
 	New Bus	باس جدید
@@ -1305,14 +1305,14 @@ automation	latch	لچ
 	New Configuration…	تنظیمات جدید…
 	New Group…	گروه جدید…
 	New Group… ({})	گروه جدید… ({})
-	New Memory Location	موقعیت حافظه جدید
+	New Memory Location	موقعیت حافظهٔ جدید
 	New MIDI Clip	کلیپ MIDI جدید
 	new mono bus	باس مونوی جدید
 	New name	نام جدید
 	New Playlist	فهرست پخش جدید
 	New Session	جلسه جدید
-	New Session 5.x to 7.x/9.x	جلسه جدید 5.x تا 7.x / 9.x
-	New Session 7.x/9.x to 5.x	جلسه جدید 7.x / 9.x تا 5.x
+	New Session 5.x to 7.x/9.x	جلسهٔ جدید: از 5.x به 7.x/9.x
+	New Session 7.x/9.x to 5.x	جلسهٔ جدید: از 7.x/9.x به 5.x
 	New Session Fold Down	کاهش کانال‌های جلسهٔ جدید
 	New Session Includes LFE in Fold Down	گنجاندن LFE در کاهش کانال‌های جلسهٔ جدید
 	New Session Surround to Stereo	تبدیل صدای فراگیر جلسهٔ جدید به استریو
@@ -1322,7 +1322,7 @@ automation	latch	لچ
 	New Tracks Default to Tick Timebase	مبنای زمانی پیش‌فرض ترک‌های جدید، تیک است
 	New Tracks…	ترک‌های جدید…
 	New Tracks… ({})	ترک‌های جدید… ({})
-	New {count}	جدید {count}
+	New {count}	جدید: {count}
 	New...	جدید...
 	Next page	صفحه بعدی
 	no audio engine	بدون موتور صوتی
@@ -1332,11 +1332,11 @@ automation	latch	لچ
 	No audio input: {e}	بدون ورودی صوتی: {e}
 	no audio track is record-enabled	هیچ ترک صوتی برای ضبط آماده نیست
 	No Audio Units found	افزونهٔ Audio Units یافت نشد
-	no automation has been copied	هیچ اتوماسیون کپی نشده است
+	no automation has been copied	هیچ اتوماسیونی کپی نشده است
 	No background tasks are running.	هیچ کاری در پس‌زمینه در حال اجرا نیست.
-@msg	no bus `{name}`	بدون باس `{name}`
-@msg	no bus named "{name}"	هیچ باس به نام "{name}" وجود ندارد
-	No Change	هیچ تغییری
+@msg	no bus `{name}`	باسی به نام `{name}` وجود ندارد
+@msg	no bus named "{name}"	هیچ باسی به نام «{name}» وجود ندارد
+	No Change	بدون تغییر
 	No CLAP plugins found	هیچ افزونه CLAP یافت نشد
 	no clip effects have been copied	هیچ جلوهٔ کلیپی کپی نشده است
 	no clip gain has been copied	بهرهٔ کلیپی کپی نشده است
@@ -1356,7 +1356,7 @@ automation	latch	لچ
 	no insert	بدون افکت درج‌شده
 	no instrument	بدون ساز
 	No markers in view.	نشانگری در محدودهٔ نما وجود ندارد.
-	no markers on the clipboard	نشانگری در حافظهٔ موقت وجود ندارد
+	no markers on the clipboard	نشانگری در کلیپ‌بورد وجود ندارد
 @msg	no markers on the clipboard (copy a range that contains markers)	نشانگری در کلیپ‌بورد نیست (محدوده‌ای شامل نشانگرها را کپی کنید)
 	No markers on this track.	این ترک نشانگری ندارد.
 	No matches	بدون تطابق
@@ -1366,7 +1366,7 @@ automation	latch	لچ
 	No object tracks. Object routing isn't available yet.	ترک شیءمحوری وجود ندارد. مسیریابی شیءمحور هنوز در دسترس نیست.
 	No object tracks. Use the Object view in the Mix window to route tracks as objects.	ترک شیءمحوری وجود ندارد. برای مسیریابی ترک‌ها به‌صورت شیء، از نمای «شیء» در پنجرهٔ میکس استفاده کنید.
 	no output	بدون خروجی
-@msg	no output `{name}`	بدون خروجی `{name}`
+@msg	no output `{name}`	خروجی‌ای به نام `{name}` وجود ندارد
 	No parameters.	پارامتری وجود ندارد.
 @msg	no path yet: pass `path` (Save As)	هنوز مسیری تعیین نشده است: `path` را بدهید (ذخیره به‌عنوان)
 	No plugins match.	افزونهٔ مطابقی وجود ندارد.
@@ -1385,7 +1385,7 @@ automation	latch	لچ
 @msg	no such track	چنین ترکی وجود ندارد
 	No template: a blank session at the sample rate chosen.	بدون قالب: جلسه‌ای خالی با نرخ نمونه‌برداری انتخاب‌شده.
 	No Time	زمان ندارد
-@msg	no track	بدون ترک
+@msg	no track	ترکی وجود ندارد
 	No track is record-enabled: click the R button on the track to record.	هیچ ترکی آمادهٔ ضبط نیست: برای ضبط، روی دکمهٔ R ترک کلیک کنید.
 	No Video track — File › Import › Video…	ترک ویدیو وجود ندارد؛ فایل › وارد کردن › ویدیو…
 	No VST3 plugins found	هیچ افزونه VST3 یافت نشد
@@ -1437,10 +1437,10 @@ automation	latch	لچ
 	Object / Bed	شیءمحور / بستر
 	off	خاموش
 automation	off	خاموش
-	Offline Processing	پردازش آفلاین
+	Offline Processing	پردازش غیربلادرنگ
 	On Exiting Trim Mode	هنگام خروج از حالت تریم
 	On Grid	در شبکه
-	Online Recording Starts	شروع ضبط آنلاین
+	Online Recording Starts	آغاز ضبط همگام
 	Only During Playback	فقط هنگام پخش
 @msg	only instrument tracks have a sampler	فقط ترک‌های ساز سمپلر دارند
 @msg	only instrument tracks have an instrument	فقط ترک‌های ساز دارای ساز هستند
@@ -1535,10 +1535,10 @@ automation	off	خاموش
 	Plugin Automation	اتوماسیون افزونه
 	Plugin Browser	مرورگر افزونه‌ها
 	Plugin Browser…	مرورگر افزونه‌ها…
-	Plugin Controls Default to Auto-Enabled	فعال‌سازی خودکار کنترل‌های افزونه به‌طور پیش‌فرض
+	Plugin Controls Default to Auto-Enabled	فعال بودن اتوماسیون کنترل‌های افزونه به‌طور پیش‌فرض
 	Plugin Manager	مدیر افزونه‌ها
 	Plugin Settings	تنظیمات افزونه
-	Plugin settings are kept for this run only.	تنظیمات افزونه فقط برای این اجرا حفظ می شود.
+	Plugin settings are kept for this run only.	تنظیمات افزونه فقط برای همین اجرا حفظ می‌شود.
 	Polyphonic	چندصدایی
 	Portuguese (Brazil)	پرتغالی (برزیل)
 	Post-fader	پس از فیدر
@@ -1561,7 +1561,7 @@ automation	off	خاموش
 	Prefer	ترجیح
 	Prefer {folder}	ترجیح {folder}
 	Preferences...	ترجیحات...
-	Prepare DPE Tracks	آماده سازی ترک‌های DPE
+	Prepare DPE Tracks	آماده‌سازی ترک‌های DPE
 	Preserve Fades when Editing	حفظ محوهای تدریجی هنگام ویرایش
 	Preset name	نام پیش‌تنظیم
 	Presets for instruments aren't supported yet.	پیش‌تنظیم‌های سازها هنوز پشتیبانی نمی‌شوند.
@@ -1576,7 +1576,7 @@ automation	off	خاموش
 	Priority Expander/Gate	اولویت اکسپندر/گیت
 	Pro Tools Projects	پروژه‌های Pro Tools
 	Pro Tools Search	جستجوی Pro Tools
-	Processes selected clips offline	کلیپ‌های انتخاب‌شده را به‌صورت آفلاین پردازش می‌کند
+	Processes selected clips offline	کلیپ‌های انتخاب‌شده را به‌صورت غیربلادرنگ پردازش می‌کند
 	Processes the selected clips and replaces them with rendered audio.	کلیپ‌های انتخاب‌شده را پردازش و با صوت رندرشده جایگزین می‌کند.
 	Processing	پردازش
 	Processing State	وضعیت پردازش
@@ -1746,7 +1746,7 @@ automation	read	خواندن
 	Saturator	اشباع‌کننده
 	Save As Template...	ذخیره به‌عنوان الگو...
 	Save changes to “{name}” before closing?	تغییرات «{name}» پیش از بستن ذخیره شود؟
-	Save current	ذخیره فعلی
+	Save current	ذخیرهٔ تنظیمات فعلی
 	Save Logs	ذخیرهٔ گزارش‌ها
 	Save Session	ذخیرهٔ جلسه
 	Save Session As	ذخیرهٔ جلسه با نام
@@ -1755,7 +1755,7 @@ automation	read	خواندن
 	Save Track Preset...	ذخیرهٔ پیش‌تنظیم ترک...
 	saved	ذخیره‌شده
 	Saved preset {clean}	پیش‌تنظیم {clean} ذخیره شد
-	saving a hosted plugin's settings as a preset isn't supported yet	ذخیره تنظیمات یک افزونه میزبانی شده به عنوان یک پیش‌تنظیم هنوز پشتیبانی نمی شود
+	saving a hosted plugin's settings as a preset isn't supported yet	ذخیرهٔ تنظیمات افزونهٔ میزبانی‌شده به‌عنوان پیش‌تنظیم هنوز پشتیبانی نمی‌شود
 	SC HPF	SC HPF
 	SC HPF Freq	فرکانس فیلتر بالاگذر سایدچین
 	scale	مقیاس
@@ -1771,11 +1771,11 @@ automation	read	خواندن
 	Scanning plugins…	در حال اسکن افزونه‌ها…
 	Scene And Take	صحنه و برداشت
 	Sci-Fi	Sci-Fi
-	Score composer	آهنگ‌ساز نت‌نویسی
+	Score composer	آهنگ‌ساز پارتیتور
 	Score Editor	ویرایشگر نت‌نویسی
 	Score Setup	تنظیمات نت‌نویسی
 	Score Setup...	تنظیمات نت‌نویسی...
-	Score title	عنوان نت‌نویسی
+	Score title	عنوان پارتیتور
 @msg	score too large: over {n} bytes	پارتیتور بیش از حد بزرگ است: بیش از {n} بایت
 	score too large: over {} bytes	پارتیتور بیش از حد بزرگ است: بیش از {} بایت
 	Scroll Into View	پیمایش تا نمایش در نما
@@ -1785,13 +1785,13 @@ automation	read	خواندن
 	Scrubber	ابزار پخش پیمایشی
 	Search buses…	جستجوی باس‌ها…
 	Search commands…	جست‌وجوی فرمان‌ها…
-	Search inputs…	جستجو برای ورودی ها…
+	Search inputs…	جست‌وجوی ورودی‌ها…
 	Search installed plugins	جست‌وجوی افزونه‌های نصب‌شده
 	Search instruments…	جستجوی سازها…
 	Search name, maker or category	جست‌وجو بر اساس نام، سازنده یا دسته
 	Search outputs…	جستجوی خروجی‌ها…
 	Search plugins and presets	جستجوی افزونه‌ها و پیش‌تنظیم‌ها
-	Search plugins…	جستجو برای افزونه ها…
+	Search plugins…	جست‌وجوی افزونه‌ها…
 	Search {n} commands	جست‌وجوی {n} فرمان
 @msg	select a clip	یک کلیپ را انتخاب کنید
 	select a clip in the Clip List	یک کلیپ در فهرست کلیپ‌ها انتخاب کنید
@@ -1881,7 +1881,7 @@ automation	read	خواندن
 	Session Info as Text...	اطلاعات جلسه به‌صورت متن...
 	Session media: {files} files, {size} MB in memory (32-bit float)	رسانه‌های جلسه: {files} فایل، {size} MB در حافظه (ممیز شناور 32 بیتی)
 	Session media: {} files, {:.1} MB in memory (32-bit float)	رسانه‌های جلسه: {} فایل، {:.1} MB در حافظه (ممیز شناور 32 بیتی)
-	Session rate	نرخ جلسه
+	Session rate	نرخ نمونه‌برداری جلسه
 	Session Setup	تنظیمات جلسه
 	Session...	جلسه...
 	Set Clip Effects	تنظیم جلوه‌های کلیپ
@@ -1896,7 +1896,7 @@ automation	read	خواندن
 	Set Plugin Parameter	تنظیم پارامتر افزونه
 	Set Plugin Parameters	تنظیم پارامترهای افزونه
 	Set Preferences	تنظیم ترجیحات
-	Set Record Tracks to Input Only	تنظیم ترک‌های ضبط روی حالت فقط ورودی
+	Set Record Tracks to Input Only	تنظیم پایش ترک‌های آمادهٔ ضبط روی حالت فقط ورودی
 	Set Room Tone	تنظیم صدای محیط
 	Set Send Surround Pan	تنظیم پن فراگیر ارسال
 	Set Servo Lock at Play	تنظیم قفل سروو هنگام پخش
@@ -2021,7 +2021,7 @@ automation	read	خواندن
 	stretch	کشش
 @msg	stretch ratio {ratio} is outside 0.1..10	نسبت کشش {ratio} بیرون از بازهٔ 0.1..10 است
 	Stretch...	کشش...
-	Strip	استخراج ناحیهٔ صدا
+	Strip	نوار کانال
 	Strip Silence	حذف سکوت
 	Strip Silence Rectangles	کادرهای حذف سکوت
 	Sub	فرعی
@@ -2041,6 +2041,7 @@ automation	read	خواندن
 	Synchronization	همگام‌سازی
 	System Usage	مصرف منابع سیستم
 	t/l	t/l
+	Tab	جابه‌جایی با Tab
 	Tab Respects Breakpoints in Automation Lanes	رعایت نقاط شکست ردیف‌های اتوماسیون با Tab
 	Tab to Transient	رفتن به گذرا با Tab
 	Tagged Loop Files Only	فقط فایل‌های حلقهٔ برچسب‌خورده
@@ -2056,7 +2057,7 @@ automation	read	خواندن
 	Tempo Operations	عملیات تمپو
 	Tempo Operations Window	پنجرهٔ عملیات تمپو
 	Tempo Sync	همگام‌سازی تمپو
-	Text for naming the clips that editing makes from the selected clips:	متن برای نام گذاری کلیپ هایی که ویرایش از کلیپ های انتخاب شده ایجاد می کند:
+	Text for naming the clips that editing makes from the selected clips:	متن نام‌گذاری کلیپ‌هایی که هنگام ویرایش از کلیپ‌های انتخاب‌شده ساخته می‌شوند:
 @msg	that playlist is already active	آن فهرست پخش از قبل فعال است
 	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	موتور صوتی در پایان گذر پاسخ نداد: ممکن است آخرین نت‌های MIDI نواخته‌شده در برداشت ثبت نشده باشند
 	the audio engine hit an internal error (see the log)	موتور صوتی با خطای داخلی روبه‌رو شد (گزارش را ببینید)
@@ -2066,7 +2067,7 @@ automation	read	خواندن
 @msg	the clip is locked	کلیپ قفل شده است
 @msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	کلیپ برای کشش بیش از حد طولانی است: هر رندر حداکثر {secs} ثانیه صوت {channels} کاناله را در بر می‌گیرد
 @msg	the clip's audio is not loaded	صوت کلیپ بارگذاری نشده است
-	the clipboard is empty	حافظهٔ موقت خالی است
+	the clipboard is empty	کلیپ‌بورد خالی است
 @msg	the clips can't land there: past the last track, or on a track that can't hold them	کلیپ‌ها را نمی‌توان آنجا قرار داد: مقصد پس از آخرین ترک است یا روی ترکی است که این نوع کلیپ را نمی‌پذیرد
 	The demo session, at its own sample rate of {hz} Hz.	جلسهٔ نمایشی، با نرخ نمونه‌برداری خودِ جلسه، یعنی {hz} Hz.
 	The device allows {}–{} samples; it runs at its default buffer, {} samples.	دستگاه اندازهٔ بافر بین {} تا {} نمونه را می‌پذیرد؛ اکنون با بافر پیش‌فرضِ {} نمونه کار می‌کند.
@@ -2080,7 +2081,7 @@ automation	read	خواندن
 	The end cannot be beyond {max} samples.	موقعیت پایان نمی‌تواند بیشتر از {max} نمونه باشد.
 Beat Analysis	The end cannot be beyond {max} samples.	موقعیت پایان نمی‌تواند بیشتر از {max} نمونه باشد.
 	The end is before the start.	پایان قبل از شروع است.
-	The end is not a position.	پایان یک موقعیت نیست.
+	The end is not a position.	مقدار پایان، موقعیت معتبری نیست.
 	the file "{name}"	فایل «{name}»
 	The file stays on disk.	فایل روی دیسک باقی می‌ماند.
 	The files stay on disk.	فایل‌ها روی دیسک باقی می‌مانند.
@@ -2094,35 +2095,35 @@ Beat Analysis	The end cannot be beyond {max} samples.	موقعیت پایان ن
 @msg	the scan was stopped	اسکن متوقف شد
 	The search of the Media Folders stopped.	جست‌وجوی پوشه‌های رسانه متوقف شد.
 	The selected clips take the color in the Edit window too	رنگ کلیپ‌های انتخاب‌شده در پنجرهٔ ویرایش نیز تغییر می‌کند
-	The selected track changed: choose the instrument again	ترک انتخاب شده تغییر کرده است: ساز را دوباره انتخاب کنید
+	The selected track changed: choose the instrument again	ترک انتخاب‌شده تغییر کرده است: ساز را دوباره انتخاب کنید
 @msg	the selection is empty	انتخاب خالی است
 @msg	the selection is not a looped clip	انتخاب، کلیپ حلقه‌ای نیست
-@msg	the selection is too short	انتخاب بسیار کوتاه است
-@msg	the selection must cover a clip start, end or the boundary between two clips	انتخاب باید شامل شروع، پایان یا مرز بین دو کلیپ باشد.
-	the session has no tracks	جلسه هیچ ترک ندارد
+@msg	the selection is too short	محدودهٔ انتخاب بیش از حد کوتاه است
+@msg	the selection must cover a clip start, end or the boundary between two clips	محدودهٔ انتخاب باید ابتدا یا انتهای یک کلیپ، یا مرز میان دو کلیپ را در بر بگیرد
+	the session has no tracks	جلسه هیچ ترکی ندارد
 @msg	the session has no Video track	جلسه ترک ویدیو ندارد
 	the session has not been saved	جلسه ذخیره نشده است
 	The session plays the file from where it is. Moving or changing the file changes the session.	جلسه فایل را از محل فعلی آن پخش می‌کند. جابه‌جایی یا تغییر فایل، جلسه را نیز تغییر می‌دهد.
 	The session's grid is not a note value; the editor snaps to 1/16 notes	شبکهٔ جلسه بر اساس ارزش زمانی نت نیست؛ ویرایشگر به نت‌های 1/16 می‌چسبد
 	The start cannot be negative.	ابتدا نمی‌تواند منفی باشد.
 Beat Analysis	The start cannot be negative.	ابتدا نمی‌تواند منفی باشد.
-	The start is not a position.	شروع یک موقعیت نیست.
+	The start is not a position.	مقدار آغاز، موقعیت معتبری نیست.
 @msg	the target length must be between 1 sample and {secs} s	طول هدف باید بین 1 نمونه و {secs} ثانیه باشد
 @msg	the target playlist is the main playlist	فهرست پخش هدف همان فهرست پخش اصلی است
 	The template's tracks, routing and settings, with no clips, at the template's sample rate.	ترک‌ها، مسیریابی و تنظیمات قالب، بدون کلیپ، با نرخ نمونه‌برداری قالب.
 @msg	the track has no instrument	ترک هیچ سازی ندارد.
 @msg	the track has no playlist	ترک فهرست پخش ندارد
 @msg	the track's instrument is not the sampler	ساز ترک، سمپلر نیست
-	The tracks changed since Delete was chosen; nothing was deleted.	ترک‌ها از زمان انتخاب حذف تغییر کرده اند؛ هیچ چیز حذف نشده است.
+	The tracks changed since Delete was chosen; nothing was deleted.	ترک‌ها از زمان انتخاب فرمان حذف تغییر کرده‌اند؛ چیزی حذف نشد.
 @msg	the Video track has no clips	ترک ویدیو کلیپی ندارد
-@msg	there is no audio to prepare	هیچ صوتی برای آماده سازی وجود ندارد.
-	These settings are saved as you change them; Cancel doesn't undo them.	این تنظیمات هنگام تغییر ذخیره می‌شوند؛ لغو آن‌ها را واگرد نمی‌کند.
+@msg	there is no audio to prepare	صوتی برای آماده‌سازی وجود ندارد
+	These settings are saved as you change them; Cancel doesn't undo them.	این تنظیمات هنگام تغییر ذخیره می‌شوند؛ دکمهٔ «لغو» تغییرات را برنمی‌گرداند.
 	They are used by {users}	آن‌ها مورد استفادهٔ {users} هستند
 	Thin	کاهش نقاط
-	Thin All	کاهش نقاط همه
+	Thin All	کاهش نقاط اتوماسیون در همهٔ ترک‌ها
 	This plugin has no editor of its own, or it is not loaded	این افزونه ویرایشگر اختصاصی ندارد یا بارگذاری نشده است
 	This plugin's own presets aren't read yet.	پیش‌تنظیم‌های اختصاصی این افزونه هنوز خوانده نمی‌شوند.
-	This preference is not available yet.	این ترجیح هنوز در دسترس نیست.
+	This preference is not available yet.	این گزینهٔ تنظیمات هنوز در دسترس نیست.
 	This track has no input to trim, but its saved trim of {db} dB still sets its level. Click to set it to 0 dB.	این ترک ورودی‌ای برای تریم ندارد، اما تریم ذخیره‌شدهٔ {db} dB همچنان سطح آن را تعیین می‌کند. برای تنظیم آن روی 0 dB کلیک کنید.
 	This view is kept for this run only.	این نما فقط برای همین اجرا حفظ می‌شود.
 	Threshold dB	آستانه برحسب دسی‌بل
@@ -2171,8 +2172,8 @@ automation	touch	لمس
 	touch/latch	لمس/لچ
 automation	touch/latch	لمس/لچ
 	Track	ترک
-	Track and Master Meter Types	انواع سطح‌سنج ترک و اصلی
-	Track and Master Meter Types Linked	پیوند انواع سطح‌سنج ترک و اصلی
+	Track and Master Meter Types	انواع سطح‌سنج ترک‌ها و خروجی اصلی
+	Track and Master Meter Types Linked	پیوند نوع سطح‌سنج ترک‌ها و خروجی اصلی
 	Track Collaboration	همکاری روی ترک
 	Track Color	رنگ ترک
 	Track Comments	نظرهای ترک
@@ -2207,7 +2208,7 @@ automation	touch/latch	لمس/لچ
 	Transmit Play Selections	ارسال انتخاب‌های پخش
 	Transmit Solos	ارسال حالت‌های تک‌نوازی
 	Transport	کنترل پخش
-	Transport Online	کنترل پخش آنلاین
+	Transport Online	همگام‌سازی کنترل پخش با دستگاه خارجی
 	Transport Record Lock	قفل ضبط کنترل پخش
 	Transport Status	وضعیت کنترل پخش
 	Transpose	انتقال زیرایی
@@ -2265,7 +2266,7 @@ automation	trim	تریم
 @msg	unknown ruler	خط‌کش ناشناخته
 @msg	unknown tool	ابزار ناشناخته
 @msg	unknown track	ترک ناشناخته
-	Unknown vendor	فروشنده ناشناخته
+	Unknown vendor	سازندهٔ ناشناخته
 @msg	unknown view `{name}`	نمای ناشناختهٔ `{name}`
 	Unloop	حذف حالت حلقه‌ای
 	Unloop...	حذف حالت حلقه‌ای...
@@ -2281,8 +2282,8 @@ automation	trim	تریم
 	Upper Solo	تک‌نوازی بخش بالا
 	Use	استفاده
 	Use Absolute Pan Linking	استفاده از پیوند مطلق پن
-@msg	use F+FF, e.g. 12+08	استفاده از F+FF، به عنوان مثال 12+08
-	Use F11 for Wait for Note	استفاده از F11 برای انتظار نت
+@msg	use F+FF, e.g. 12+08	از قالب F+FF استفاده کنید؛ مانند 12+08
+	Use F11 for Wait for Note	استفاده از F11 برای انتظار دریافت نت
 	Use MIDI to Tap Tempo	استفاده از MIDI برای تعیین تمپو با ضربه
 	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	از «اتصال دوبارهٔ دستگاه صوتی» در «تنظیمات › موتور پخش» استفاده کنید یا SoundCraft را دوباره اجرا کنید.
 	Use Reconnect audio device in Setup › Playback Engine.	از «اتصال دوبارهٔ دستگاه صوتی» در «تنظیمات › موتور پخش» استفاده کنید.
@@ -2307,8 +2308,8 @@ automation	trim	تریم
 	video	ویدیو
 	Video Sync Offset...	آفست همگام‌سازی ویدیو...
 	Video Track	ترک ویدیو
-	Video Track Offline	ترک ویدیو آفلاین
-	Video Track Online	ترک ویدیو آنلاین
+	Video Track Offline	ترک ویدیو غیرفعال است
+	Video Track Online	فعال کردن ترک ویدیو
 	Video Universe	نمای کلی ویدیو
 	Video...	ویدیو...
 	View Flags	پرچم‌های نما
@@ -2338,7 +2339,7 @@ automation	trim	تریم
 	write	نوشتن
 automation	write	نوشتن
 	Write Automation	نوشتن اتوماسیون
-	Write automation for the selected tracks:	نوشتن اتوماسیون برای ترک‌های انتخاب شده:
+	Write automation for the selected tracks:	نوشتن اتوماسیون برای ترک‌های انتخاب‌شده:
 	Write MIDI Real-Time Properties	نوشتن ویژگی‌های بلادرنگ MIDI
 	Write to All Enabled	نوشتن برای همهٔ موارد فعال
 	Write to Current	نوشتن مقدار فعلی
@@ -2346,7 +2347,7 @@ automation	write	نوشتن
 	Write Trim Automation	نوشتن اتوماسیون تریم
 	X-OR (Cancels Previous Solo)	X-OR (لغو تک‌نوازی قبلی)
 	Zeros	صفرها
-	Zoom By	مقدار بزرگ‌نمایی
+	Zoom By	بزرگ‌نمایی با ضریب
 	Zoom in (Cmd+])	بزرگ‌نمایی (Cmd+])
 	Zoom out (Cmd+[)	کوچک‌نمایی (Cmd+[)
 	Zoom Preset	پیش‌تنظیم بزرگ‌نمایی
@@ -2389,7 +2390,7 @@ automation	write	نوشتن
 	{name} markers	نشانگرهای {name}
 	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{name} روی {track} صوت نامعتبر تولید کرد؛ بنابراین تا توقف یا آغاز دوبارهٔ پخش، در حالت گذر بدون پردازش قرار می‌گیرد.
 	{name} send level	سطح ارسال {name}
-	{name} starts at {start}.	{name} از {start} شروع می شود.
+	{name} starts at {start}.	{name} از {start} شروع می‌شود.
 	{name} · Send {letter}	{name} · ارسال {letter}
 	{name} · {notes} notes · {selected} selected · click or drag across notes: erase · Esc: cancel	{name} · {notes} نت · {selected} مورد انتخاب‌شده · کلیک یا کشیدن روی نت‌ها: پاک کردن · Esc: لغو
 	{name} · {notes} notes · {selected} selected · drag: move/select · drag an end: resize · arrows: move · Delete: remove	{name} · {notes} نت · {selected} مورد انتخاب‌شده · کشیدن: جابجایی/انتخاب · کشیدن انتها: تغییر اندازه · کلیدهای جهت: جابجایی · Delete: حذف
@@ -2400,7 +2401,7 @@ automation	write	نوشتن
 	{name}, hidden	{name}، پنهان
 @msg	{name}: file is too large to import	{name}: فایل برای وارد کردن بیش از حد بزرگ است
 @msg	{name}: no audio	{name}: بدون صدا
-	{name}: offline	{name}: آفلاین
+	{name}: offline	{name}: در دسترس نیست
 	{name}: playback read failed	{name}: خواندن داده برای پخش ناموفق بود
 @msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: برای یک نمونه بیش از حد طولانی است (حداکثر ده دقیقه صوت استریو با نرخ 192 kHz)
 	{note} dotted	{note} نقطه‌دار

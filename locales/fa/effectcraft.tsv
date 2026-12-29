@@ -23,7 +23,7 @@
 	1 View	۱ نما
 	16 bits per channel	۱۶ بیت در هر کانال
 	2 Views	۲ نما
-	32 bits per channel (float)	۳۲ بیت در هر کانال (شناور)
+	32 bits per channel (float)	۳۲ بیت در هر کانال (ممیز شناور)
 	360 View Orientation	جهت نمای ۳۶۰ درجه
 	3:2 Pulldown: {}	تبدیل فریم ۳:۲: {}
 	3D Camera Tracker	ردیاب دوربین سه‌بعدی
@@ -49,7 +49,7 @@
 	About EffectCraft...	دربارهٔ EffectCraft...
 	About...	درباره...
 	Action	کنش
-	Action-safe	محدودهٔ امن کنش
+	Action-safe	محدودهٔ امن تصویر
 	Active Camera	دوربین فعال
 	Active Camera ({})	دوربین فعال ({})
 	Adapt Feature	تطبیق ویژگی
@@ -140,7 +140,7 @@
 	Append Bit Depth to File Name	افزودن عمق بیت به نام پرونده
 	Application Scripting	اسکریپت‌نویسی برنامه
 	Apply Animation Preset...	اعمال پیش‌تنظیم پویانمایی...
-	Apply Color LUT	اعمال جدول جست‌وجوی رنگ
+	Apply Color LUT	اعمال LUT رنگ
 	Apply Dimensions:	اعمال ابعاد:
 	Apply Interpretation	اعمال تفسیر
 	Apply Motion To:	اعمال حرکت به:
@@ -272,7 +272,7 @@
 	Clear Recent Presets	پاک کردن پیش‌تنظیم‌های اخیر
 	Clear Recent Projects	پاک کردن پروژه‌های اخیر
 	Click a key to see its commands.	برای دیدن فرمان‌های کلید، روی آن کلیک کنید.
-	Click above the bar to add an opacity stop, below it to add a color stop.	برای افزودن ایستگاه تیرگی بالای نوار، و برای ایستگاه رنگ پایین آن کلیک کنید.
+	Click above the bar to add an opacity stop, below it to add a color stop.	برای افزودن ایستگاه ماتی بالای نوار، و برای ایستگاه رنگ پایین آن کلیک کنید.
 	Click adds a point (½ height = no change)	کلیک نقطه می‌افزاید (نصف ارتفاع = بدون تغییر)
 	Click adds a point; drag one off to remove	کلیک نقطه می‌افزاید؛ برای حذف، آن را بیرون بکشید
 	Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	روی شناسه‌ها در پنل ترکیب کلیک کنید: Shift می‌افزاید، {} حذف می‌کند، Esc پایان می‌دهد
@@ -285,7 +285,7 @@
 	Click to show the active composition here	برای نمایش ترکیب فعال در اینجا کلیک کنید
 	Click, then click in the Composition panel	کلیک کنید، سپس در پنل ترکیب کلیک کنید
 	Click: replace · Shift: add · {}: remove	کلیک: جایگزینی · Shift: افزودن · {}: حذف
-	Clip	برش
+	Clip	محدودسازی
 	Clone Options	گزینه‌های شبیه‌سازی
 	Clone Source Overlay:	هم‌پوشانی منبع شبیه‌سازی:
 	Clone Stamp Tool	ابزار مهر شبیه‌سازی
@@ -304,7 +304,7 @@
 	Color Difference Key	کلید تفاضل رنگ
 	Color Emboss	برجسته‌کاری رنگی
 	Color engine	موتور رنگ
-	Color Grading	درجه‌بندی رنگ
+	Color Grading	رنگ‌پردازی
 	Color Key	کلید رنگ
 	Color Link	پیوند رنگ
 	Color Neutralizer	خنثی‌کنندهٔ رنگ
@@ -318,7 +318,7 @@
 	Comment of {}: {}	نظرِ {}: {}
 	Comment:	نظر:
 	Compand	فشرده‌سازی و گسترش
-	Composition	ترکیب‌بندی
+	Composition	ترکیب
 	Composition - Retain Layer Sizes	ترکیب با حفظ اندازهٔ لایه‌ها
 	Composition Flowchart	روندنمای ترکیب
 	Composition marker bin: drag a marker to the time ruler	مخزن نشانگر ترکیب: نشانگری را به خط‌کش زمان بکشید
@@ -375,7 +375,7 @@
 	Create Camera from 3D View	ایجاد دوربین از نمای سه‌بعدی
 	Create Cameras from 3D Model	ایجاد دوربین‌ها از مدل سه‌بعدی
 	Create Environment Light Background Layer	ایجاد لایهٔ پس‌زمینهٔ نور محیط
-	Create Intro	ایجاد ورودی
+	Create Intro	ایجاد بخش آغازین
 	Create Keyframes from Data	ایجاد فریم‌های کلیدی از داده
 	Create Layers at Composition Start Time	ایجاد لایه‌ها در زمان آغاز ترکیب
 	Create Lights from 3D Model	ایجاد نورها از مدل سه‌بعدی
@@ -384,7 +384,7 @@
 	Create Null and Camera	ایجاد شیء تهی و دوربین
 	Create Nulls From Paths	ایجاد اشیای تهی از مسیرها
 	Create Orbit Null	ایجاد شیء تهی مداری
-	Create Outro	ایجاد خروجی
+	Create Outro	ایجاد بخش پایانی
 	Create Protected Region from Work Area	ایجاد ناحیهٔ محافظت‌شده از محدودهٔ کاری
 	Create Proxy	ایجاد نسخهٔ واسط
 	Create Shadow Catcher, Camera and Light	ایجاد گیرندهٔ سایه، دوربین و نور
@@ -481,7 +481,7 @@
 	Dropdown Menu Control	کنترل منوی کشویی
 	Dual Lens Warp	تاب‌دادن دوعدسی
 	Dual Split Warp	تاب‌دادن دوپاره
-	Duplicate and Assign Material	تکثیر و تخصیص ماده
+	Duplicate and Assign Material	تکثیر و تخصیص متریال
 	Duration (s)	مدت (ثانیه)
 	Duration (Seconds)	مدت (ثانیه)
 	Duration (seconds)	مدت (ثانیه)
@@ -549,7 +549,7 @@
 	Essential Graphics Template...	الگوی گرافیک‌های ضروری...
 	Essential Properties — {}	ویژگی‌های ضروری: {}
 	Event	رویداد
-	Every-line Composer	ترکیب‌کنندهٔ همهٔ خط‌ها
+	Every-line Composer	حروف‌چین همهٔ خط‌ها
 	Exponential Scale	مقیاس نمایی
 	Export Adobe Premiere Pro Project	صدور پروژهٔ Adobe Premiere Pro
 	Export Anyway	صدور در هر صورت
@@ -559,8 +559,8 @@
 	Export...	صدور...
 	Expression Controls	کنترل‌های عبارت
 	Expression Language Menu	منوی زبان عبارت
-	Expression Pick Whip Writes Compact English	شلاق انتخاب عبارت، انگلیسی فشرده می‌نویسد
-	Expression pick whip: drag onto a property	شلاق انتخاب عبارت: روی یک ویژگی بکشید
+	Expression Pick Whip Writes Compact English	ابزار پیوند عبارت، انگلیسی فشرده می‌نویسد
+	Expression pick whip: drag onto a property	ابزار پیوند عبارت: روی یک ویژگی بکشید
 	Expression Reference...	مرجع عبارت...
 	Expression:	عبارت:
 	Expressions Editor	ویرایشگر عبارت‌ها
@@ -568,7 +568,7 @@
 	EXR Bit Depth: {}	عمق بیت EXR: {}
 	EXR Compression: {}	فشرده‌سازی EXR: {}
 	EXR Compression: {} (lossy)	فشرده‌سازی EXR: {} (با اتلاف)
-	EXR Compression: {} (uncompressed at float)	فشرده‌سازی EXR: {} (بدون فشرده‌سازی در حالت شناور)
+	EXR Compression: {} (uncompressed at float)	فشرده‌سازی EXR: {} (بدون فشرده‌سازی در حالت ممیز شناور)
 	Extended Viewer	نمایشگر گسترده
 	Extract Cubemap...	استخراج نقشهٔ مکعبی...
 	Extract Work Area	استخراج محدودهٔ کاری
@@ -594,7 +594,7 @@
 	Feet + Frames (16mm)	فوت + فریم (۱۶ میلی‌متر)
 	Feet + Frames (35mm)	فوت + فریم (۳۵ میلی‌متر)
 	Fetch Catalog	دریافت فهرست
-	Field Render: {}	رندر میدان: {}
+	Field Render: {}	رندر فیلد: {}
 	Figures	ارقام
 	File name:	نام فایل:
 	File Path	مسیر فایل
@@ -605,7 +605,7 @@
 	Fill Color	رنگ پُرکننده
 	Fill Color: Brightness	رنگ پُرکردن: روشنایی
 	Fill Color: Hue	رنگ پُرکردن: فام
-	Fill Color: Opacity	رنگ پُرکردن: تیرگی
+	Fill Color: Opacity	رنگ پُرکردن: ماتی
 	Fill Color: RGB	رنگ پُرکردن: RGB
 	Fill Color: Saturation	رنگ پُرکردن: اشباع
 	Fill Method:	روش پُرکردن:
@@ -627,7 +627,7 @@
 	Fit to Comp Height	برازش با ارتفاع ترکیب
 	Fit to Comp Width	برازش با عرض ترکیب
 	Fit up to 100%	برازش تا ۱۰۰٪
-	Flange & Chorus	فلنجر و کُر
+	Flange & Chorus	فلنجر و کُروس
 	Flexible Bend	خمش انعطاف‌پذیر
 	Floating Window	پنجرهٔ شناور
 	Flowchart	روندنما
@@ -680,7 +680,7 @@
 	GPU Acceleration ({})	شتاب GPU ‏({})
 	GPU Frames Rendered at Once	تعداد فریم‌های هم‌زمان رندرشده با GPU
 	GPU Information...	اطلاعات GPU...
-	Grab bag	کیسهٔ برگزیده
+	Grab bag	متفرقه
 	Gradient Editor	ویرایشگر گرادیان
 	Gradient Overlay	روکش گرادیان
 	Gradient Ramp	رمپ گرادیان
@@ -735,7 +735,7 @@
 	Import...	وارد کردن...
 	Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	رسانهٔ واردشده کانال آلفای بدون برچسب دارد: شیوهٔ تفسیر را از پرونده ▸ تفسیر رسانه ▸ اصلی… انتخاب کنید…
 	Imported media	رسانه‌های واردشده
-	In	داخل
+	In	ورود
 	In-App Tutorials...	آموزش‌های درون‌برنامه‌ای...
 	Increment and Save	افزایش شماره و ذخیره
 	Influence:	تأثیر:
@@ -865,7 +865,7 @@
 	Lottie animation	پویانمایی Lottie
 	Lottie JSON...	Lottie JSON...
 	Lottie...	Lottie...
-	Lower Field First	میدان پایین نخست
+	Lower Field First	فیلد پایینی نخست
 	Luma Inverted Matte	مات روشنایی وارونه
 	Luma Key	کلید روشنایی
 	Luma Matte	مات روشنایی
@@ -882,12 +882,12 @@
 	Mask Feather Tool	ابزار نرم کردن ماسک
 	Mask Feather...	نرمی ماسک...
 	Mask Interpolation	درون‌یابی ماسک
-	Mask Opacity...	تیرگی ماسک...
+	Mask Opacity...	ماتی ماسک...
 	Mask Shape	شکل ماسک
 	Mask Shape...	شکل ماسک...
 	Match Grain	تطبیق دانه
 	Match System	مطابق سیستم
-	Material	ماده
+	Material	متریال
 	Matte Choker	منقبض‌کنندهٔ مات
 	Matte color (premultiplied)	رنگ مات (پیش‌ضرب‌شده)
 	Matte with Layer Above	مات با لایهٔ بالا
@@ -974,14 +974,14 @@
 	No audio layer selected	لایهٔ صوتی انتخاب نشده است
 	No background jobs running	کار پس‌زمینه‌ای در حال اجرا نیست
 	No composition markers	نشانگر ترکیب وجود ندارد
-	No contributor data was built into this copy.	هیچ دادهٔ مشارکت‌کننده‌ای در این نسخه ساخته نشده است.
+	No contributor data was built into this copy.	داده‌ای دربارهٔ مشارکت‌کنندگان در این نسخه گنجانده نشده است.
 	No device list from this host; the system default output is used.	این میزبان فهرست دستگاه ندارد؛ خروجی پیش‌فرض سیستم استفاده می‌شود.
 	No effects. Drag one from Effects & Presets.	جلوه‌ای وجود ندارد. یکی را از جلوه‌ها و پیش‌تنظیم‌ها بکشید.
 	No importable files in this folder	پروندهٔ قابل‌ورودی در این پوشه نیست
 	No layer selected	لایه‌ای انتخاب نشده است
 	No matching effects or presets	جلوه یا پیش‌تنظیم مطابقی نیست
 	No matching fonts	قلم مطابقی نیست
-	No model credits were built into this copy.	هیچ اعتبار مدلی در این نسخه ساخته نشده است.
+	No model credits were built into this copy.	اطلاعاتی دربارهٔ پدیدآورندگان مدل در این نسخه گنجانده نشده است.
 	No More Than (Keyframes)	بیش از این نباشد (فریم کلیدی)
 	No More Than (Seconds)	بیش از این نباشد (ثانیه)
 	No Motion Path	بدون مسیر حرکت
@@ -993,7 +993,7 @@
 	No room left: nothing is written to the disk cache until disk space is freed.	فضایی باقی نمانده: تا آزاد شدن فضای دیسک چیزی در حافظهٔ نهان دیسک نوشته نمی‌شود.
 	No shortcut	بدون میان‌بر
 	no such file	چنین پرونده‌ای وجود ندارد
-	No Track Matte	بدون مات مسیر
+	No Track Matte	بدون مات ترک
 	No video	بدون ویدیو
 	No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	هنوز محیط واقعیت مجازی وجود ندارد. یکی بسازید: ترکیب ▸ واقعیت مجازی ▸ ایجاد محیط واقعیت مجازی…
 	Noise & Grain	نویز و دانه
@@ -1037,7 +1037,7 @@
 	Online Tutorials...	آموزش‌های آنلاین...
 	Only one project can be opened per drop; skipped {} more	در هر رها کردن فقط یک پروژه باز می‌شود؛ {} مورد دیگر رد شد
 	Only this layer uses this solid.	فقط این لایه از این رنگ یکدست استفاده می‌کند.
-	Opacity...	تیرگی...
+	Opacity...	ماتی...
 	Open a composition to build Essential Graphics	برای ساخت گرافیک‌های ضروری یک ترکیب باز کنید
 	Open a composition to see its scopes	برای دیدن سنجه‌ها یک ترکیب باز کنید
 	Open a composition to track motion.	برای ردیابی حرکت یک ترکیب باز کنید.
@@ -1068,7 +1068,7 @@
 	Orientation...	جهت...
 	Original color: click to go back to it	رنگ اصلی: برای بازگشت به آن کلیک کنید
 	Original Duration:	مدت اصلی:
-	Out	بیرون
+	Out	خروج
 	Out-of-Range Display	نمایش خارج از محدوده
 	Outer Glow	درخشش بیرونی
 	Outline scroll bar	نوار پیمایش طرح کلی
@@ -1095,7 +1095,7 @@
 	Parameters: {}	پارامترها: {}
 	Parametric EQ	اکولایزر پارامتریک
 	Parent & Link	والد و پیوند
-	Parent pick whip: drag onto a layer	شلاق انتخاب والد: روی یک لایه بکشید
+	Parent pick whip: drag onto a layer	ابزار پیوند والد: روی یک لایه بکشید
 	Partial solve: {} of {} frames solved	حل جزئی: {} از {} فریم حل شد
 	Particle Emitter 2D	گسیل‌کنندهٔ ذرات دوبعدی
 	Particle Emitter 3D	گسیل‌کنندهٔ ذرات سه‌بعدی
@@ -1168,11 +1168,11 @@
 	Project...	پروژه...
 	Project: {}	پروژه: {}
 	Projects	پروژه‌ها
-	Property pick whip: drag onto a property	شلاق انتخاب ویژگی: روی یک ویژگی بکشید
+	Property pick whip: drag onto a property	ابزار پیوند ویژگی: روی یک ویژگی بکشید
 	Property: {}	ویژگی: {}
 	Proportional Grid	شبکهٔ متناسب
-	Proportional Lining	اعداد خطی تناسبی
-	Proportional Oldstyle	اعداد قدیمی تناسبی
+	Proportional Lining	ارقام هم‌ارتفاع تناسبی
+	Proportional Oldstyle	ارقام سبک قدیمی تناسبی
 	Protected Region	ناحیهٔ محافظت‌شده
 	Provide Feedback...	ارسال بازخورد...
 	Proxy Use: {}	استفاده از نسخهٔ واسط: {}
@@ -1187,7 +1187,7 @@
 	Puppet Position Pin Tool	ابزار پین موقعیت عروسک
 	Puppet Record Options	گزینه‌های ضبط عروسک
 	Puppet Starch Pin Tool	ابزار پین سخت‌کنندهٔ عروسک
-	Purge	پاک‌سازی موارد بلااستفاده
+	Purge	پاک‌سازی حافظه
 	Push All to Comp	انتقال همه به ترکیب
 	Quarter	یک‌چهارم
 	Quick Apply...	اعمال سریع...
@@ -1231,7 +1231,7 @@
 	Remove Grain	حذف دانه
 	Remove Mask	حذف ماسک
 	Remove Point	حذف نقطه
-	Remove this object's strokes	حذف دورخط‌های این شیء
+	Remove this object's strokes	حذف ردهای قلم‌موی این شیء
 	Remove Unused Footage	حذف رسانه‌های استفاده‌نشده
 	Rename to	تغییر نام به
 	Render	رندر
@@ -1254,7 +1254,7 @@
 	Reset Keyboard Shortcuts	بازنشانی میان‌برهای صفحه‌کلید
 	Reset Labels	بازنشانی برچسب‌ها
 	Reset Mask	بازنشانی ماسک
-	Reset Material	بازنشانی ماده
+	Reset Material	بازنشانی متریال
 	Reset Preset	بازنشانی پیش‌تنظیم
 	Reset Settings	بازنشانی تنظیمات
 	Reset to Default	بازنشانی به پیش‌فرض
@@ -1271,7 +1271,7 @@
 	Responsive Design — Time	طراحی واکنش‌گرا: زمان
 	Restart EffectCraft to finish	برای پایان، EffectCraft را دوباره اجرا کنید
 	Restore Panel Size	بازیابی اندازهٔ پنل
-	Restore the layer or composition timing, or clear the strokes outside the layer range	بازیابی زمان‌بندی لایه یا ترکیب، یا پاک کردن دورخط‌های خارج از بازهٔ لایه
+	Restore the layer or composition timing, or clear the strokes outside the layer range	بازیابی زمان‌بندی لایه یا ترکیب، یا پاک کردن ردهای قلم‌موی خارج از بازهٔ لایه
 	Reveal	نمایان کردن
 	Reveal All Modified Properties	نمایان کردن همهٔ ویژگی‌های تغییریافته
 	Reveal Composition in Project	نمایان کردن ترکیب در پروژه
@@ -1281,7 +1281,7 @@
 	Reveal Layer in Project Flowchart	نمایان کردن لایه در روندنمای پروژه
 	Reveal Layer Source in Project	نمایان کردن منبع لایه در پروژه
 	Reveal Logging File	نمایان کردن پروندهٔ گزارش
-	Reveal Material Source in Project	نمایان کردن منبع ماده در پروژه
+	Reveal Material Source in Project	نمایان کردن منبع متریال در پروژه
 	Reveal Properties with Animation	نمایان کردن ویژگی‌های دارای پویانمایی
 	Reveal Properties with Keyframes	نمایان کردن ویژگی‌های دارای فریم کلیدی
 	Reveal Source Text In Timeline	نمایان کردن متن منبع در خط زمان
@@ -1338,8 +1338,8 @@
 	Scaled Tiles	کاشی‌های تغییرمقیاس‌یافته
 	Scan for Effect Helpers	پویش برنامه‌های کمکی جلوه
 	Scatter	پراکندگی
-	Scene Edit Detection	تشخیص تدوین صحنه
-	Scene Edit Detection...	تشخیص تدوین صحنه...
+	Scene Edit Detection	تشخیص برش صحنه
+	Scene Edit Detection...	تشخیص برش صحنه...
 	Scramble	درهم‌ریزی
 	Screen	اسکرین
 	Screen Color Key	کلید رنگ پرده
@@ -1389,7 +1389,7 @@
 	Sensitivity threshold (0–1, lower finds more)	آستانهٔ حساسیت (۰ تا ۱؛ مقدار کمتر، موارد بیشتری می‌یابد)
 	Separate Dimensions	جدا کردن ابعاد
 	Separate Dimensions (Position)	جدا کردن ابعاد (موقعیت)
-	Separate Fields	جدا کردن میدان‌ها
+	Separate Fields	جدا کردن فیلدها
 	Sequence	دنباله
 	Sequence Footage	رسانهٔ دنباله‌ای
 	Sequence Layers	چیدن پیاپی لایه‌ها
@@ -1442,8 +1442,8 @@
 	Shutter Angle:	زاویهٔ شاتر:
 	Shutter Phase	فاز شاتر
 	Shutter Phase:	فاز شاتر:
-	Shy	کم‌رو
-	Side	ضلع
+	Shy	پنهان‌شونده
+	Side	کناره
 	Side: Color	کناره: رنگ
 	Sides	ضلع‌ها
 	Silhouette Alpha	آلفای سایه‌نما
@@ -1452,7 +1452,7 @@
 	Simulate Output	شبیه‌سازی خروجی
 	Simulation	شبیه‌سازی
 	Single Composition	تک‌ترکیب
-	Single-line Composer	ترکیب‌کنندهٔ تک‌خطی
+	Single-line Composer	حروف‌چین تک‌خطی
 	SIZE	اندازه
 	Skip	ردکردن
 	Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	{} پروندهٔ رهاشده بدون مسیر محلی رد شد. مسیر جایگزین: پرونده ▸ وارد کردن ▸ پرونده…
@@ -1472,7 +1472,7 @@
 	Snapshot taken	عکس فوری گرفته شد
 	Snowfall	بارش برف
 	Software Rendering	رندر نرم‌افزاری
-	Solid	پیوسته
+	Solid	یکدست
 	Solid Composite	ترکیب رنگ یکدست
 	Solid Settings	تنظیمات رنگ یکدست
 	Solid...	رنگ یکدست...
@@ -1529,18 +1529,18 @@
 	Stop {} at {}°	ایستگاه {} در {}°
 	Stored in: {}	ذخیره در: {}
 	Stored, but not used by EffectCraft yet	ذخیره‌شده، اما هنوز در EffectCraft استفاده نمی‌شود
-	Straight	صاف
+	Straight	مستقیم
 	Stretch Factor:	ضریب کشش:
 	Strobe Light	نور چشمک‌زن
 	Stroke	دورخط
 	Stroke Color: Brightness	رنگ دورخط: روشنایی
 	Stroke Color: Hue	رنگ دورخط: فام
-	Stroke Color: Opacity	رنگ دورخط: تیرگی
+	Stroke Color: Opacity	رنگ دورخط: ماتی
 	Stroke Color: RGB	رنگ دورخط: RGB
 	Stroke Color: Saturation	رنگ دورخط: اشباع
 	Stroke order	ترتیب دورخط
 	Stroke Over Fill	دورخط روی پُرکردن
-	Stroke Width	پهنای ضربه
+	Stroke Width	عرض دورخط
 	Stroke width presets	پیش‌تنظیم‌های عرض دورخط
 	Stylistic Alternates	جایگزین‌های سبکی
 	Stylistic Sets	مجموعه‌های سبکی
@@ -1562,8 +1562,8 @@
 	System Compatibility Report...	گزارش سازگاری سیستم...
 	System Default	پیش‌فرض سیستم
 	System Dialog…	کادر گفتگوی سیستم…
-	Tabular Lining	اعداد خطی جدولی
-	Tabular Oldstyle	اعداد قدیمی جدولی
+	Tabular Lining	ارقام هم‌ارتفاع تک‌عرض
+	Tabular Oldstyle	ارقام سبک قدیمی تک‌عرض
 	Take Snapshot	گرفتن عکس فوری
 	Template name	نام الگو
 	template name	نام الگو
@@ -1610,8 +1610,8 @@
 	Timeline outline width	عرض طرح کلی خط زمان
 	Timewarp	تاب‌دادن زمان
 	Title-safe	محدودهٔ امن عنوان
-	Title/Action Safe	محدودهٔ امن عنوان/کنش
-	Title/action safe	محدودهٔ امن عنوان/کنش
+	Title/Action Safe	محدودهٔ امن عنوان/تصویر
+	Title/action safe	محدودهٔ امن عنوان/تصویر
 	Titling Alternates	جایگزین‌های عنوانی
 	Toggle Hold Keyframe	تغییر وضعیت نگه‌داری فریم کلیدی
 	Toggle Mask and Shape Path Visibility	تغییر نمایانی ماسک و مسیر شکل
@@ -1628,8 +1628,8 @@
 	Track Camera	ردیابی دوربین
 	Track Mask	ردیابی ماسک
 	Track Mask:	ردیابی ماسک:
-	Track Matte	مات مسیر
-	Track Matte pick whip: drag onto a layer	شلاق انتخاب مات مسیر: روی یک لایه بکشید
+	Track Matte	مات ترک
+	Track Matte pick whip: drag onto a layer	ابزار پیوند مات ترک: روی یک لایه بکشید
 	Track Motion	ردیابی حرکت
 	Track Name	نام ردیاب
 	Track Name:	نام ردیاب:
@@ -1673,7 +1673,7 @@
 	Update All ({})	به‌روزرسانی همه ({})
 	Update check is not supported in the web browser.	بررسی به‌روزرسانی در مرورگر وب پشتیبانی نمی‌شود.
 	Update Markers From Source	به‌روزرسانی نشانگرها از منبع
-	Upper Field First	میدان بالا نخست
+	Upper Field First	فیلد بالایی نخست
 	URL:	URL:
 	Use Current Time	استفاده از زمان کنونی
 	Use Dimensions From	استفاده از ابعادِ
@@ -1737,8 +1737,8 @@
 	Waiting to solve	در انتظار حل
 	Warn User When Executing Files	هشدار به کاربر هنگام اجرای پرونده‌ها
 	Warp Dissolve	محو با تاب‌دادن
-	Warp Stabilizer	تثبیت‌کنندهٔ تاب‌دادن
-	Warp Stabilizer VFX	تثبیت‌کنندهٔ تاب‌دادن جلوه‌های بصری
+	Warp Stabilizer	تثبیت‌کننده با تغییرشکل
+	Warp Stabilizer VFX	تثبیت‌کنندهٔ جلوه‌های بصری با تغییرشکل
 	Watch Folder...	پوشهٔ پایش...
 	Watch video	تماشای ویدیو
 	Water Ripples	موج‌های آب

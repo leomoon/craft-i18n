@@ -87,8 +87,8 @@
 	Any rule	هر قاعده
 	Any script	هر خط نوشتاری
 	Apply to all like this	اعمال به همهٔ موارد مشابه
-	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	برنامه‌ها فهرست قلم‌های خود را نگه می‌دارند. اگر قلمی در منوی قلم برنامه نیست، دوبار دیده می‌شود یا نادرست به نظر می‌رسد، پاک‌سازی حافظهٔ نهان قلم آن برنامه معمولاً کمک می‌کند. پرونده‌های نهان به سطل بازیافت می‌روند و قلم‌ها دست‌نخورده می‌مانند.
-	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	برنامه‌ها فهرست قلم‌های خود را نگه می‌دارند. اگر قلمی در منوی قلم برنامه نیست، دوبار دیده می‌شود یا نادرست به نظر می‌رسد، پاک‌سازی حافظهٔ نهان قلم آن برنامه معمولاً کمک می‌کند. پرونده‌های نهان به زباله‌دان می‌روند و قلم‌ها دست‌نخورده می‌مانند.
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	برنامه‌ها فهرست قلم‌های خود را نگه می‌دارند. اگر قلمی در منوی قلم برنامه نیست، دوبار دیده می‌شود یا نادرست به نظر می‌رسد، پاک‌سازی حافظهٔ نهان قلم آن برنامه معمولاً کمک می‌کند. پرونده‌های حافظهٔ نهان به سطل بازیافت می‌روند و قلم‌ها دست‌نخورده می‌مانند.
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	برنامه‌ها فهرست قلم‌های خود را نگه می‌دارند. اگر قلمی در منوی قلم برنامه نیست، دوبار دیده می‌شود یا نادرست به نظر می‌رسد، پاک‌سازی حافظهٔ نهان قلم آن برنامه معمولاً کمک می‌کند. پرونده‌های حافظهٔ نهان به زباله‌دان می‌روند و قلم‌ها دست‌نخورده می‌مانند.
 	Arabic	عربی
 	Arabic and Latin	عربی و لاتین
 	Armenian	ارمنی
@@ -139,7 +139,7 @@
 	Choose Folder…	انتخاب پوشه…
 	Choose the Standard Font Folder	انتخاب پوشهٔ استاندارد قلم
 	Class	رده
-	Clean	پاک
+	Clean	پاک‌سازی
 	Clean Font Caches	پاک‌سازی حافظه‌های نهان قلم
 	Clean Font Caches…	پاک‌سازی حافظه‌های نهان قلم…
 	Clear Comparison	پاک کردن مقایسه
@@ -172,16 +172,16 @@
 	Condensed	فشرده
 	Conflict	تعارض
 	contains	شامل است
-	Contextual alternates	شکل‌های جایگزین بافتی
-	Contextual ligatures	لیگاتورهای بافتی
-	Contextual swashes	حروف تزئینی بافتی
+	Contextual alternates	شکل‌های جایگزین وابسته به بافت
+	Contextual ligatures	لیگاتورهای وابسته به بافت
+	Contextual swashes	حروف تزئینی وابسته به بافت
 	Copied the CSS @font-face rules	قواعد CSS ‏@font-face کپی شدند
 	Copied {fonts} and {licences} of {collection} to {folder}.	{fonts} و {licences} از {collection} در {folder} کپی شد.
 	Copied {fonts} of {collection} to {folder}.	{fonts} از {collection} در {folder} کپی شد.
 	Copied “{text}”	«{text}» کپی شد
 	Copy all its fonts into the import folder, together	کپی یکجای همهٔ قلم‌های آن در پوشهٔ واردات
 	Copy Character	کپی نویسه
-	Copy Code Point	کپی کدنقطه
+	Copy Code Point	کپی نقطهٔ کد
 	Copy CSS	کپی CSS
 	Copy CSS @font-face	کپی CSS ‏@font-face
 	Copy Family Name	کپی نام خانواده
@@ -204,12 +204,12 @@
 	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	مدیر قلم Craft، ‏{family} ({size}) را از {source} دانلود و هر پرونده را پیش از استفاده بررسی می‌کند.
 	CSS for the axis values	CSS برای مقادیر محورها
 	CSS for the ticked features	CSS برای ویژگی‌های علامت‌خورده
-	Currency	پول
+	Currency	نمادهای پولی
 	Cyrillic	سیریلیک
 	Damaged	آسیب‌دیده
 	Damaged files	پرونده‌های آسیب‌دیده
 	Date added	تاریخ افزودن
-	Dates and rankings, above all in languages that write ordinals with raised letters.	تاریخ‌ها و رتبه‌بندی، به‌ویژه در زبان‌هایی که ترتیب را با حروف بالانشین می‌نویسند.
+	Dates and rankings, above all in languages that write ordinals with raised letters.	تاریخ‌ها و رتبه‌بندی‌ها، به‌ویژه در زبان‌هایی که اعداد ترتیبی را با حروف بالانشین می‌نویسند.
 	days ago	روز پیش
 	Deactivate	غیرفعال‌سازی
 	Deactivate All	غیرفعال‌سازی همه
@@ -226,13 +226,13 @@
 	Delete {n} duplicate font file?	{n} پروندهٔ تکراری قلم حذف شود؟
 	Delete {n} Ticked File…	حذف {n} پروندهٔ علامت‌خورده…
 	Deleted {n} file.	{n} پرونده حذف شد.
-	Denominators	مخرج‌ها
+	Denominators	مخرج‌های کسر
 	Designed by {designer}	طراحی‌شده توسط {designer}
 	Designer	طراح
 	Designer: {name}	طراح: {name}
 	Details of {family}	جزئیات {family}
 	Details tabs	زبانه‌های جزئیات
-	Devanagari	دیوناگری
+	Devanagari	دواناگری
 	Discretionary ligatures	لیگاتورهای اختیاری
 	Display	نمایشی
 	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	متن نمایشی و نقل‌قول برجسته، جایی که علامت‌های نقل‌قول و خط تیره در حاشیه، لبه را نامنظم می‌کنند.
@@ -292,11 +292,11 @@
 	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	ویژگی‌ها کلیدهای درون پروندهٔ قلم‌اند. یکی را انتخاب کنید تا کاربردش را بدانید، سپس برای دیدن تغییر علامت بزنید.
 	File format	قالب پرونده
 	File size	اندازه فایل
-	Filters	پالایه‌ها
+	Filters	فیلترها
 	Filters set	فیلترها تنظیم شده‌اند
 	Find a glyph	یافتن گلیف
 	Find a language	یافتن زبان
-	Flattened accents	اعراب تخت‌شده
+	Flattened accents	نشانه‌های تخت‌شدهٔ بالای حروف
 	Folder: {name}	پوشه: {name}
 	Folders	پوشه‌ها
 	Folders rescanned	پوشه‌ها دوباره پویش شدند
@@ -356,10 +356,10 @@
 @id	fontsBrowse.cards	خانواده‌ها
 @id	fontsBrowse.cardSample	نمونه
 @id	fontsBrowse.category	دسته
-@id	fontsBrowse.filters	پالایه‌ها
+@id	fontsBrowse.filters	فیلترها
 @id	fontsBrowse.installed	نصب‌شده
 @id	fontsBrowse.language	زبان
-@id	fontsBrowse.numerals	اعداد
+@id	fontsBrowse.numerals	ارقام
 @id	fontsBrowse.remove	حذف
 @id	fontsBrowse.sample	نمونه
 @id	fontsBrowse.sampleText	متن نمونه
@@ -486,7 +486,7 @@
 	Justify, Last Line Centred	دوطرف‌تراز، خط آخر وسط‌چین
 	Kana for horizontal text	کانا برای متن افقی
 	Kana for vertical text	کانا برای متن عمودی
-	Kannada	کانادا
+	Kannada	کنادا
 	Katakana	کاتاکانا
 	Keep both: copy the new one with a number after its name	حفظ هر دو: کپی مورد جدید با شماره پس از نامش
 	Keep fonts in Craft apps only	نگه‌داشتن قلم‌ها فقط در برنامه‌های Craft
@@ -498,7 +498,7 @@
 	Kind of date	نوع تاریخ
 	Languages · {n}	زبان‌ها · {n}
 	Lao	لائوسی
-	Large x-height	ارتفاع زیاد حروف کوچک
+	Large x-height	ارتفاع زیاد بدنهٔ حروف کوچک
 	Latin	لاتین
 	Laying out the pages…	در حال صفحه‌آرایی…
 	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	برای استفاده از سرور مجموعه، {address}، خالی بگذارید. پیش‌نمایش‌ها از این سرور می‌آیند و نصب‌ها ابتدا آن را امتحان می‌کنند.
@@ -514,7 +514,7 @@
 	Library toolbar	نوار ابزار کتابخانه
 	Licence	مجوز
 	Licence text	متن مجوز
-	Ligatures & contextual	لیگاتورها و شکل‌های بافتی
+	Ligatures & contextual	لیگاتورها و شکل‌های وابسته به بافت
 	Light	نازک
 	Line-end alternates	جایگزین‌های پایان خط
 	Lining figures	ارقام هم‌ارتفاع
@@ -526,7 +526,7 @@
 	Looking for installed fonts…	در حال جست‌وجوی قلم‌های نصب‌شده…
 	Looks	ظاهر
 	Lower-Case Alphabet	الفبای حروف کوچک
-	Mac suitcase	مجموعهٔ قلم مک
+	Mac suitcase	پروندهٔ قلم مک (Suitcase)
 	macOS font database	پایگاه دادهٔ قلم macOS
 	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	بستهٔ قلم وب {collection} در {folder} ساخته شد: {fonts} به‌صورت WOFF2 و قواعد @font-face آن‌ها در fonts.css.
 	Main script	خط نوشتاری اصلی
@@ -541,9 +541,9 @@
 	Math	ریاضی
 	Math Symbols	نمادهای ریاضی
 	Mathematical Greek	یونانی ریاضی
-	Mathematical notation, and text that puts accents over i and j.	نمادگذاری ریاضی و متنی با اعراب بالای i و j.
+	Mathematical notation, and text that puts accents over i and j.	نمادگذاری ریاضی و متن‌هایی که بالای i و j نشانه می‌گذارند.
 	Maths	ریاضی
-	Maths script sizes	اندازه‌های خط ریاضی
+	Maths script sizes	اندازه‌های بالانویس و زیرنویس ریاضی
 	Microsoft Office	Microsoft Office
 	Missing letters	حروف ناموجود
 	Missing {n} character	{n} نویسهٔ ناموجود
@@ -554,9 +554,9 @@
 	More actions for {family}	کنش‌های بیشتر برای {family}
 	More install all options	گزینه‌های بیشتر نصب همه
 	More install options	گزینه‌های بیشتر نصب
-	Most styles	بیشترین سبک
-	Move Earlier in Comparison	انتقال به جلوتر در مقایسه
-	Move Later in Comparison	انتقال به عقب‌تر در مقایسه
+	Most styles	بیشترین تعداد سبک
+	Move Earlier in Comparison	انتقال به جایگاه قبلی در مقایسه
+	Move Later in Comparison	انتقال به جایگاه بعدی در مقایسه
 	Move to Recycle Bin	انتقال به سطل بازیافت
 	Move to Trash	انتقال به زباله‌دان
 	Move to Trash…	انتقال به زباله‌دان…
@@ -632,11 +632,11 @@
 	Numbered callouts, steps and labels in diagrams.	برچسب‌های توضیحی شماره‌دار، مراحل و برچسب‌های نمودارها.
 	Numbers	اعداد
 	Numbers in running text, where even spacing reads better than aligned columns.	اعداد در متن جاری، جایی که فاصلهٔ یکنواخت خواناتر از ستون‌های تراز است.
-	Numerals	اعداد
+	Numerals	ارقام
 	Numerals and Punctuation	ارقام و نشانه‌گذاری
-	Numerators	صورت‌ها
+	Numerators	صورت‌های کسر
 	Odia	اودیا
-	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters.	در حالت خاموش، از همهٔ قلم‌ها و موارد اخیر حذف می‌شوند مگر ردهٔ آن‌ها را در فیلترها انتخاب کنید.
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters.	در حالت خاموش، در «همهٔ قلم‌ها» و «تازه‌افزوده‌ها» نمایش داده نمی‌شوند، مگر دستهٔ آن‌ها را در فیلترها انتخاب کنید.
 	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	در حالت خاموش، از همهٔ قلم‌ها و شمارش‌ها حذف می‌شوند. قلم‌های پوشه‌های شما همچنان نمایش می‌یابند.
 	Off lists each style on its own, named by family and style.	در حالت خاموش، هر سبک با نام خانواده و سبک جداگانه فهرست می‌شود.
 	Off, the report shows only when something went wrong.	در حالت خاموش، گزارش فقط هنگام بروز مشکل نمایش می‌یابد.
@@ -647,11 +647,11 @@
 	Only folders can be added to the library.	فقط پوشه‌ها به کتابخانه افزوده می‌شوند.
 	Only fonts with every character	فقط قلم‌های دارای همهٔ نویسه‌ها
 	Only in Craft apps: {reason}	فقط در برنامه‌های Craft: {reason}
-	Optical edges	لبه‌های نوری
-	Optical left edge	لبهٔ نوری چپ
-	Optical right edge	لبهٔ نوری راست
-	Optical size	اندازهٔ نوری
-	Optical size range	بازهٔ اندازهٔ نوری
+	Optical edges	لبه‌های بصری
+	Optical left edge	لبهٔ بصری چپ
+	Optical right edge	لبهٔ بصری راست
+	Optical size	اندازهٔ اپتیکی
+	Optical size range	بازهٔ اندازهٔ اپتیکی
 	Ornaments	تزئینات
 	Page {n} of {count}	صفحهٔ {n} از {count}
 	Partly active	تا حدی فعال
@@ -681,7 +681,7 @@
 	Proportional kana	کانای متناسب
 	Proportional vertical spacing	فاصله‌گذاری عمودی متناسب
 	Proportional widths	عرض‌های متناسب
-	Punctuation spacing in context	فاصله‌گذاری بافتی نشانه‌ها
+	Punctuation spacing in context	فاصله‌گذاری نشانه‌ها بر اساس بافت
 	Put back {n} file.	{n} پرونده بازگردانده شد.
 @plural	Put back {n} file.|Put back {n} files.	{n} پرونده بازگردانده شد.|{n} پرونده بازگردانده شد.
 	Put imported fonts into a new collection (“Imported” with the date)	قرار دادن قلم‌های واردشده در مجموعهٔ جدید («واردشده» با تاریخ)
@@ -694,7 +694,7 @@
 	Read the font again (it may have changed)	خواندن دوبارهٔ قلم (شاید تغییر کرده باشد)
 	Reading fonts: {done} of {total}	در حال خواندن قلم‌ها: {done} از {total}
 	Reading the axes	در حال خواندن محورها
-	Recently Added	اخیراً افزوده‌شده
+	Recently Added	تازه‌افزوده‌ها
 	Recently added	تازه‌افزوده‌ها
 	Recently Used	اخیراً استفاده‌شده
 	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	دستور پخت و اندازه‌گیری با حروف درشت، جایی که کسر عمودی خواناتر از کسر مورب است.
@@ -725,7 +725,7 @@
 	Reset Preview	بازنشانی پیش‌نمایش
 	Reset Text	بازنشانی متن
 	Reset to defaults	بازنشانی به پیش‌فرض‌ها
-	Resize details	تغییر اندازهٔ جزئیات
+	Resize details	تغییر اندازهٔ پنل جزئیات
 	Resize sample bar	تغییر اندازهٔ نوار نمونه
 	Resize sidebar	تغییر اندازهٔ نوار کناری
 	Resolve Duplicates…	حل تکراری‌ها…
@@ -799,7 +799,7 @@
 	Slashed zero	صفر خط‌خورده
 	Slow	آهسته
 	Small capitals	حروف بزرگ کوچک‌اندازه
-	Small x-height	ارتفاع کم حروف کوچک
+	Small x-height	ارتفاع کم بدنهٔ حروف کوچک
 	Smaller	کوچک‌تر
 	Smart filter	فیلتر هوشمند
 	Smart filter: {name}	فیلتر هوشمند: {name}
@@ -832,15 +832,15 @@
 	Swaps characters for small lowered forms the designer drew for the purpose.	نویسه‌ها را با شکل‌های کوچک پایین‌نشین که طراح برای این منظور کشیده جایگزین می‌کند.
 	Swaps characters for small raised forms the designer drew for the purpose.	نویسه‌ها را با شکل‌های کوچک بالانشین که طراح برای این منظور کشیده جایگزین می‌کند.
 	Swaps Greek letters for the forms used in mathematics.	حروف یونانی را با شکل‌های مورد استفاده در ریاضی جایگزین می‌کند.
-	Swaps i and j for forms without their dot, so an accent can sit in its place.	حروف i و j را بی‌نقطه می‌کند تا اعراب جای نقطه بنشیند.
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	حروف i و j را با شکل‌های بی‌نقطه جایگزین می‌کند تا نشانه‌ای بالای حرف در جای نقطه قرار گیرد.
 	Swaps in a different form for the last letter of a line.	شکل حرف آخر خط را عوض می‌کند.
 	Swaps in a group of alternate shapes the designer made into one set.	گروهی از شکل‌های جایگزین را که طراح در یک مجموعه قرار داده اعمال می‌کند.
 	Swaps in alternate shapes the designer drew for some characters.	شکل‌های جایگزینی را که طراح برای برخی نویسه‌ها کشیده اعمال می‌کند.
 	Swaps in an alternate shape for one character or a few related ones.	شکل جایگزین یک نویسه یا چند نویسهٔ مرتبط را اعمال می‌کند.
 	Swaps in capitals drawn for large sizes, often finer than the text capitals.	حروف بزرگی را به کار می‌برد که برای اندازه‌های درشت طراحی شده و اغلب ظریف‌تر از حروف متن‌اند.
-	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	اعراب تخت‌تر برای حروف بزرگ به کار می‌برد تا حروف اعراب‌دار زیر خط بالا جا بگیرند.
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	برای حروف بزرگ، نشانه‌های بالای آن‌ها را با شکل‌های تخت‌تر جایگزین می‌کند تا حروف نشانه‌دار زیر خط بالا جا بگیرند.
 	Swaps in flourished letters only where the letters around them leave room.	حروف تزئینی را فقط جایی به کار می‌برد که حروف اطراف جا بگذارند.
-	Swaps in forms of maths symbols drawn for small raised and lowered positions.	شکل‌های نمادهای ریاضی مناسب جایگاه‌های کوچک بالا و پایین را به کار می‌برد.
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	شکل‌های نمادهای ریاضی را که برای اندازهٔ کوچک در بالانویس و زیرنویس طراحی شده‌اند به کار می‌برد.
 	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	شکل‌های حروف‌چینی چینی، ژاپنی یا کره‌ای، مانند عرض، فاصله یا شکل‌های متن عمودی را به کار می‌برد.
 	Swaps in letter shapes from older printing, such as the long s.	شکل‌های حروف چاپ قدیمی مانند s بلند را به کار می‌برد.
 	Swaps in letters with long, flourished strokes.	حروف با خطوط بلند و تزئینی را به کار می‌برد.
@@ -906,14 +906,14 @@
 	The system says the font file is damaged.	سیستم اعلام می‌کند پروندهٔ قلم آسیب دیده است.
 	the tables disagree on how many glyphs there are	جدول‌ها دربارهٔ تعداد گلیف‌ها توافق ندارند
 	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.	پرونده‌های علامت‌خورده آخرین نسخهٔ {fonts} را دارند. برای حفظ، علامت یک نسخه از هرکدام را بردارید.
-	the units per em, {units}, are out of range	واحدهای هر اِم، {units}، خارج از محدوده است
+	the units per em, {units}, are out of range	تعداد واحدها در هر اِم، {units}، خارج از محدوده است
 	the {first} and {second} tables share bytes	جدول‌های {first} و {second} بایت‌های مشترک دارند
 	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	متغیر محیطی {name} نشانی غیرقابل‌استفاده‌ای تعیین کرده: {address}. تا تغییر یا حذف آن پیش‌نمایش نمایش داده نمی‌شود.
 	the {table} table can't be read	خواندن جدول {table} ممکن نیست
 	the {table} table is missing	جدول {table} موجود نیست
 	the {table} table lies outside the file	جدول {table} خارج از پرونده است
 	Their system fonts and the font store's fonts stay where they are.	قلم‌های سیستم و مخزن قلم آن‌ها در محل خود می‌مانند.
-	there is no backup to restore	پشتیبانی برای بازیابی وجود ندارد
+	there is no backup to restore	نسخهٔ پشتیبان برای بازیابی وجود ندارد
 	These are the fonts on this computer	این‌ها قلم‌های روی این رایانه‌اند
 	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.	این پرونده‌ها برای همیشه از دیسک حذف می‌شوند. به سطل بازیافت نمی‌روند و این کار واگردپذیر نیست.
 	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.	این پرونده‌ها برای همیشه از دیسک حذف می‌شوند. به زباله‌دان نمی‌روند و این کار واگردپذیر نیست.
@@ -932,18 +932,18 @@
 	This glyph has no character of its own, so it can't be copied as text.	این گلیف نویسهٔ اختصاصی ندارد، پس به‌صورت متن کپی نمی‌شود.
 	This installation of FontCraft can't start at sign-in.	این نصب FontCraft نمی‌تواند هنگام ورود آغاز شود.
 	This style	این سبک
-	This value doesn't fit the field.	این مقدار در فیلد جا نمی‌گیرد.
+	This value doesn't fit the field.	این مقدار با نوع این فیلد سازگار نیست.
 	Tibetan	تبتی
 	Tick All but the Oldest Copy	علامت‌زدن همه به‌جز قدیمی‌ترین نسخه
 	Tick it and compare Without and With to see what it changes.	علامت بزنید و «بدون» و «با» را مقایسه کنید تا تغییر را ببینید.
 	Tick the caches to clean.	حافظه‌های نهان موردنظر برای پاک‌سازی را علامت بزنید.
-	Tightly spaced headlines in capitals with accented letters.	تیترهای فشرده با حروف بزرگ اعراب‌دار.
+	Tightly spaced headlines in capitals with accented letters.	تیترهای با فاصلهٔ عمودی کم و حروف بزرگِ دارای نشانه‌های بالای حرف.
 	Tiles	کاشی‌ها
 	Titling	حروف عنوان
 	Together with petite capitals, to set a word all in petite capitals.	همراه حروف بزرگ بسیار کوچک‌اندازه، برای نوشتن همهٔ واژه با آن‌ها.
 	Together with small capitals, to set a word or an acronym all in small capitals.	همراه حروف بزرگ کوچک‌اندازه، برای نوشتن واژه یا سرواژه با آن‌ها.
-	Toggle Active	تغییر وضعیت فعال
-	Toggle Favourite	تغییر علاقه‌مندی
+	Toggle Active	تغییر وضعیت فعال‌سازی
+	Toggle Favourite	تغییر وضعیت علاقه‌مندی
 	Too large to preview	بیش از حد بزرگ برای پیش‌نمایش
 	Traditional forms	شکل‌های سنتی
 	Traditional name forms	شکل‌های سنتی نام
@@ -989,7 +989,7 @@
 	Vertical forms for rotation	شکل‌های عمودی برای چرخش
 	Vertical kerning	کرنینگ عمودی
 	Vertical kerning for proportional forms	کرنینگ عمودی شکل‌های متناسب
-	Vertical punctuation spacing in context	فاصله‌گذاری بافتی نشانه‌های عمودی
+	Vertical punctuation spacing in context	فاصله‌گذاری نشانه‌های عمودی بر اساس بافت
 	Very high	بسیار زیاد
 	Very large	بسیار بزرگ
 	Very small	بسیار کوچک
@@ -1006,7 +1006,7 @@
 	Where should imported fonts go?	قلم‌های واردشده کجا بروند؟
 	Wide	پهن
 	Widen	عریض کردن
-	Widen Details	عریض کردن جزئیات
+	Widen Details	پهن‌تر کردن پنل جزئیات
 	Windows Font Cache service	سرویس حافظهٔ نهان قلم Windows
 	With {tag}	با {tag}
 	Without {tag}	بدون {tag}

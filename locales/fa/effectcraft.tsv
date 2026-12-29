@@ -265,7 +265,7 @@
 	Cineon Converter	مبدل Cineon
 	Classic 3D	سه‌بعدی کلاسیک
 	Classic Color Burn	سوزاندن رنگ کلاسیک
-	Classic Color Dodge	جا خالی دادن رنگ کلاسیک
+	Classic Color Dodge	روشن‌کردن رنگ کلاسیک
 	Classic Difference	تفاضل کلاسیک
 	Clear list	پاک کردن فهرست
 	Clear Recent Footage	پاک کردن رسانه‌های اخیر
@@ -836,7 +836,7 @@
 	Line Sweep	جاروب خطی
 	Linear (1.0 Gamma)	خطی (گامای ۱٫۰)
 	Linear Color Key	کلید رنگ خطی
-	Linear Dodge	جا خالی دادن خطی
+	Linear Dodge	روشن‌سازی خطی
 	Linear Wipe	گذار خطی
 	Linearize working space	خطی کردن فضای کاری
 	Link Focus Distance to Layer	پیوند فاصلهٔ فوکوس به لایه
@@ -1285,7 +1285,7 @@
 	Reveal Properties with Animation	نمایان کردن ویژگی‌های دارای پویانمایی
 	Reveal Properties with Keyframes	نمایان کردن ویژگی‌های دارای فریم کلیدی
 	Reveal Source Text In Timeline	نمایان کردن متن منبع در خط زمان
-	Reverb	پژواک
+	Reverb	طنین
 	Revert All	بازگردانی همه
 	RGB Straight	RGB مستقیم
 	RGB Threshold	آستانهٔ RGB
@@ -1526,7 +1526,7 @@
 	Still...	تصویر ثابت...
 	Stop playback to pick	برای انتخاب، پخش را متوقف کنید
 	Stop Tracking	توقف ردیابی
-	Stop {} at {}°	توقف {} در {}°
+	Stop {} at {}°	ایستگاه {} در {}°
 	Stored in: {}	ذخیره در: {}
 	Stored, but not used by EffectCraft yet	ذخیره‌شده، اما هنوز در EffectCraft استفاده نمی‌شود
 	Straight	صاف

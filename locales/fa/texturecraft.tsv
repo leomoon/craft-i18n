@@ -114,7 +114,7 @@
 	Albedo Dark Range Threshold	آستانهٔ محدودهٔ تیرهٔ آلبدو
 	Aligned	هم‌راستا
 	Aligned: the offset set by the first stroke is kept. V + click sets a new source.	هم‌راستا: افست تعیین‌شده با نخستین رد قلم‌مو حفظ می‌شود. V + کلیک منبع جدیدی تعیین می‌کند.
-	Alignment and culling	هم ترازی و حذف
+	Alignment and culling	هم‌راستایی و حذف وجه‌ها
 	All Axis	همهٔ محورها
 	All channels	همه کانال ها
 	All files ({count})	همه فایل ها ({count})
@@ -186,7 +186,7 @@
 	Attributes	ویژگی‌ها
 	Author URL	آدرس نویسنده
 	Auto detect color spaces	تشخیص خودکار فضاهای رنگی
-	Auto GPU memory budget	بودجه حافظه GPU خودکار
+	Auto GPU memory budget	بودجهٔ خودکار حافظهٔ GPU
 	Auto Tonemapping	نگاشت تُن خودکار
 	Auto Tonemapping (per UV Tile)	نگاشت تُن خودکار (برای هر کاشی UV)
 	Auto-rebake {map}	پخت مجدد خودکار {map}
@@ -330,7 +330,7 @@
 	Cannot remove the default library.	نمی توان کتابخانه پیش فرض را حذف کرد.
 	Capsule	کپسول
 	Cast shadows	سایه انداختن
-	Cast shadows settings	تنظیمات سایه‌ها
+	Cast shadows settings	تنظیمات سایه‌اندازی
 	Cavities	حفره ها
 	Cell size (texels at 2K)	اندازه سلول (تکسل در 2K)
 	Cells	سلول ها
@@ -383,7 +383,7 @@
 	Click the first point (Path tool)	روی نقطه اول کلیک کنید (ابزار مسیر)
 	Click the mesh to pick its material into the brush	روی مش کلیک کنید تا متریال آن برای قلم‌مو برداشته شود
 	Click the mesh to place the decal	برای قرار دادن عکس‌برگردان، روی مش کلیک کنید
-	Click the model to place the symmetry plane there (Esc cancels)	برای قرار دادن صفحه تقارن روی مدل کلیک کنید (Esc لغو می شود)
+	Click the model to place the symmetry plane there (Esc cancels)	روی مدل کلیک کنید تا صفحهٔ تقارن در همان نقطه قرار گیرد (Esc لغو می‌کند)
 	Click, then press the new shortcut (Esc cancels)	کلیک کنید و میان‌بر جدید را بزنید (Esc لغو می‌کند)
 	Click: turn this channel on or off. Alt+click: this channel only	کلیک کنید: این کانال را روشن یا خاموش کنید. Alt+click: فقط این کانال
 	Clone on {layer}	همانندسازی روی {layer}
@@ -436,7 +436,7 @@
 	Compare mask	ماسک مقایسه
 	Compiling GPU shaders… {done} of {total}	در حال کامپایل سایه‌زن‌های GPU… {done} از {total}
 	Compositing	ترکیب کردن
-	Compute tangent space per fragment	محاسبه فضای مماس در هر قطعه
+	Compute tangent space per fragment	محاسبهٔ فضای مماس برای هر فرگمنت
 	Compute the tangent space of normal maps per pixel instead of per vertex	فضای مماس نقشه های نرمال را در هر پیکسل به جای هر رأس محاسبه کنید
 	Configuration	پیکربندی
 	Configuration file	فایل پیکربندی
@@ -455,7 +455,7 @@
 	Contrast Luminosity	کنتراست و روشنایی
 	Contrast/Luminosity	کنتراست/روشنایی
 	Controls how strongly transmissive surfaces bend light. When the checkbox below is on, it also controls dielectric reflectance.	میزان شکست نور در سطوح عبوردهندهٔ نور را کنترل می‌کند. وقتی گزینهٔ زیر فعال باشد، بازتابندگی دی‌الکتریک را نیز کنترل می‌کند.
-	Converted map list	لیست نقشه تبدیل شده
+	Converted map list	فهرست نقشه‌های تبدیل‌شده
 	Converted maps	نقشه های تبدیل شده
 	Convex Edge Influence	تأثیر لبهٔ محدب
 	Convex edges and cavities.	لبه‌های محدب و حفره‌ها.
@@ -703,7 +703,7 @@
 	Environment map	نقشه محیطی
 	Environment map color space	فضای رنگی نقشه محیطی
 	Environment opacity	ماتی محیط
-	Environment rotation	چرخش محیطی
+	Environment rotation	چرخش محیط
 	Environment settings	تنظیمات محیطی
 	Environment: {name}	محیط: {name}
 	Environments	محیط ها
@@ -734,7 +734,7 @@
 	Export templates	قالب‌های خروجی‌گیری
 	Export textures	خروجی‌گیری بافت
 	Export Textures...	خروجی‌گیری بافت...
-	Export the selected template (.json)	خروجی‌گیری قالب انتخابی (json.)
+	Export the selected template (.json)	خروجی‌گیری قالب انتخابی (.json)
 	Export USD asset	دارایی USD را صادر کنید
 	Export {row}	خروجی‌گیری {row}
 	Exported mesh to {path}	مش به {path} خروجی گرفته شد
@@ -972,7 +972,7 @@
 	Image Input	ورودی تصویر
 	Image inputs	ورودی های تصویر
 	Image: {name}	تصویر: {name}
-	Import a template (.json)	وارد کردن یک الگو (json.)
+	Import a template (.json)	وارد کردن یک الگو (.json)
 	Import an image (File > Import resources) to project it onto the mesh.	تصویری را از «فایل > وارد کردن منابع» وارد کنید تا روی مش نگاشت شود.
 	Import baked maps	وارد کردن نقشه‌های پخت‌شده
 	Import cameras	وارد کردن دوربین
@@ -1005,7 +1005,7 @@
 	Input high	ورودی بالا
 	Input Image	تصویر ورودی
 	Input low	ورودی کم
-	Input map list	لیست نقشه ورودی
+	Input map list	فهرست نقشه‌های ورودی
 	Input maps	نقشه های ورودی
 	Insert a variable	یک متغیر درج کنید
 	Instance	نمونه
@@ -1016,7 +1016,7 @@
 	Intensive	سنگین
 	INTERFACE OPTIONS	گزینه های رابط
 	Interface scale	مقیاس رابط
-	Intersection: fill polygons the rectangle touches	تقاطع: پر کردن چند ضلعی که مستطیل لمس می کند
+	Intersection: fill polygons the rectangle touches	تقاطع: چندضلعی‌هایی را پر کنید که مستطیل با آن‌ها تماس دارد
 	Interstice X	فاصلهٔ بین اجزا در X
 	Interstice X random	تصادفی‌سازی فاصلهٔ بین اجزا در X
 	Interstice Y	فاصلهٔ بین اجزا در Y
@@ -1125,13 +1125,13 @@
 	Low poly mesh ({suffix})	مش کم‌چندضلعی ({suffix})
 	Low Poly Mesh Suffix	پسوند مش کم‌چندضلعی
 	Low-resolution material preview	پیش‌نمایش متریال با وضوح پایین
-	Lower	پایین تر
+	Lower	کمتر
 	Lower or equal	کمتر یا مساوی
 	Lum	روشنایی
 	Luma	روشنایی
 	Luminance by number	روشنایی بر اساس شماره
-	Luminance by scale	درخشندگی بر اساس مقیاس
-	Luminance random	درخشندگی تصادفی
+	Luminance by scale	روشنایی بر اساس مقیاس
+	Luminance random	روشنایی تصادفی
 	Mackerel sky	آسمان با ابرهای پولکی
 	Made by the ArtCraft team and community.	ساخته شده توسط تیم و انجمن ArtCraft.
 	Magenta / green	سرخابی / سبز
@@ -1154,7 +1154,7 @@
 	Mask Editor: Edge wear	ویرایشگر ماسک: سایش لبه
 	Mask effects	جلوه های ماسک
 	Mask fill	پر کردن ماسک
-	Mask Outline	طرح کلی ماسک
+	Mask Outline	دورخط ماسک
 	Mask Threshold	آستانه ماسک
 	Mask value (gray)	مقدار ماسک (خاکستری)
 	Mask with height	ماسک با ارتفاع
@@ -1237,9 +1237,9 @@
 	Min Occluder Distance	حداقل فاصله مسدود کننده
 	Minimum size (%)	حداقل اندازه (%)
 	Mirror across	قرینه‌سازی نسبت به
-	Mirror Axis X	آینه محور X
-	Mirror Axis Y	آینه محور Y
-	Mirror Corner	گوشه آینه
+	Mirror Axis X	قرینه‌سازی محور X
+	Mirror Axis Y	قرینه‌سازی محور Y
+	Mirror Corner	قرینه‌سازی گوشه
 	Mirror symmetry	تقارن آینه ای
 	Miscellaneous	متفرقه
 	missing	گم‌شده
@@ -1297,7 +1297,7 @@
 	No resource is outdated	همهٔ منابع به‌روز هستند
 	No resources match the filters	هیچ منبعی با فیلترها مطابقت ندارد
 	No saved layouts	هیچ طرح بندی ذخیره شده ای وجود ندارد
-	No saved presets	از پیش تنظیم ذخیره شده وجود ندارد
+	No saved presets	پیش‌تنظیم ذخیره‌شده‌ای وجود ندارد
 	No session log file is available	هیچ فایل گزارش جلسه در دسترس نیست
 	No source file	بدون فایل منبع
 	No Tiling	بدون کاشی کاری
@@ -1394,8 +1394,8 @@
 	Optional channels add a clear coat (Coat weight, Coat roughness, Coat normal), sheen (Sheen weight, color, roughness), anisotropy (Anisotropy level, angle), subsurface scattering (Scattering weight) and transmission (Transmission).	کانال‌های اختیاری، روکش شفاف (وزن روکش، زبری روکش، نرمال روکش)، درخشش پارچه (وزن، رنگ و زبری درخشش)، ناهمسانگردی (میزان و زاویهٔ ناهمسانگردی)، پراکندگی زیرسطحی (وزن پراکندگی) و عبور نور (عبور نور) را اضافه می‌کنند.
 	Optional prefix/path...	پیشوند/مسیر اختیاری...
 	Orbit	چرخش مداری
-	Orbit (3D view)	مدار (نمای سه بعدی)
-	Orbit: press and drag to turn the view around the model	مدار: برای چرخاندن نما در اطراف مدل، فشار دهید و بکشید
+	Orbit (3D view)	چرخش مداری (نمای سه‌بعدی)
+	Orbit: press and drag to turn the view around the model	چرخش مداری: برای چرخاندن نما دور مدل، فشار دهید و بکشید
 	Orthographic	نمای عمودنگار
 	Other...	دیگر...
 	Out	بیرون
@@ -1407,7 +1407,7 @@
 	Output high	خروجی بالا
 	Output low	خروجی کم
 	Output map	نقشه خروجی
-	Output map list	لیست نقشه خروجی
+	Output map list	فهرست نقشه‌های خروجی
 	Output maps	نقشه های خروجی
 	Output Settings	تنظیمات خروجی
 	Output Size	اندازه خروجی
@@ -1460,7 +1460,7 @@
 	Paste effect	چسباندن افکت
 	Paste layer(s)	چسباندن لایه(های)
 	Path trace on the processor instead of the graphics card (slower)	ردیابی مسیر روی پردازنده به جای کارت گرافیک (آهسته تر)
-	Path: add a point; on the curve it inserts one	مسیر: یک نقطه اضافه کنید. روی منحنی یکی را وارد می کند
+	Path: add a point; on the curve it inserts one	مسیر: افزودن نقطه؛ روی منحنی، نقطه‌ای در آن درج می‌شود
 	Path: apply it with the brush	مسیر: آن را با قلم‌مو اعمال کنید
 	Path: cancel it	مسیر: آن را لغو کنید
 	Path: click adds a point, click the curve inserts one, drag moves it, Enter applies, Esc cancels	مسیر: کلیک، نقطه‌ای اضافه می‌کند؛ کلیک روی منحنی، نقطه‌ای در آن درج می‌کند؛ کشیدن، نقطه را جابه‌جا می‌کند؛ Enter اعمال می‌کند و Esc لغو می‌کند
@@ -1595,13 +1595,13 @@
 	Refresh resources	منابع را به روز کنید
 	Reimport Mesh	مش را مجدد وارد کنید
 	Reimport mesh	مش را دوباره وارد کنید
-	Relative to Bounding Box	نسبت به جعبه مرزی
+	Relative to Bounding Box	نسبت به کادر محیطی
 	Relative to Low Mesh	نسبت به مش کم‌چندضلعی
 	Relative to Low Mesh (per UV Tile)	نسبت به مش کم‌چندضلعی (برای هر کاشی UV)
 	Relative to Min/Max	نسبت به حداقل/حداکثر
 	Relative to Min/Max (per UV Tile)	نسبت به حداقل/حداکثر (برای هر کاشی UV)
 	Relative to Ray Distances	نسبت به فاصله های پرتو
-	Relative to the bounding box diagonal.	نسبت به مورب جعبه مرزی.
+	Relative to the bounding box diagonal.	نسبت به قطر کادر محیطی.
 	Release Notes	یادداشت های انتشار
 	Remove Cage	حذف قفس
 	Remove channel	حذف کانال
@@ -1695,7 +1695,7 @@
 	Return to Painting Mode	به حالت نقاشی برگردید
 	Return to the preset's view	به نمای پیش‌تنظیم برگردید
 	Return to this step	به این مرحله برگردید
-	Reverse rendering order	ترتیب رندر معکوس
+	Reverse rendering order	معکوس کردن ترتیب رندر
 	RGB16	RGB16
 	RGB16F	RGB16F
 	RGB32F	RGB32F
@@ -1770,7 +1770,7 @@
 	Scale random seed	بذر تصادفی مقیاس
 	Scale unit	واحد مقیاس
 	Scale X, Y and Z together	مقیاس‌بندی هم‌زمان X، Y و Z
-	Scaling Divisor	مقسوم‌کننده مقیاس
+	Scaling Divisor	مقسوم‌علیه مقیاس
 	scatter	پراکندگی
 	Scatter color	رنگ پراکندگی
 	Scatter radius	شعاع پراکندگی
@@ -1914,8 +1914,8 @@
 	Software and GL adapters composite layers on the CPU.	آداپتورهای نرم‌افزاری و GL، لایه‌ها را روی CPU ترکیب می‌کنند.
 	Solo layer	نمایش فقط این لایه
 	Solo layer without its mask	نمایش فقط این لایه بدون ماسکش
-	Solo: {layer}	انفرادی: {layer}
-	Solo: {layer} (mask ignored)	انفرادی: {layer} (ماسک نادیده گرفته می‌شود)
+	Solo: {layer}	نمایش فقط لایهٔ {layer}
+	Solo: {layer} (mask ignored)	نمایش فقط لایهٔ {layer} (ماسک نادیده گرفته می‌شود)
 	Source  U {u}  V {v}	منبع  U {u}  V {v}
 	Source Balance	تعادل منبع
 	Source Blur	تاری منبع
@@ -2022,7 +2022,7 @@
 	Texture axes	محورهای بافت
 	Texture export complete	خروجی‌گیری بافت تکمیل شد
 	Texture Opacity	ماتی بافت
-	Texture outline	طرح کلی بافت
+	Texture outline	دورخط بافت
 	Texture resolution	وضوح بافت
 	Texture set	مجموعه بافت
 	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	مجموعهٔ بافت '{name}' برای نقاشی فعال نیست. آن را در فهرست مجموعه‌های بافت انتخاب کنید.
@@ -2037,7 +2037,7 @@
 	Texture set {set}	مجموعه بافت {set}
 	Texture Sets	مجموعه های بافت
 	Texture sets	مجموعه های بافت
-	Texture sets to bake	مجموعه بافت برای پخت
+	Texture sets to bake	مجموعه‌های بافت برای پخت
 	Texture sets {first} and {second} both export {file}: add $textureSet to the template's file names or rename a texture set	مجموعه‌های بافت {first} و {second} هر دو {file} را صادر می‌کنند: $textureSet را به نام فایل‌های الگو اضافه کنید یا یک مجموعه بافت را تغییر نام دهید.
 	TextureCraft already restarted once after the graphics driver reset the GPU	TextureCraft قبلاً یک بار پس از بازنشانی GPU توسط درایور گرافیک ریستارت شده است
 	TextureCraft could not restart: {error}. Start it again and open {file}.	TextureCraft نتوانست دوباره راه‌اندازی شود: {error}. آن را دوباره اجرا کنید و {file} را باز کنید.
@@ -2111,7 +2111,7 @@
 	The project save worker stopped	پردازشگر ذخیرهٔ پروژه متوقف شد
 	The real-world size of one unit of the mesh	اندازه واقعی یک واحد مش
 	The resize worker stopped	پردازشگر تغییر اندازه متوقف شد
-	The shader settings file was not written: {error}	فایل تنظیمات سایه زن نوشته نشده بود: {error}
+	The shader settings file was not written: {error}	فایل تنظیمات سایه‌زن نوشته نشد: {error}
 	The stroke in progress may be missing.	ممکن است رد قلم‌موی در حال رسم از دست رفته باشد.
 	The template file name must be valid text	نام فایل الگو باید متن معتبر باشد
 	The template path must be valid text	مسیر الگو باید متن معتبر باشد

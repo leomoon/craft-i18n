@@ -17,7 +17,7 @@
 	(1, 2, 4, 8, 16, 32, 64, 128, or 256)	(۱، ۲، ۴، ۸، ۱۶، ۳۲، ۶۴، ۱۲۸ یا ۲۵۶)
 	(select)	(انتخاب)
 	* Wildcard Match	* تطبیق با نویسهٔ عام
-	*VARIES*	*متغیر*
+	*VARIES*	*متفاوت*
 	+  |  Top  |  2D Wireframe	+  |  بالا  |  قاب سیمی دوبعدی
 	+Bin	+Bin
 	+LOC	+LOC
@@ -126,7 +126,7 @@
 	Architectural stacked	معماری با کسر عمودی
 	Architectural tick	خط مورب معماری
 	Are you sure?	مطمئن هستید؟
-	Arrange Panel	مرتب‌سازی پنل
+	Arrange Panel	چیدمان پنل
 	Array	آرایه
 	Arrow 1	پیکان ۱
 	Arrow 2	پیکان ۲
@@ -163,7 +163,7 @@
 	Backup copies are off, so the current file will be replaced.	نسخه‌های پشتیبان غیرفعال‌اند؛ بنابراین پروندهٔ کنونی جایگزین می‌شود.
 	Backup copy	نسخهٔ پشتیبان
 	Backwards	معکوس
-	Base	پایه
+	Base	مبنا
 	Base point	نقطهٔ مبنا
 	Baseline spacing	فاصلهٔ خط مبنا
 	Batch Publish	انتشار دسته‌ای
@@ -205,7 +205,7 @@
 	Breakline symbol size	اندازهٔ نماد خط شکست
 	Bring Above Objects	آوردن بالای اشیا
 	Bring Annotations to Front	آوردن حاشیه‌نویسی‌ها به جلو
-	Bring to front	به جلوترین
+	Bring to front	آوردن به جلو
 	built-in	داخلی
 	Bulleted list	فهرست نشانه‌دار
 	ByBlock	طبق بلوک
@@ -411,7 +411,7 @@
 	Dim units	واحدهای اندازه
 	Dimension	اندازه‌گذاری
 menu	Dimension	اندازه‌گذاری
-	Dimension Break	شکست خط اندازه
+	Dimension Break	بریدگی خط اندازه
 	Dimension Edit	ویرایش اندازه‌گذاری
 	Dimension Objects Only	فقط اشیای اندازه‌گذاری
 	Dimension Space	فاصلهٔ اندازه‌ها
@@ -1204,7 +1204,7 @@ menu	Modify	اصلاح
 	Override	تنظیم موردی
 	Override Current Style: {style}	تنظیم موردی سبک کنونی: {style}
 	Override...	تنظیم موردی...
-	overrides built-in	جایگزین مقدار داخلی می‌شود
+	overrides built-in	جایگزین نام مستعار داخلی می‌شود
 	Overrides the dimension style. Right-click to use the style's value.	مقداری متفاوت از سبک اندازه‌گذاری تعیین می‌کند. برای استفاده از مقدار سبک، کلیک راست کنید.
 	Overwrite	بازنویسی
 	Package Drawing...	بسته‌بندی نقشه...
@@ -1553,10 +1553,10 @@ menu	Modify	اصلاح
 	Select reference objects	اشیای ارجاع را انتخاب کنید
 	Select replacement objects	اشیای جایگزین را انتخاب کنید
 	Select second line	خط دوم را انتخاب کنید
-	Select second line or shift-select to apply corner	خط دوم را انتخاب کنید یا با Shift برای اعمال گوشه انتخاب کنید
+	Select second line or shift-select to apply corner	خط دوم را انتخاب کنید یا برای ایجاد گوشه با نگه داشتن Shift انتخاب کنید
 	Select second mline	چندخط موازی دوم را انتخاب کنید
 	Select second object	شیء دوم را انتخاب کنید
-	Select second object or shift-select to apply corner	شیء دوم را انتخاب کنید یا با Shift برای اعمال گوشه انتخاب کنید
+	Select second object or shift-select to apply corner	شیء دوم را انتخاب کنید یا برای ایجاد گوشه با نگه داشتن Shift انتخاب کنید
 	Select second point	نقطهٔ دوم را انتخاب کنید
 	Select Similar	انتخاب موارد مشابه
 	Select source object	شیء مبدأ را انتخاب کنید

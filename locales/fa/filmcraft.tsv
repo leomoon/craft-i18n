@@ -728,7 +728,7 @@
 	Continuous Bezier	بزیهٔ پیوسته
 	Conversion Type	نوع تبدیل
 	Convert to Master Clip	تبدیل به کلیپ اصلی
-	Convolution Reverb	پژواک کانولوشن
+	Convolution Reverb	طنین کانولوشنی
 	Cool Blue	آبی سرد
 	Cool, desaturated and punchy	سرد، کم‌اشباع و پرقدرت
 	Copy and Create Proxies	کپی و ایجاد نسخه‌های واسط
@@ -904,7 +904,7 @@
 	Demosaic:	بازسازی موزاییک رنگ:
 	DeNoise	حذف نویز
 	Denoise	حذف نویز
-	DeReverb	حذف پژواک
+	DeReverb	حذف طنین
 	Deselect All Project Items	لغو انتخاب همهٔ موارد پروژه
 	Destination Path	مسیر مقصد
 	Destinations	مقصدها
@@ -1501,7 +1501,7 @@
 	HLS Vectorscope + Histogram	بردارسنج HLS + هیستوگرام
 	Hold	نگه‌داشتن
 	Hold Filters	نگه‌داشتن فیلترها
-	Hold On	ادامه دادن
+	Hold On	فعال‌سازی نگه‌داری فریم
 	horizontal	افقی
 	Horizontal 16:9	افقی ۱۶:۹
 	Horizontal Alignment	تراز افقی
@@ -1719,7 +1719,7 @@ audio.volume	Level	سطح
 	Limiter Threshold	آستانهٔ محدودکننده
 	Line Thickness	ضخامت خط
 	Line {current} of {total}	خط {current} از {total}
-	Linear Dodge (Add)	جا خالی دادن خطی (افزودن)
+	Linear Dodge (Add)	روشن‌سازی خطی (جمع)
 	Linear keyframe thinning	کاهش فریم‌های کلیدی خطی
 	Linear Ramp	رمپ خطی
 	Linear to Log	خطی به لگاریتمی
@@ -2545,7 +2545,7 @@ audio.volume	Level	سطح
 	Reduce Axis	کاهش محور
 	Reduce By	کاهش به میزان
 	Reduce Interlace Flicker	کاهش سوسوی درهم‌بافی
-	Reduce Reverb	کاهش پژواک
+	Reduce Reverb	کاهش طنین
 	Reduce Rumble	کاهش غرش
 	Reference	مرجع
 	Reference  {tc}	مرجع  {tc}
@@ -2653,8 +2653,8 @@ audio.volume	Level	سطح
 	Reveal Original Image	نمایان کردن تصویر اصلی
 	Reveal Project in Finder…	نمایان کردن پروژه در Finder…
 	Reveal Sequence in Project	نمایان کردن سکانس در پروژه
-	Reverb	پژواک
-	Reverb Amount	مقدار پژواک
+	Reverb	طنین
+	Reverb Amount	میزان طنین
 	Reverse Field Dominance	معکوس کردن تقدم میدان
 	Reverse Match Frame	تطبیق معکوس فریم
 	Reverse Speed	سرعت معکوس
@@ -3180,7 +3180,7 @@ audio.volume	Level	سطح
 	Stroke Randomness	تصادفی بودن دورخط
 	Stroke Type	نوع دورخط
 	Stroke Width	پهنای ضربه
-	Studio Reverb	پژواک استودیویی
+	Studio Reverb	طنین استودیویی
 	Subclip End	پایان زیرکلیپ
 	Subclip Start	آغاز زیرکلیپ
 	Subclip:	زیرکلیپ:
@@ -3191,7 +3191,7 @@ audio.volume	Level	سطح
 	Super Narrow	بسیار باریک
 	Surface Gloss	درخشش سطح
 	Surface Material	مادهٔ سطح
-	Surround Reverb	پژواک فراگیر
+	Surround Reverb	طنین فراگیر
 	Swap	تعویض
 	Swap Channels	تعویض کانال‌ها
 	Switch Audio	تعویض صدا
@@ -3378,7 +3378,7 @@ audio.volume	Level	سطح
 	Track Fx Editor	ویرایشگر جلوهٔ ترک
 	track is locked	ترک قفل است
 	Track Keyframes	فریم‌های کلیدی ترک
-	Track Matte Key	کلید مات مسیر
+	Track Matte Key	کلید مات ترک
 	Track Select Backward Tool	ابزار انتخاب ترک رو به عقب
 	Track Select Forward Tool	ابزار انتخاب ترک رو به جلو
 	Track Selected Mask	ردیابی ماسک انتخاب‌شده

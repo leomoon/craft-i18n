@@ -352,12 +352,12 @@
 	Check All Texture Sets	همه مجموعه های بافت را بررسی کنید
 	Check for Updates...	بررسی به روز رسانی...
 	Check {map} for More Texture Sets	برای مجموعه‌های بافت بیشتر، {map} را بررسی کنید
-	Checker	چکر
-	Checker Color	رنگ چکر
-	Checker Color Mode	حالت رنگ جستجوگر
-	Checker Grid Opacity	تیرگی شبکهٔ شطرنجی
-	Checker Grid Tile	کاشی شبکه جستجوگر
-	Checker mask	ماسک چکر
+	Checker	الگوی شطرنجی
+	Checker Color	رنگ الگوی شطرنجی
+	Checker Color Mode	حالت رنگ الگوی شطرنجی
+	Checker Grid Opacity	ماتی شبکهٔ شطرنجی
+	Checker Grid Tile	کاشی شبکهٔ شطرنجی
+	Checker mask	ماسک شطرنجی
 	Choose another mesh file for the project. It is read when you press OK.	فایل مش دیگری را برای پروژه انتخاب کنید. با فشار دادن OK خوانده می شود.
 	Choose files and assign their roles	فایل ها را انتخاب کنید و نقش آنها را تعیین کنید
 	Choose how the input maps are named in this editor.	نحوه نامگذاری نقشه های ورودی در این ویرایشگر را انتخاب کنید.
@@ -370,13 +370,13 @@
 	Clamp	گیره
 	Clear all	پاک کردن همه
 	Clear All Cage Paint Strokes	پاک کردن تمام ضربه های رنگ قفس
-	Clear all overrides	پاک کردن همه موارد لغو
+	Clear all overrides	پاک کردن همهٔ تنظیمات اختصاصی
 	Clear All Skew Paint Strokes	پاک کردن تمام خطوط رنگ کج
 	Clear channel	کانال را پاک کنید
-	Clear mask	ماسک شفاف
+	Clear mask	پاک کردن ماسک
 	Clear recent projects	پروژه های اخیر را پاک کنید
 	Clear selected	پاک کردن انتخاب شده
-	Clear stencil	شابلون شفاف
+	Clear stencil	پاک کردن شابلون
 	Clear {map}	{map} را پاک کنید
 	Click (Path tool)	کلیک کنید (ابزار مسیر)
 	Click a mesh part to show or hide the selected layer on it.	روی قسمت مش کلیک کنید تا لایه انتخاب شده روی آن نمایش داده یا پنهان شود.
@@ -686,8 +686,8 @@
 	Enable GPU raytracing	ردیابی پرتوهای GPU را فعال کنید
 	Enable live preview baking process	فرآیند پخت پیش نمایش زنده را فعال کنید
 	Enable or disable the effect	افکت را فعال یا غیرفعال کنید
-	Enable override for map {number} ({pattern})	فعال کردن لغو برای نقشه {number} ({pattern})
-	Enable override for {setting}	لغو لغو برای {setting} را فعال کنید
+	Enable override for map {number} ({pattern})	فعال کردن تنظیم اختصاصی برای نقشهٔ {number} ({pattern})
+	Enable override for {setting}	فعال کردن تنظیم اختصاصی برای {setting}
 	Enable Quick Mask	ماسک سریع را فعال کنید
 	Enable quick mask	ماسک سریع را فعال کنید
 	Enable Seams	فعال کردن درزها
@@ -716,7 +716,7 @@
 	Every part so far has its partner.	هر بخش تا اینجای کار شریک خود را دارد.
 	Expand or collapse the folder	پوشه را بزرگ یا کوچک کنید
 	Export color spaces	خروجی‌گیری فضاهای رنگی
-	Export Log	گزارش خروجی‌گیری
+	Export Log	خروجی‌گیری گزارش
 	Export mask to file...	خروجی‌گیری ماسک به فایل...
 	Export MaterialX	خروجی‌گیری MaterialX
 	Export Mesh	خروجی‌گیری مش
@@ -739,7 +739,7 @@
 	Export {row}	خروجی‌گیری {row}
 	Exported mesh to {path}	مش به {path} خروجی گرفته شد
 	Exported template "{name}" to {path}	الگوی "{name}" به {path} خروجی گرفته شد
-	Exported the log	گزارش را صادر کرد
+	Exported the log	از گزارش خروجی گرفته شد
 	Exported the log to {path}	گزارش به {path} خروجی گرفته شد
 	Exported {n} textures to {folder}	تکسچرهای {n} به {folder} خروجی گرفته شد
 	Exporting resources needs the desktop app	خروجی‌گیری منابع به برنامه دسکتاپ نیاز دارد
@@ -748,7 +748,7 @@
 	Extract Direction	جهت استخراج
 	F0 from specular level	F0 از میزان بازتاب آینه‌ای
 	Fabric weave	بافت پارچه
-	Face Normals Based	بر اساس نرمال های صورت
+	Face Normals Based	بر پایهٔ نرمال وجه‌ها
 	Failures are listed in the Log.	خرابی ها در گزارش فهرست شده اند.
 	Favorite	علاقه‌مندی
 	Field of view (deg)	میدان دید (درجه)
@@ -830,10 +830,10 @@
 	General export parameters	پارامترهای عمومی خروجی‌گیری
 	General Properties	خواص عمومی
 	General properties	خواص عمومی
-	Generate a fresh UV layout even when the mesh already has UVs. Meshes without UVs are always unwrapped.	یک طرح جدید UV ایجاد کنید حتی زمانی که مش از قبل دارای اشعه ماوراء بنفش است. مش های بدون UV همیشه باز می شوند.
+	Generate a fresh UV layout even when the mesh already has UVs. Meshes without UVs are always unwrapped.	چیدمان UV تازه‌ای بسازید، حتی اگر مش از قبل UV داشته باشد. مش‌های بدون UV همیشه بازگشایی می‌شوند.
 	Generate from Mesh	تولید از مش
 	Generate from Normal Map	از نقشه نرمال تولید کنید
-	Generate UVs for meshes that have none	UVs برای مش هایی که هیچکدام ندارند تولید کنید
+	Generate UVs for meshes that have none	تولید UV برای مش‌های بدون UV
 	Generated colors	رنگ های تولید شده
 	Generator	ژنراتور
 	generator	ژنراتور
@@ -896,8 +896,8 @@
 	green channel	کانال سبز
 	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	قرارداد کانال سبز نقشه های نرمال: OpenGL (Y+) یا DirectX (Y-). نقشه های نرمال وارد کردنی و خروجی‌گیریی آن را دنبال می کنند.
 	Grime in cavities.	دوده در حفره ها.
-	Ground Plane	هواپیمای زمینی
-	Ground Plane Offset	افست هواپیمای زمینی
+	Ground Plane	صفحهٔ زمین
+	Ground Plane Offset	افست صفحهٔ زمین
 	Ground plane settings	تنظیمات هواپیمای زمینی
 	Group layer(s)	لایه(های) گروه
 	Grunge	چرک
@@ -965,7 +965,7 @@
 	Huge	عظیم
 	ID	شناسه
 	ID Mask	ماسک شناسایی
-	Ignore Backface	پشت صورت را نادیده بگیرید
+	Ignore Backface	نادیده گرفتن وجه‌های پشتی
 	Ignore Backface Suffix	نادیده گرفتن پسوند وجه پشتی
 	Ignore stencil for the next brush stroke	برای حرکت قلم مو بعدی، شابلون را نادیده بگیرید
 	image	تصویر
@@ -1075,7 +1075,7 @@
 	Lazy mouse	موش تنبل
 	Lazy mouse distance	فاصله موش تنبل
 	Leather grain	دانه چرم
-	Leaves out faces turned away from the projector, so the fill doesn't run onto their back.	چهره‌ها را از پروژکتور دور می‌کند، بنابراین پر شده به پشت آنها نمی‌رود.
+	Leaves out faces turned away from the projector, so the fill doesn't run onto their back.	وجه‌های پشت‌به‌پروژکتور را نادیده می‌گیرد تا رنگِ پرکننده به پشت آن‌ها نرسد.
 	Left source	منبع سمت چپ
 	Left view	نمای چپ
 	Legacy	قدیمی
@@ -1117,10 +1117,10 @@
 	Locations	مکان ها
 	Lock Output Size	اندازه خروجی قفل
 	Lock Size	اندازه قفل
-	Log	لگاریتم
-	Log channel	ورود به کانال
-	Log lines	خطوط ورود به سیستم
-	Log menu	منوی ورود
+	Log	گزارش
+	Log channel	کانال گزارش
+	Log lines	سطرهای گزارش
+	Log menu	منوی گزارش
 	Low (16 spp)	پایین (۱۶ نمونه در پیکسل)
 	Low poly mesh ({suffix})	شبکه پلی کم ({suffix})
 	Low Poly Mesh Suffix	پسوند کم پلی مش
@@ -1417,9 +1417,9 @@
 	Output value	مقدار خروجی
 	Output Width	عرض خروجی
 	Overlay opacity	کدورت همپوشانی
-	Override environment map color space	نادیده گرفتن فضای رنگی نقشه محیطی
-	Override every item	نادیده گرفتن هر مورد
-	Override(s) active	لغو(های) فعال است
+	Override environment map color space	تنظیم اختصاصی فضای رنگ نقشهٔ محیط
+	Override every item	اعمال تنظیم اختصاصی به همهٔ موارد
+	Override(s) active	تنظیمات اختصاصی فعال هستند
 	Own file type	نوع فایل خود
 	Packed (occlusion, roughness, metallic)	بسته بندی شده (انسداد، زبری، فلزی)
 	Packed maps with a scattering mask	نقشه های بسته بندی شده با ماسک پراکنده
@@ -1430,7 +1430,7 @@
 	Paint chips	رنگ‌پریدگی
 	Paint layer	لایهٔ رنگ‌آمیزی
 	Paint mask of {layer}	رنگ‌آمیزی ماسک {layer}
-	Paint meshes whose UVs span several UV tiles (UDIMs)	مش‌های رنگی که UV آن‌ها چندین کاشی UV (UDIM) را در بر می‌گیرد.
+	Paint meshes whose UVs span several UV tiles (UDIMs)	رنگ‌آمیزی مش‌هایی که UVهایشان چندین کاشی UV (UDIM) را در بر می‌گیرد
 	Paint on the mesh to edit the layer content.	برای ویرایش محتوای لایه روی مش نقاشی کنید.
 	Paint on the mesh to edit this mask.	برای ویرایش این ماسک روی مش نقاشی کنید.
 	Paint on the mesh to edit this mask. Use the Material tab's mask value for gray.	برای ویرایش این ماسک روی مش نقاشی کنید. از مقدار ماسک برگه Material برای خاکستری استفاده کنید.
@@ -1439,7 +1439,7 @@
 	Paint with the current tool	با ابزار فعلی رنگ کنید
 	Painted bake map	نقشهٔ پخت رنگ‌آمیزی‌شده
 	Painted layer pixels {pixels} MB, composited channels {composites} MB, compositing cache {cache} MB	پیکسل های لایه رنگ شده {pixels} مگابایت، کانال های ترکیبی {composites} مگابایت، حافظه نهان ترکیبی {cache} مگابایت
-	Painted strokes follow the surface when the new mesh's UVs differ	هنگامی که اشعه ماوراء بنفش مش جدید متفاوت است، خطوط رنگ شده سطح را دنبال می کنند
+	Painted strokes follow the surface when the new mesh's UVs differ	وقتی UVهای مش جدید متفاوت باشند، ردهای قلم‌مو سطح را دنبال می‌کنند
 	Painting is paused while a bake is shown. Cancel the bake or wait for it to finish.	در حالی که یک پخت نشان داده می شود، نقاشی متوقف می شود. پخت را لغو کنید یا صبر کنید تا تمام شود.
 	Painting Mode	حالت نقاشی
 	Paints only the surface the projector sees first; parts hidden behind it stay unpainted.	فقط سطحی را که پروژکتور ابتدا می بیند رنگ می کند. قسمت هایی که در پشت آن پنهان شده است بدون رنگ باقی می مانند.
@@ -1578,7 +1578,7 @@
 	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	نقشهٔ انحنا را به همان صورت پخت‌شده می‌خواند: تغییر حالت یا اندازه، اندازه‌های جزئیات را فعال می‌کند.
 	Reads your saved assets from disk again every few minutes, so new and changed ones show here.	دارایی های ذخیره شده شما را هر چند دقیقه دوباره از روی دیسک می خواند، بنابراین موارد جدید و تغییر یافته در اینجا نشان داده می شوند.
 	Rebind any menu item, tool or command	هر آیتم منو، ابزار یا دستور را دوباره بایند کنید
-	Rebuild mesh UVs	بازسازی اشعه ماوراء بنفش مش
+	Rebuild mesh UVs	بازسازی UVهای مش
 	Recent Projects	پروژه‌های اخیر
 	Recent projects	پروژه های اخیر
 	Recent projects limit	محدودیت پروژه های اخیر
@@ -1614,7 +1614,7 @@
 	Remove output {number}	خروجی {number} را بردارید
 	Remove point	نقطه را حذف کنید
 	Remove R {r} G {g} B {b}	حذف R {r} G {g} B {b}
-	Remove resolution override	حذف رزولوشن لغو
+	Remove resolution override	حذف تنظیم اختصاصی وضوح
 	Remove resource	حذف منبع
 	Remove selected resources	منابع انتخاب شده را حذف کنید
 	Remove Skew Correction	اصلاح انحراف را حذف کنید
@@ -1807,14 +1807,14 @@
 	Set the size of one unit yourself	اندازه یک واحد را خودتان تنظیم کنید
 	Set {setting} to {value} to pair parts by name.	{setting} را روی {value} تنظیم کنید تا قطعات را بر اساس نام جفت کنید.
 	Settings...	تنظیمات...
-	Shader	سایه بان
+	Shader	سایه‌زن
 	Shader Instance	نمونهٔ سایه‌زن
-	Shader instance	نمونه سایه زن
-	Shader model	مدل شیدر
-	Shader of {name}	سایه زن {name}
-	Shader parameters	پارامترهای سایه زن
-	Shader pipeline cache file: {size}	فایل کش خط لوله سایه زن: {size}
-	Shader Settings	تنظیمات سایه زن
+	Shader instance	نمونهٔ سایه‌زن
+	Shader model	مدل سایه‌زن
+	Shader of {name}	سایه‌زنِ {name}
+	Shader parameters	پارامترهای سایه‌زن
+	Shader pipeline cache file: {size}	فایل حافظهٔ نهان خط لولهٔ سایه‌زن: {size}
+	Shader Settings	تنظیمات سایه‌زن
 	Shape crop	برش شکل
 	Share of free memory that saving and imports may use. 0 % uses at least 1 %	سهم حافظه رایگانی که ذخیره و وارد کردن ممکن است استفاده کند. 0 % از حداقل 1 % استفاده می کند
 	Sharp	تیز
@@ -1944,7 +1944,7 @@
 	Specular weight	وزن بازتاب آینه‌ای
 	Sphere	کره
 	Spherical projection	طرح ریزی کروی
-	Splits every face with more than three corners into triangles; triangles stay as they are.	هر صورت با بیش از سه گوشه را به مثلث تقسیم می کند. مثلث ها همان طور که هستند می مانند
+	Splits every face with more than three corners into triangles; triangles stay as they are.	هر وجهی را که بیش از سه گوشه دارد به مثلث‌ها تقسیم می‌کند؛ مثلث‌ها بدون تغییر می‌مانند.
 	Spray	افشانه
 	Spread Angle	زاویه پخش
 	Spread of both sources	گسترش هر دو منبع
@@ -1963,10 +1963,10 @@
 	Stencil placement	قرار دادن شابلون
 	Stencils	شابلون ها
 	Steps	گام‌ها
-	Stop Bake and Close	پخت و بستن را متوقف کنید
-	Stop Bake and Create	پخت و ایجاد را متوقف کنید
-	Stop Bake and Open	پخت و باز کردن را متوقف کنید
-	Stop Bake and Quit	پخت و ترک را متوقف کنید
+	Stop Bake and Close	توقف پخت و بستن
+	Stop Bake and Create	توقف پخت و ایجاد
+	Stop Bake and Open	توقف پخت و باز کردن
+	Stop Bake and Quit	توقف پخت و خروج
 	Stop Painting	نقاشی را متوقف کنید
 	Straight line	خط مستقیم
 	Streak Reach	رسیدن به خط
@@ -2030,7 +2030,7 @@
 	Texture Set List	لیست مجموعه بافت
 	Texture set list menu	منوی لیست مجموعه بافت
 	Texture set list settings	تنظیمات لیست مجموعه بافت
-	Texture set overrides	مجموعه بافت لغو می شود
+	Texture set overrides	تنظیمات اختصاصی مجموعهٔ بافت
 	Texture set resolution	وضوح مجموعه بافت
 	Texture Set Settings	تنظیمات مجموعه بافت
 	Texture set tools	ابزار مجموعه بافت
@@ -2042,7 +2042,7 @@
 	TextureCraft already restarted once after the graphics driver reset the GPU	TextureCraft قبلاً یک بار پس از بازنشانی GPU توسط درایور گرافیک ریستارت شده است
 	TextureCraft could not restart: {error}. Start it again and open {file}.	TextureCraft نمی تواند راه اندازی مجدد شود: {error}. دوباره آن را شروع کنید و {file} را باز کنید.
 	TextureCraft could not restart: {error}. Start it again.	TextureCraft نمی تواند راه اندازی مجدد شود: {error}. دوباره شروعش کن
-	TextureCraft did not close normally. These autosave copies may hold work your saved projects lack.	TextureCraft به طور معمول بسته نشد. این کپی‌های ذخیره‌سازی خودکار ممکن است کاری کنند که پروژه‌های ذخیره‌شده شما فاقد آن هستند.
+	TextureCraft did not close normally. These autosave copies may hold work your saved projects lack.	TextureCraft به‌طور عادی بسته نشد. این نسخه‌های ذخیرهٔ خودکار ممکن است شامل تغییراتی باشند که در پروژه‌های ذخیره‌شدهٔ شما وجود ندارند.
 	TextureCraft had to close:	TextureCraft باید بسته شود:
 	TextureCraft keeps meshes as triangles, so the exported mesh is always triangulated.	TextureCraft مش ها را به صورت مثلث نگه می دارد، بنابراین مش خروجی گرفته شده همیشه مثلثی است.
 	TextureCraft Nightly could not record session health in its profile; abnormal-exit detection is unavailable.	TextureCraft Nightly نتوانست سلامت جلسه را در نمایه خود ثبت کند. تشخیص خروج غیرنرمال در دسترس نیست.
@@ -2088,7 +2088,7 @@
 	The graphics driver reset the GPU. TextureCraft will restart.	درایور گرافیک GPU را ریست می کند. TextureCraft راه اندازی مجدد خواهد شد.
 	The graphics driver reset the GPU. The project was saved to {file}. TextureCraft will restart and open it.	درایور گرافیک GPU را ریست می کند. پروژه در {file} ذخیره شد. TextureCraft مجددا راه اندازی می شود و آن را باز می کند.
 	The high poly files changed after this bake.	فایل های high poly بعد از این پخت تغییر کردند.
-	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	آلفای تصویر شکل عکس برگردان را قطع می کند. چهره ها برگردانده شده و سطوح فراتر از عمق آن شفاف می مانند.
+	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	آلفای تصویر شکل عکس‌برگردان را مشخص می‌کند؛ وجه‌های پشت‌به‌پروژکتور و سطح‌های فراتر از عمق آن بدون رنگ باقی می‌مانند.
 	The keyboard helper and selected-material view preferences are saved for future use.	راهنمای صفحه کلید و تنظیمات برگزیده نمای مواد انتخاب شده برای استفاده در آینده ذخیره می شوند.
 	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	آخرین ویرایش الگوی "{name}" ذخیره نشده است: {error}. جابجایی آن را رها می کند.
 	The map preview worker stopped	کارگر پیش نمایش نقشه متوقف شد
@@ -2124,8 +2124,8 @@
 	The {map} preview failed: {error}	پیش نمایش {map} ناموفق بود: {error}
 	There is no mesh file to read again. Select one.	هیچ فایل مش برای خواندن دوباره وجود ندارد. یکی را انتخاب کنید.
 	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	اینها کانال های مواد قلم‌مو هستند، همان هایی که Paint می نویسد و تب Material نشان می دهد. کانالی که لایه انتخاب شده ندارد، رد می شود.
-	These autosave copies may hold work your saved projects lack.	این کپی‌های ذخیره‌سازی خودکار ممکن است کاری کنند که پروژه‌های ذخیره‌شده شما فاقد آن هستند.
-	These autosave copies of {name} may hold work its saved file lacks.	این کپی‌های ذخیره‌سازی خودکار {name} ممکن است فاقد فایل ذخیره‌شده آن باشند.
+	These autosave copies may hold work your saved projects lack.	این نسخه‌های ذخیرهٔ خودکار ممکن است شامل تغییراتی باشند که در پروژه‌های ذخیره‌شدهٔ شما وجود ندارند.
+	These autosave copies of {name} may hold work its saved file lacks.	این نسخه‌های ذخیرهٔ خودکارِ {name} ممکن است شامل تغییراتی باشند که در فایل ذخیره‌شدهٔ آن وجود ندارند.
 	These settings apply once a high poly mesh is loaded.	این تنظیمات زمانی اعمال می شود که یک مش پلی بالا بارگذاری شود.
 	thickness	ضخامت
 	Thin areas	نواحی نازک
@@ -2352,11 +2352,11 @@
 	Z	Z
 	Zoom axis	محور بزرگنمایی
 	Zoom speed	سرعت زوم
-	Zoom: press and drag down to zoom in, up to zoom out	بزرگنمایی: برای بزرگنمایی فشار دهید و به سمت پایین بکشید تا بزرگنمایی کنید
-	Zoom: press and drag left to zoom in, right to zoom out	بزرگنمایی: برای بزرگنمایی به چپ فشار دهید و بکشید و برای بزرگنمایی به راست بکشید
-	Zoom: press and drag right to zoom in, left to zoom out	بزرگنمایی: برای بزرگنمایی به سمت راست فشار دهید و بکشید و برای بزرگنمایی به سمت چپ بکشید
-	Zoom: press and drag up to move closer, down to move away	زوم: برای نزدیک‌تر شدن فشار دهید و به سمت بالا بکشید، برای دور شدن به پایین
-	Zoom: press and drag up to zoom in, down to zoom out	بزرگنمایی: برای بزرگنمایی فشار دهید و به سمت بالا بکشید و برای بزرگنمایی به سمت پایین بکشید
+	Zoom: press and drag down to zoom in, up to zoom out	بزرگ‌نمایی: فشار دهید و برای بزرگ‌نمایی به پایین و برای کوچک‌نمایی به بالا بکشید
+	Zoom: press and drag left to zoom in, right to zoom out	بزرگ‌نمایی: فشار دهید و برای بزرگ‌نمایی به چپ و برای کوچک‌نمایی به راست بکشید
+	Zoom: press and drag right to zoom in, left to zoom out	بزرگ‌نمایی: فشار دهید و برای بزرگ‌نمایی به راست و برای کوچک‌نمایی به چپ بکشید
+	Zoom: press and drag up to move closer, down to move away	بزرگ‌نمایی: فشار دهید و برای نزدیک‌تر شدن به بالا و برای دورتر شدن به پایین بکشید
+	Zoom: press and drag up to zoom in, down to zoom out	بزرگ‌نمایی: فشار دهید و برای بزرگ‌نمایی به بالا و برای کوچک‌نمایی به پایین بکشید
 	{action} (undone)	{action} (لغو)
 	{bytes} B	{bytes} B
 	{channel} format	فرمت {channel}
@@ -2396,7 +2396,7 @@
 	{pattern} (scale {scale}, seed {seed})	{pattern} (مقیاس {scale}، دانه {seed})
 	{percent}%	{percent}%
 	{settings} Sync	همگام سازی {settings}
-	{setting} override	لغو {setting}
+	{setting} override	تنظیم اختصاصی {setting}
 	{set}: no high poly part matches {names}	{set}: هیچ قطعه پلی بالا با {names} مطابقت ندارد
 	{set}: {percent}% of the UV layout overlaps, so those texels bake one place for several	{set}: {percent} درصد طرح‌بندی UV با یکدیگر همپوشانی دارند، بنابراین آن تکل‌ها یک مکان را برای چندین مکان آماده می‌کنند.
 	{set}: {tiles}	{set}: {tiles}

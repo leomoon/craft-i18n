@@ -99,7 +99,7 @@
 	After	پس از
 	After Effects project	پروژهٔ After Effects
 	Align Layers to:	تراز لایه‌ها نسبت به:
-	Align Video to Data	هم‌تراز کردن ویدیو با داده
+	Align Video to Data	همگام‌سازی ویدیو با داده
 	All 3D Cache...	تمام حافظهٔ نهان سه‌بعدی...
 	All Cache...	تمام حافظهٔ نهان...
 	All Disk Cache...	تمام حافظهٔ نهان دیسک...
@@ -175,7 +175,7 @@
 	Auto-zoom graph height	تنظیم خودکار بزرگ‌نمایی ارتفاع نمودار
 	Automatically Reload Footage	بارگذاری مجدد خودکار رسانه
 	Automatically Save Projects	ذخیرهٔ خودکار پروژه‌ها
-	Back	بازگشت
+	Back	عقب
 	Back: Color	پشت: رنگ
 	Background Color:	رنگ پس‌زمینه:
 	Backwards	معکوس
@@ -776,7 +776,7 @@
 	Keyframe Velocity...	سرعت فریم کلیدی...
 	Keyframes	فریم‌های کلیدی
 	Keying	کلیدگذاری
-	Keys	کلیدها
+	Keys	فریم‌های کلیدی
 	KIND	نوع
 	Label Colors and Names:	رنگ‌ها و نام‌های برچسب:
 	Label of {}: {}	برچسبِ {}: {}
@@ -977,7 +977,7 @@
 	No contributor data was built into this copy.	داده‌ای دربارهٔ مشارکت‌کنندگان در این نسخه گنجانده نشده است.
 	No device list from this host; the system default output is used.	این میزبان فهرست دستگاه ندارد؛ خروجی پیش‌فرض سیستم استفاده می‌شود.
 	No effects. Drag one from Effects & Presets.	جلوه‌ای وجود ندارد. یکی را از جلوه‌ها و پیش‌تنظیم‌ها بکشید.
-	No importable files in this folder	پروندهٔ قابل‌ورودی در این پوشه نیست
+	No importable files in this folder	هیچ پرونده‌ای در این پوشه قابل وارد کردن نیست
 	No layer selected	لایه‌ای انتخاب نشده است
 	No matching effects or presets	جلوه یا پیش‌تنظیم مطابقی نیست
 	No matching fonts	قلم مطابقی نیست
@@ -1080,13 +1080,13 @@
 	Output To:	خروجی به:
 	Overlap	هم‌پوشانی
 	Overlays	هم‌پوشانی‌ها
-	Override Start	بازنویسی آغاز
+	Override Start	تعیین دستی کد زمانی آغاز
 	Page Curl	لوله شدن صفحه
 	Paint	رنگ‌آمیزی
 	Paint Beads	دانه‌های رنگ
 	Paint Bucket	سطل رنگ
 	Palette Map	نقشهٔ پالت
-	Pan Behind (Anchor Point) Tool	ابزار جابجایی پشت (نقطهٔ لنگر)
+	Pan Behind (Anchor Point) Tool	ابزار جابه‌جایی نقطهٔ لنگر
 	Pan Camera POI Tool	ابزار جابجایی نقطهٔ توجه دوربین
 	Pan Under Cursor Tool	ابزار جابجایی زیر نشانگر
 	Panel Background Color	رنگ پس‌زمینهٔ پنل
@@ -1292,7 +1292,7 @@
 	Rings	حلقه‌ها
 	Ripple	موج
 	Rolling Shutter Repair	ترمیم شاتر غلتان
-	Roman Hanging Punctuation	نشانه‌گذاری آویزان رومی
+	Roman Hanging Punctuation	نشانه‌گذاری آویزان لاتین
 	Rotation (degrees)	چرخش (درجه)
 	Rotation Tool	ابزار چرخش
 	Rotation...	چرخش...
@@ -1464,7 +1464,7 @@
 	Smooth	هموار
 	Smoother	هموارکننده
 	Smoothing	هموارسازی
-	Snap (key drags snap to the current time and other keys)	گیرش (کشیدن فریم کلیدی به زمان کنونی و کلیدهای دیگر می‌چسبد)
+	Snap (key drags snap to the current time and other keys)	گیرش (هنگام کشیدن، فریم‌های کلیدی به زمان کنونی و فریم‌های کلیدی دیگر می‌چسبند)
 	Snap to Guides	گیرش به راهنماها
 	Snapping	چسبیدن
 	Snapping options	گزینه‌های گیرش
@@ -1661,7 +1661,7 @@
 	UNC paths (\\\\server\\share)	مسیرهای UNC ‏(\\\\server\\share)
 	Undock Panel	جدا کردن پنل
 	Undocked Panels	پنل‌های جداشده
-	Unfreeze	رفع تثبیت
+	Unfreeze	رفع انجماد
 	Ungroup Shapes	لغو گروه‌بندی شکل‌ها
 	Unlink {}	قطع پیوند {}
 	Unlock All Layers	باز کردن قفل همهٔ لایه‌ها

@@ -46,7 +46,7 @@
 	< Less than	< کوچک‌تر از
 	<> Not Equal	<> نامساوی
 	<Offset>	<فاصله>
-	<style overrides>	<بازنویسی‌های سبک>
+	<style overrides>	<تنظیمات موردی سبک>
 	= Equals	= برابر با
 	> Greater than	> بزرگ‌تر از
 	>> Expression	>> عبارت
@@ -124,7 +124,7 @@
 	Arc length symbol	نماد طول کمان
 	Architectural	معماری
 	Architectural stacked	معماری با کسر عمودی
-	Architectural tick	تیک معماری
+	Architectural tick	خط مورب معماری
 	Are you sure?	مطمئن هستید؟
 	Arrange Panel	مرتب‌سازی پنل
 	Array	آرایه
@@ -148,7 +148,7 @@
 	Attribute Definition	تعریف صفت
 	Attribute Display	نمایش صفت
 	Attribute Editor	ویرایشگر صفت
-	Attributes	ویژگی‌ها
+	Attributes	صفات
 	Audit	بازرسی
 	Auto (system language)	خودکار (زبان سیستم)
 	Auto Constrain	قیدگذاری خودکار
@@ -158,7 +158,7 @@
 	Automatic save file location	محل پروندهٔ ذخیرهٔ خودکار
 	Axis, End	محور، انتها
 	B	B
-	Back	بازگشت
+	Back	عقب
 	Back to CADCraft's shortcut	بازگشت به میان‌بر CADCraft
 	Backup copies are off, so the current file will be replaced.	نسخه‌های پشتیبان غیرفعال‌اند؛ بنابراین پروندهٔ کنونی جایگزین می‌شود.
 	Backup copy	نسخهٔ پشتیبان
@@ -207,7 +207,7 @@
 	Bring Annotations to Front	آوردن حاشیه‌نویسی‌ها به جلو
 	Bring to front	به جلوترین
 	built-in	داخلی
-	Bulleted list	فهرست نشانهدار
+	Bulleted list	فهرست نشانه‌دار
 	ByBlock	طبق بلوک
 	ByColor	طبق رنگ
 	ByLayer	طبق لایه
@@ -418,8 +418,8 @@ menu	Dimension	اندازه‌گذاری
 	Dimension Style	سبک اندازه‌گذاری
 	Dimension style	سبک اندازه‌گذاری
 	Dimension Style Manager	مدیر سبک اندازه‌گذاری
-	Dimension Style Override	بازنویسی سبک اندازه‌گذاری
-	Dimension Style Overrides	بازنویسی‌های سبک اندازه‌گذاری
+	Dimension Style Override	تنظیم موردی سبک اندازه‌گذاری
+	Dimension Style Overrides	تنظیمات موردی سبک اندازه‌گذاری
 	Dimension Style...	سبک اندازه‌گذاری...
 	Dimension Text Edit	ویرایش متن اندازه
 	Dimensional Constraint	قید ابعادی
@@ -441,7 +441,7 @@ menu	Dimension	اندازه‌گذاری
 	Drag Dynamic Grip	کشیدن دستگیرهٔ پویا
 menu	Draw	ترسیم
 	Draw Order	ترتیب ترسیم
-	Drawing	ترسیم
+	Drawing	نقشه
 	drawing	نقشه
 	Drawing (DWG)	نقشه (DWG)
 	Drawing (DXF)	نقشه (DXF)
@@ -514,7 +514,7 @@ menu	Edit	ویرایش
 	Enter a pattern name	نام الگو را وارد کنید
 	Enter a plotter option	یک گزینهٔ چاپگر وارد کنید
 	Enter a plotting preference	یک ترجیح چاپ وارد کنید
-	Enter a projection option	یک گزینهٔ تصویرسازی وارد کنید
+	Enter a projection option	یک گزینهٔ افکنش وارد کنید
 	Enter a property to turn on or off	ویژگی موردنظر برای روشن یا خاموش کردن را وارد کنید
 	Enter a scale factor (nX or nXP)	ضریب مقیاس را وارد کنید (nX یا nXP)
 	Enter a text edit mode option	یک گزینهٔ حالت ویرایش متن وارد کنید
@@ -558,7 +558,7 @@ menu	Edit	ویرایش
 	Enter dimension text	متن اندازه را وارد کنید
 	Enter dimension text (<> = measurement)	متن اندازه را وارد کنید (<> = مقدار اندازه)
 	Enter dimension value or [name=expression]	مقدار اندازه یا [نام=عبارت] را وارد کنید
-	Enter dimension variable name to override	نام متغیر اندازه برای بازنویسی را وارد کنید
+	Enter dimension variable name to override	نام متغیر اندازه برای تعیین مقدار موردی را وارد کنید
 	Enter distance between rows or specify unit cell (---)	فاصلهٔ ردیف‌ها را وارد کنید یا خانهٔ واحد را مشخص کنید (---)
 	Enter file name	نام پرونده را وارد کنید
 	Enter first angle constraint	قید زاویهٔ اول را وارد کنید
@@ -566,7 +566,7 @@ menu	Edit	ویرایش
 	Enter first tolerance value	مقدار تلرانس اول را وارد کنید
 	Enter fit tolerance	تلرانس برازش را وارد کنید
 	Enter Full Screen	ورود به تمام‌صفحه
-	Enter fuzz distance	فاصلهٔ خطاپذیری را وارد کنید
+	Enter fuzz distance	فاصلهٔ مجاز اتصال را وارد کنید
 	Enter geometric characteristic	مشخصهٔ هندسی را وارد کنید
 	Enter group description	شرح گروه را وارد کنید
 	Enter group name	نام گروه را وارد کنید
@@ -696,7 +696,7 @@ menu	Edit	ویرایش
 	Enter the number of operations to undo	تعداد عملیات موردنظر برای واگرد را وارد کنید
 	Enter the number of rows	تعداد ردیف‌ها را وارد کنید
 	Enter the number of rows (---)	تعداد ردیف‌ها را وارد کنید (---)
-	Enter the number of segments	تعداد پاره‌خط‌ها را وارد کنید
+	Enter the number of segments	تعداد بخش‌ها را وارد کنید
 	Enter the output	خروجی را وارد کنید
 	Enter the paper name	نام کاغذ را وارد کنید
 	Enter the paper width,height in mm	عرض و ارتفاع کاغذ را به میلی‌متر وارد کنید
@@ -779,7 +779,7 @@ menu	Edit	ویرایش
 	First tracking point	نخستین نقطهٔ ردیابی
 	Fit Points	نقطه‌های برازش
 	Fit to paper	برازش با کاغذ
-	Fix	اصلاح
+	Fix	تثبیت
 	Fix any errors detected?	خطاهای شناسایی‌شده اصلاح شوند؟
 	Flatten Objects	تخت کردن اشیا
 	folder	پوشه
@@ -809,7 +809,7 @@ menu	Edit	ویرایش
 	Get View	دریافت نما
 	Gigameters	گیگامتر
 	Global width	عرض سراسری
-	Grab bag	کیسهٔ برگزیده
+	Grab bag	متفرقه
 	Gradians	گراد
 	Gradient...	گرادیان...
 	Grads	گراد
@@ -873,7 +873,7 @@ menu	Edit	ویرایش
 	Import...	وارد کردن...
 	Import: there is no file dialog here; run ALIASEDIT with the file's contents using its text parameter.	وارد کردن: اینجا کادر انتخاب پرونده وجود ندارد؛ فرمان ALIASEDIT را با محتوای پرونده در پارامتر text اجرا کنید.
 	Importing a file replaces your {n} aliases, and any changes not applied yet.	وارد کردن پرونده، {n} نام مستعار شما و تغییرات اعمال‌نشده را جایگزین می‌کند.
-	In	داخل
+	In	بزرگ‌نمایی
 	In-window Menu Bar	نوار منوی درون پنجره
 	Include in new selection set	افزودن به مجموعهٔ انتخاب جدید
 	Increment angle	گام زاویه
@@ -956,7 +956,7 @@ menu	Edit	ویرایش
 	Layout paper	کاغذ چیدمان
 	Layout {name}: {table}	چیدمان {name}: {table}
 	Layouts	چیدمان‌ها
-	Leader	راهنما
+	Leader	خط راهنما
 	Leader arrow	پیکان خط راهنما
 	Leaders Only	فقط خطوط راهنما
 	Leave the default template empty to start from a blank drawing.	برای آغاز با نقشهٔ خالی، الگوی پیش‌فرض را خالی بگذارید.
@@ -968,7 +968,7 @@ menu	Edit	ویرایش
 	Light Glyphs	نمادهای نور
 	Light Years	سال نوری
 	Lights	نورها
-	Limits	محدودیت‌ها
+	Limits	حدود
 	Line space distance	فاصلهٔ خطوط
 	Line space factor	ضریب فاصلهٔ خطوط
 	Line space style	سبک فاصله‌گذاری خطوط
@@ -1018,7 +1018,7 @@ menu	Edit	ویرایش
 	Match Layer	تطبیق لایه
 	Match Properties	تطبیق ویژگی‌ها
 	Match text orientation to layout	تطبیق جهت متن با چیدمان
-	Materials Browser	مرورگر مواد
+	Materials Browser	مرورگر متریال‌ها
 	Measure angles clockwise?	زاویه‌ها ساعت‌گرد اندازه‌گیری شوند؟
 	Measure Distance	اندازه‌گیری فاصله
 	Measure Geometry	اندازه‌گیری هندسه
@@ -1072,7 +1072,7 @@ menu	Modify	اصلاح
 	My properties: not available yet	ویژگی‌های من: هنوز در دسترس نیست
 	N	N
 	Named	نام‌گذاری‌شده
-	Named (.stb): styles that layers and objects name	نام‌گذاری‌شده (‎.stb): سبک‌هایی که لایه‌ها و اشیا نام می‌برند
+	Named (.stb): styles that layers and objects name	نام‌گذاری‌شده (‎.stb): سبک‌هایی که با نام به لایه‌ها و اشیا اختصاص می‌یابند
 	Named UCS	دستگاه مختصات کاربر نام‌گذاری‌شده
 	Named Viewports...	دریچه‌های دید نام‌گذاری‌شده...
 	Named Views...	نماهای نام‌گذاری‌شده...
@@ -1115,10 +1115,10 @@ menu	Modify	اصلاح
 	No block matches the filter.	هیچ بلوکی با فیلتر مطابقت ندارد.
 	No blocks defined in this drawing.	بلوکی در این نقشه تعریف نشده است.
 	No complete line segments in the selected tile.	پاره‌خط کاملی در کاشی انتخاب‌شده وجود ندارد.
-	No contributor data was built into this copy.	هیچ دادهٔ مشارکت‌کننده‌ای در این نسخه ساخته نشده است.
+	No contributor data was built into this copy.	داده‌ای دربارهٔ مشارکت‌کنندگان در این نسخه گنجانده نشده است.
 	No external references are attached.	ارجاع خارجی پیوست نشده است.
 	No mark: undo everything?	نشانه‌ای وجود ندارد: همه‌چیز واگرد شود؟
-	No model credits were built into this copy.	هیچ اعتبار مدلی در این نسخه ساخته نشده است.
+	No model credits were built into this copy.	اطلاعاتی دربارهٔ پدیدآورندگان مدل در این نسخه گنجانده نشده است.
 	No objects selected	شیئی انتخاب نشده است
 	No objects selected and no command running:	هیچ شیئی انتخاب نشده و فرمانی در حال اجرا نیست:
 	No plot style tables.	جدول سبک چاپی وجود ندارد.
@@ -1135,7 +1135,7 @@ menu	Modify	اصلاح
 	Nothing found	چیزی یافت نشد
 	Number of copies	تعداد نسخه‌ها
 	Number of objects to move	تعداد اشیای موردنظر برای جابه‌جایی
-	Numbered list	فهرست شمارهدار
+	Numbered list	فهرست شماره‌دار
 	NW Isometric	ایزومتریک شمال غربی
 	Object grouping	گروه‌بندی اشیا
 	Object Properties	ویژگی‌های شیء
@@ -1182,7 +1182,7 @@ menu	Modify	اصلاح
 	Open...	باز کردن...
 	Operator:	عملگر:
 	Opposite corner	گوشهٔ مقابل
-	Optimize segments within polylines	بهینه‌سازی پاره‌خط‌های داخل چندخطی‌ها
+	Optimize segments within polylines	بهینه‌سازی قطعه‌های داخل چندخطی‌ها
 	Options...	گزینه‌ها...
 	Orbit	چرخش مداری
 	Ordinate	اندازه‌گذاری مختصاتی
@@ -1195,17 +1195,17 @@ menu	Modify	اصلاح
 	Ortho Mode	حالت متعامد
 	Ortho Mode (F8)	حالت متعامد (F8)
 	Osnap Settings...	تنظیمات گیرش به شیء...
-	Out	بیرون
+	Out	کوچک‌نمایی
 	Outer	بیرونی
 	Over Ext Line 1	بالای خط امتداد ۱
 	Over Ext Line 2	بالای خط امتداد ۲
 	Over-constrained	بیش‌مقید
 	Overline	روخط
-	Override	بازنویسی
-	Override Current Style: {style}	بازنویسی سبک کنونی: {style}
-	Override...	بازنویسی...
+	Override	تنظیم موردی
+	Override Current Style: {style}	تنظیم موردی سبک کنونی: {style}
+	Override...	تنظیم موردی...
 	overrides built-in	جایگزین مقدار داخلی می‌شود
-	Overrides the dimension style. Right-click to use the style's value.	سبک اندازه‌گذاری را بازنویسی می‌کند. برای استفاده از مقدار سبک، کلیک راست کنید.
+	Overrides the dimension style. Right-click to use the style's value.	مقداری متفاوت از سبک اندازه‌گذاری تعیین می‌کند. برای استفاده از مقدار سبک، کلیک راست کنید.
 	Overwrite	بازنویسی
 	Package Drawing...	بسته‌بندی نقشه...
 	Page number	شمارهٔ صفحه
@@ -1264,7 +1264,7 @@ menu	Modify	اصلاح
 	Plot Styles...	سبک‌های چاپ...
 	Plot table type	نوع جدول چاپ
 	Plot transparency	چاپ شفافیت
-	Plot Window	پنجرهٔ چاپ
+	Plot Window	تعیین محدودهٔ چاپ
 	Plotter Manager	مدیر چاپگر
 	Plotter Manager...	مدیر چاپگر...
 	Plus/minus	مثبت/منفی
@@ -1291,7 +1291,7 @@ menu	Modify	اصلاح
 	Prefix and suffix	پیشوند و پسوند
 	Press the keys	کلیدها را فشار دهید
 	Preview of: {style}	پیش‌نمایش: {style}
-	Preview of: {style} (overrides)	پیش‌نمایش: {style} (بازنویسی‌ها)
+	Preview of: {style} (overrides)	پیش‌نمایش: {style} (تنظیمات موردی)
 	Previous Drawing	نقشهٔ قبلی
 	Previous Layer	لایهٔ قبلی
 	Primary Units	واحدهای اصلی
@@ -1352,15 +1352,15 @@ menu	Modify	اصلاح
 	Region	ناحیه
 	Region/Mass Properties	ویژگی‌های ناحیه/جرم
 	Reinitialize	مقداردهی دوباره
-	Relative to last segment	نسبت به پاره‌خط آخر
+	Relative to last segment	نسبت به قطعهٔ آخر
 	Release the 3D mouse to calibrate its resting position	ماوس سه‌بعدی را رها کنید تا وضعیت سکون آن کالیبره شود
 	Reload All	بارگذاری دوبارهٔ همه
 	Remove from the list	حذف از فهرست
 	Remove from Working Set	حذف از مجموعهٔ کاری
 	Remove Leader	حذف خط راهنما
 	Remove objects	حذف اشیا
-	Remove Style Overrides	حذف بازنویسی‌های سبک
-	Remove the viewport override	حذف بازنویسی دریچهٔ دید
+	Remove Style Overrides	حذف تنظیمات موردی سبک
+	Remove the viewport override	حذف تنظیم موردی دریچهٔ دید
 	Remove Vertex	حذف رأس
 	Rename Dimension Style	تغییر نام سبک اندازه‌گذاری
 	Rename Layer	تغییر نام لایه
@@ -1433,7 +1433,7 @@ menu	Modify	اصلاح
 	Scale Text	تغییر مقیاس متن
 	Scientific	علمی
 	Screen magnifiers, screen readers and recorders follow the system cursor.	ذره‌بین‌ها، صفحه‌خوان‌ها و ضبط‌کننده‌های صفحه نشانگر سیستم را دنبال می‌کنند.
-	Screening	ترام‌بندی
+	Screening	شدت رنگ چاپ
 	SE Isometric	ایزومتریک جنوب شرقی
 	Search fonts	جست‌وجوی قلم‌ها
 	Search for layer	جست‌وجوی لایه
@@ -1459,10 +1459,10 @@ menu	Modify	اصلاح
 	Select a line object	یک شیء خط انتخاب کنید
 	Select a line object.	یک شیء خط انتخاب کنید.
 	Select a line or an arc.	یک خط یا کمان انتخاب کنید.
-	Select a line or polyline segment	یک خط یا پاره‌خط چندخطی انتخاب کنید
+	Select a line or polyline segment	یک خط یا قطعهٔ چندخطی انتخاب کنید
 	Select a line, arc or open polyline.	یک خط، کمان یا چندخطی باز انتخاب کنید.
 	Select a line, arc, circle, polyline, ellipse or spline as the path.	یک خط، کمان، دایره، چندخطی، بیضی یا اسپلاین به‌عنوان مسیر انتخاب کنید.
-	Select a line, circle, arc or polyline segment.	یک خط، دایره، کمان یا پاره‌خط چندخطی انتخاب کنید.
+	Select a line, circle, arc or polyline segment.	یک خط، دایره، کمان یا قطعهٔ چندخطی انتخاب کنید.
 	Select a line.	یک خط انتخاب کنید.
 	Select a multileader	یک خط راهنمای چندگانه انتخاب کنید
 	Select a polyline.	یک چندخطی انتخاب کنید.
@@ -1568,7 +1568,7 @@ menu	Modify	اصلاح
 	Select viewports	دریچه‌های دید را انتخاب کنید
 	Selected Objects Effect	جلوهٔ اشیای انتخاب‌شده
 	Selection Area Effect	جلوهٔ ناحیهٔ انتخاب
-	Selection area opacity:	میزان تیرگی ناحیهٔ انتخاب:
+	Selection area opacity:	میزان ماتی ناحیهٔ انتخاب:
 	Selection color	رنگ انتخاب
 	Selection Cycling	چرخش بین انتخاب‌ها
 	Selection effect color	رنگ جلوهٔ انتخاب
@@ -1591,9 +1591,9 @@ menu	Modify	اصلاح
 	Set Variable	تنظیم متغیر
 	Set View	تنظیم نما
 	Settings...	تنظیمات...
-	Shaded	سایه‌دار
-	Shaded with Edges	سایه‌دار با لبه‌ها
-	Shades of Gray	سایه‌های خاکستری
+	Shaded	سایه‌زنی‌شده
+	Shaded with Edges	سایه‌زنی‌شده با لبه‌ها
+	Shades of Gray	درجه‌های خاکستری
 	Share...	اشتراک‌گذاری...
 	Sheet Books to PDF...	مجموعه‌برگه‌ها به PDF...
 	Shortcut Menu	منوی میان‌بر
@@ -1627,7 +1627,7 @@ menu	Modify	اصلاح
 	Snap type	نوع گیرش
 	Snap X spacing	فاصلهٔ X گیرش
 	Snap, grid, polar tracking and Dynamic Input:	گیرش، شبکه، ردیابی قطبی و ورودی پویا:
-	Solid	پیوسته
+	Solid	توپر
 	Solid Editing	ویرایش اجسام توپر
 	Some of these dimensions take their text height from a fixed-height text style.	برخی از این اندازه‌ها ارتفاع متن را از سبک متنی با ارتفاع ثابت می‌گیرند.
 	Sort text top-down?	متن از بالا به پایین مرتب شود؟
@@ -1672,7 +1672,7 @@ menu	Modify	اصلاح
 	Specify chamfer length on the first line	طول پخ روی خط اول را مشخص کنید
 	Specify change point	نقطهٔ تغییر را مشخص کنید
 	Specify clipping boundary or select invert option	مرز برش را مشخص کنید یا گزینهٔ وارونه را انتخاب کنید
-	Specify collected multileader location or [Vertical/Horizontal/Wrap]	محل خطوط راهنمای چندگانهٔ گردآوری‌شده را مشخص کنید یا [عمودی/افقی/پیچش]
+	Specify collected multileader location or [Vertical/Horizontal/Wrap]	محل خطوط راهنمای چندگانهٔ گردآوری‌شده را مشخص کنید یا [عمودی/افقی/چندردیفی]
 	Specify column height	ارتفاع ستون را مشخص کنید
 	Specify column width	عرض ستون را مشخص کنید
 	Specify control point	نقطهٔ کنترل را مشخص کنید
@@ -1700,7 +1700,7 @@ menu	Modify	اصلاح
 	Specify end point of arc (hold Ctrl to switch direction)	نقطهٔ پایان کمان را مشخص کنید (برای تغییر جهت Ctrl را نگه دارید)
 	Specify end tangent	مماس پایانی را مشخص کنید
 	Specify ending width	عرض پایانی را مشخص کنید
-	Specify ending width for next segment	عرض پایانی پاره‌خط بعدی را مشخص کنید
+	Specify ending width for next segment	عرض پایانی قطعهٔ بعدی را مشخص کنید
 	Specify endpoint of arc	نقطهٔ انتهایی کمان را مشخص کنید
 	Specify endpoint of axis	نقطهٔ انتهایی محور را مشخص کنید
 	Specify endpoint of line	نقطهٔ انتهایی خط را مشخص کنید
@@ -1755,7 +1755,7 @@ menu	Modify	اصلاح
 	Specify length for rectangles	طول مستطیل‌ها را مشخص کنید
 	Specify length of chord	طول وتر را مشخص کنید
 	Specify length of line	طول خط را مشخص کنید
-	Specify length of segment	طول پاره‌خط را مشخص کنید
+	Specify length of segment	طول بخش را مشخص کنید
 	Specify line width for rectangles	عرض خط مستطیل‌ها را مشخص کنید
 	Specify linetype name	نام نوع خط را مشخص کنید
 	Specify location for break symbol	محل نماد شکست را مشخص کنید
@@ -1779,7 +1779,7 @@ menu	Modify	اصلاح
 	Specify new rotation angle	زاویهٔ چرخش جدید را مشخص کنید
 	Specify new text insertion point	نقطهٔ درج جدید متن را مشخص کنید
 	Specify new thickness	ضخامت جدید را مشخص کنید
-	Specify new width for all segments	عرض جدید همهٔ پاره‌خط‌ها را مشخص کنید
+	Specify new width for all segments	عرض جدید همهٔ قطعه‌ها را مشخص کنید
 	Specify next fence point	نقطهٔ بعدی حصار انتخاب را مشخص کنید
 	Specify next point	نقطهٔ بعدی را مشخص کنید
 	Specify number of columns	تعداد ستون‌ها را مشخص کنید
@@ -1836,7 +1836,7 @@ menu	Modify	اصلاح
 	Specify start point of text	نقطهٔ آغاز متن را مشخص کنید
 	Specify start tangent	مماس آغازین را مشخص کنید
 	Specify starting width	عرض آغازین را مشخص کنید
-	Specify starting width for next segment	عرض آغازین پاره‌خط بعدی را مشخص کنید
+	Specify starting width for next segment	عرض آغازین قطعهٔ بعدی را مشخص کنید
 	Specify tangent direction for the start point of arc	جهت مماس نقطهٔ آغاز کمان را مشخص کنید
 	Specify temporary OTRACK point	نقطهٔ موقت OTRACK را مشخص کنید
 	Specify text height	ارتفاع متن را مشخص کنید
@@ -1926,7 +1926,7 @@ menu	Modify	اصلاح
 	Text Objects Only	فقط اشیای متن
 	Text offset	فاصلهٔ متن
 	Text outside align	هم‌راستایی متن بیرون
-	Text override	بازنویسی متن
+	Text override	متن جایگزین
 	Text pos hor	موقعیت افقی متن
 	Text pos vert	موقعیت عمودی متن
 	Text position X	موقعیت X متن
@@ -1961,7 +1961,7 @@ menu	Modify	اصلاح
 	This drawing's layouts that use the table follow the new name.	چیدمان‌های این نقشه که از جدول استفاده می‌کنند نام جدید را دنبال می‌کنند.
 	This format can't keep these objects yet: {objects}.	این قالب هنوز نمی‌تواند این اشیا را نگه دارد: {objects}.
 	This library has no drawings or blocks.	این کتابخانه نقشه یا بلوکی ندارد.
-	Tick size	اندازهٔ تیک
+	Tick size	اندازهٔ خط مورب
 	Time-sensitive right-click: a quick click is Enter, holding opens the menu	کلیک راست وابسته به زمان: کلیک سریع معادل Enter و نگه‌داشتن، باز کردن منو است
 	To get started, create or open a drawing.	برای شروع، نقشه‌ای ایجاد یا باز کنید.
 	Toggle PICKADD (off: each pick replaces the selection)	تغییر PICKADD (خاموش: هر انتخاب جایگزین انتخاب قبلی می‌شود)
@@ -1979,7 +1979,7 @@ menu	Modify	اصلاح
 	Top left	بالا چپ
 	Top right	بالا راست
 	Torus	چنبره
-	Trace	ردیابی
+	Trace	نوار توپر
 	Track orthogonally only	ردیابی فقط به‌صورت متعامد
 	Track using all polar angle settings	ردیابی با همهٔ تنظیمات زاویهٔ قطبی
 	Trailing	انتهایی
@@ -2053,8 +2053,8 @@ menu	Modify	اصلاح
 	VerticalDistance	فاصلهٔ عمودی
 menu	View	نما
 	ViewCube	مکعب نما
-	Viewpoint	دیدگاه
-	Viewport	نمایشگر
+	Viewpoint	نقطهٔ دید
+	Viewport	دریچهٔ دید
 	Viewport is locked	دریچهٔ دید قفل است
 	Viewport Layer Freeze	انجماد لایه در دریچهٔ دید
 	Viewport Properties	ویژگی‌های دریچهٔ دید

@@ -15,7 +15,7 @@
 	   Blur	   تاری
 	   Corner Radius	   شعاع گوشه
 	   Distance	   فاصله
-	   Opacity	   تیرگی
+	   Opacity	   ماتی
 	   Size	   اندازه
 	   Template: {name}	   الگو: {name}
 	  (none)	  (هیچ‌کدام)
@@ -55,7 +55,7 @@
 	29.97 fps Drop-Frame	۲۹٫۹۷ فریم بر ثانیه با حذف شمارهٔ فریم
 	29.97 fps Non Drop-Frame	۲۹٫۹۷ فریم بر ثانیه بدون حذف شمارهٔ فریم
 	3. Follow candles	۳. دنبال کردن شمع‌ها
-	32 bit float	شناور ۳۲ بیتی
+	32 bit float	ممیز شناور ۳۲ بیتی
 	35mm Prime	عدسی ثابت ۳۵ میلی‌متر
 	3D Roll	غلتش سه‌بعدی
 	3D Rotate	چرخش سه‌بعدی
@@ -90,9 +90,9 @@
 	Accent Color	رنگ تأکیدی
 	Accessible color contrast	کنتراست رنگ دسترس‌پذیر
 	Action	کنش
-	Action and Title Safe Areas	محدوده‌های امن کنش و عنوان
-	Action Safe Area	محدودهٔ امن کنش
-	Action-Safe Margin	حاشیهٔ امن کنش
+	Action and Title Safe Areas	محدوده‌های امن تصویر و عنوان
+	Action Safe Area	محدودهٔ امن تصویر
+	Action-Safe Margin	حاشیهٔ امن تصویر
 	Action:	کنش:
 	Active Monitor	نمایشگر فعال
 	Adaptive ({bpp} bits per pixel)	تطبیقی ({bpp} بیت در هر پیکسل)
@@ -110,7 +110,7 @@
 	Add captions	افزودن زیرنویس‌ها
 	Add Chapter Marker…	افزودن نشانگر فصل…
 	Add color	افزودن رنگ
-	Add Color Grading to clip	افزودن درجه‌بندی رنگ به کلیپ
+	Add Color Grading to clip	افزودن رنگ‌پردازی به کلیپ
 	Add Custom Color	افزودن رنگ سفارشی
 	Add custom color	افزودن رنگ سفارشی
 	Add custom color…	افزودن رنگ سفارشی…
@@ -132,7 +132,7 @@
 	Add pause inserts [pause 1s]. Change the number for a longer or shorter pause, e.g. [pause 500ms] or [pause 2s].	افزودن مکث، [pause 1s] درج می‌کند. برای تغییر مدت، عدد را عوض کنید؛ مانند [pause 500ms] یا [pause 2s].
 	Add Property…	افزودن ویژگی…
 	Add Range Marker	افزودن نشانگر بازه
-	Add Range Marker to In and Out	افزودن نشانگر بازه به ورود و خروج
+	Add Range Marker to In and Out	افزودن نشانگر بازه بین نقاط ورود و خروج
 	Add Script Mark	افزودن علامت فیلم‌نامه
 	Add to Favorites	افزودن به علاقه‌مندی‌ها
 	Add to timeline	افزودن به خط زمان
@@ -233,7 +233,7 @@
 	Application shortcuts work whatever panel has focus	میان‌برهای برنامه با هر پنل دارای تمرکز کار می‌کنند
 	Apply a cut at each detected cut point	اعمال برش در هر نقطهٔ برش شناسایی‌شده
 	Apply Audio Transition	اعمال گذار صوتی
-	Apply Color Grading Preset	اعمال پیش‌تنظیم درجه‌بندی رنگ
+	Apply Color Grading Preset	اعمال پیش‌تنظیم رنگ‌پردازی
 	Apply Default Audio Transition	اعمال گذار صوتی پیش‌فرض
 	Apply Default Transitions	اعمال گذارهای پیش‌فرض
 	Apply Default Transitions to Selection	اعمال گذارهای پیش‌فرض به انتخاب
@@ -249,8 +249,8 @@
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
 	Are you sure you want to discard your changes to '{file}'?	مطمئنید می‌خواهید تغییرات «{file}» را کنار بگذارید؟
-	As Shot	همانند زمان عکاسی
-	As shot: {temperature} K, tint {tint}	هنگام عکاسی: {temperature} کلوین، ته‌رنگ {tint}
+	As Shot	مطابق زمان ثبت
+	As shot: {temperature} K, tint {tint}	هنگام ثبت: {temperature} کلوین، ته‌رنگ {tint}
 	ASC CDL	ASC CDL
 	Aspect	نسبت ابعاد
 	Assembly	مونتاژ اولیه
@@ -264,8 +264,8 @@
 	Att	اتک
 	Attach Proxies	پیوست نسخه‌های واسط
 	Attach Proxies…	پیوست نسخه‌های واسط…
-	Attack	حمله
-	Attempt to force hardware to document sample rate	تلاش برای واداشتن سخت‌افزار به نرخ نمونهٔ سند
+	Attack	زمان حمله
+	Attempt to force hardware to document sample rate	تلاش برای تنظیم اجباری سخت‌افزار بر نرخ نمونه‌برداری سند
 	Attributes pasted with the last choice. Copy a clip to choose again.	صفات با آخرین انتخاب چسبانده شد. برای انتخاب دوباره کلیپی کپی کنید.
 	audio	صدا
 	Audio analysis	تحلیل صدا
@@ -339,9 +339,9 @@
 	Automate To Sequence	چینش خودکار در سکانس
 	Automate to Sequence	چینش خودکار در سکانس
 	Automate to Sequence…	چینش خودکار در سکانس…
-	Automatic Click Remover	حذف‌کنندهٔ خودکار کلیک
-	Automatically delete cache files older than	حذف خودکار پرونده‌های نهان قدیمی‌تر از
-	Automatically delete oldest cache files when cache exceeds	حذف خودکار قدیمی‌ترین پرونده‌های نهان هنگامی که اندازه بیش از
+	Automatic Click Remover	حذف‌کنندهٔ خودکار صدای کلیک
+	Automatically delete cache files older than	حذف خودکار پرونده‌های حافظهٔ نهان قدیمی‌تر از
+	Automatically delete oldest cache files when cache exceeds	حذف خودکار قدیمی‌ترین پرونده‌های حافظهٔ نهان هنگام عبور حجم حافظهٔ نهان از
 	Automatically Hide Dependent Clips	پنهان کردن خودکار کلیپ‌های وابسته
 	Automatically refresh growing files	تازه‌سازی خودکار پرونده‌های در حال رشد
 	Automatically resume playback for growing files in Source Monitor	ادامهٔ خودکار پخش پرونده‌های در حال رشد در نمایشگر منبع
@@ -366,7 +366,7 @@
 	B	B
 	Background Corner Radius	شعاع گوشهٔ پس‌زمینه
 	Background fill	پُرکردن پس‌زمینه
-	Background Opacity	تیرگی پس‌زمینه
+	Background Opacity	ماتی پس‌زمینه
 	Background Size	اندازهٔ پس‌زمینه
 	Backups across all bins	پشتیبان‌ها در همهٔ سبدها
 	Balanced Voice	صدای متوازن
@@ -377,7 +377,7 @@
 	Band 5	باند ۵
 	Band Pass	میان‌گذر
 	Band Slide	لغزش نواری
-	Band Stop	میان‌بند
+	Band Stop	میان‌نگذر
 	Band {n}	باند {n}
 	Bandpass	میان‌گذر
 	Bar Color	رنگ نوار
@@ -405,7 +405,7 @@
 	Bins	سبدها
 	Bitrate Encoding	رمزگذاری نرخ بیت
 	Bits per Sample:	بیت در هر نمونه:
-	Black and white with crushed blacks and strong contrast	سیاه‌وسفید با سیاهی فشرده و کنتراست شدید
+	Black and white with crushed blacks and strong contrast	سیاه‌وسفید با سایه‌های بسته و کنتراست شدید
 	Black Input Level	سطح سیاه ورودی
 	Black Video…	ویدیوی سیاه…
 	Bleach Bypass	حذف مرحلهٔ سفیدکننده
@@ -419,7 +419,7 @@
 	Block Width	عرض بلوک
 	Blue Blurriness	تاری آبی
 	Blue Curve	منحنی آبی
-	Blue Offset	جابجایی آبی
+	Blue Offset	افست آبی
 	Blue Power	توان آبی
 	Blue Slope	شیب آبی
 	Blue-Blue	آبی-آبی
@@ -442,11 +442,11 @@
 	Boost Vibrance	تقویت زنده‌بودن رنگ
 	Border Color	رنگ کادر
 	Border Width	عرض کادر
-	Bottom Center	پایینِ مرکز
+	Bottom Center	وسطِ پایین
 	Bounce	جهش
 	Box	جعبه
 	Box Color	رنگ کادر
-	Box Opacity	تیرگی کادر
+	Box Opacity	ماتی کادر
 	Branching	شاخه‌بندی
 	Breakout to Mono	تفکیک به مونو
 	Breakout to mono	تفکیک به مونو
@@ -459,7 +459,7 @@
 	Broadcast	پخش تلویزیونی
 	Browse files…	مرور پرونده‌ها…
 	Brush Hardness	سختی قلم‌مو
-	Brush Opacity	تیرگی قلم‌مو
+	Brush Opacity	ماتی قلم‌مو
 	Brush Position	موقعیت قلم‌مو
 	Brush Spacing (secs)	فاصلهٔ قلم‌مو (ثانیه)
 	Bubbles	حباب‌ها
@@ -510,13 +510,13 @@
 	Caption size	اندازهٔ زیرنویس
 	Caption style	سبک زیرنویس
 	Caption style actions and presets	کنش‌ها و پیش‌تنظیم‌های سبک زیرنویس
-	Caption text	متن عنوان
+	Caption text	متن زیرنویس
 	Caption tools	ابزارهای زیرنویس
 	Caption Track	ترک زیرنویس
 	Caption track	ترک زیرنویس
 	Caption track options	گزینه‌های ترک زیرنویس
 	Caption Tracks	ترک‌های زیرنویس
-	Captions	عنوان‌ها
+	Captions	زیرنویس‌ها
 	Captions and Graphics	زیرنویس‌ها و گرافیک‌ها
 	Captions in this range will be omitted.	زیرنویس‌های این بازه حذف می‌شوند.
 	Captions…	زیرنویس‌ها…
@@ -582,8 +582,8 @@
 	Choose linked take ({count})	انتخاب برداشت پیوندی ({count})
 	Choose the display for the full screen preview.	نمایشگر پیش‌نمایش تمام‌صفحه را انتخاب کنید.
 	Choose “Import” and open a UTF-8 plain-text file. Or choose “Blank” and paste script text inside.	«وارد کردن» را انتخاب و پروندهٔ متن سادهٔ UTF-8 باز کنید. یا «خالی» را انتخاب و متن فیلم‌نامه را بچسبانید.
-	Chorus	کُر
-	Chorus/Flanger	کُر/فلنجر
+	Chorus	کُروس
+	Chorus/Flanger	کُروس/فلنجر
 	Chroma	کروما
 	Chroma Leak	نشت رنگ‌مایه
 	Chromatic Aberration (Blue)	ابیراهی رنگی (آبی)
@@ -602,12 +602,12 @@
 	Clear Edit Point Selection	پاک کردن انتخاب نقطهٔ تدوین
 	Clear Finished	پاک کردن پایان‌یافته‌ها
 	Clear Finished Exports	پاک کردن صدورهای پایان‌یافته
-	Clear In	پاک کردن ورود
-	Clear In and Out	پاک کردن ورود و خروج
+	Clear In	پاک کردن نقطهٔ ورود
+	Clear In and Out	پاک کردن نقاط ورود و خروج
 	Clear Markers	پاک کردن نشانگرها
 	Clear Muddiness	رفع کدری صدا
-	Clear Offscreen	پاک کردن خارج از نمایشگر
-	Clear Out	پاک کردن خروج
+	Clear Offscreen	برداشتن علامت خارج از قاب
+	Clear Out	پاک کردن نقطهٔ خروج
 	Clear Poster Frame	پاک کردن فریم معرف
 	Clear Recent Directories	پاک کردن پوشه‌های اخیر
 	Clear Selected Marker	پاک کردن نشانگر انتخاب‌شده
@@ -625,7 +625,7 @@
 	Click to zoom in; Alt-click to zoom out.	کلیک برای بزرگ‌نمایی؛ Alt و کلیک برای کوچک‌نمایی.
 	Click to zoom in; Opt-click to zoom out.	کلیک برای بزرگ‌نمایی؛ Opt و کلیک برای کوچک‌نمایی.
 	Client	کارفرما
-	Clip	برش
+	Clip	کلیپ
 	Clip Channel Format:	قالب کانال کلیپ:
 	Clip Fx Editor	ویرایشگر جلوهٔ کلیپ
 	Clip ID (fingerprint)	شناسهٔ کلیپ (اثر انگشت)
@@ -673,10 +673,10 @@
 	Color Correction	اصلاح رنگ
 	Color Distortion	اعوجاج رنگ
 	Color Emboss	برجسته‌کاری رنگی
-	Color Grading	درجه‌بندی رنگ
-	Color Grading Preset Thumbnails	بندانگشتی پیش‌تنظیم‌های درجه‌بندی رنگ
-	Color Grading Presets	پیش‌تنظیم‌های درجه‌بندی رنگ
-	Color Grading Section	بخش درجه‌بندی رنگ
+	Color Grading	رنگ‌پردازی
+	Color Grading Preset Thumbnails	بندانگشتی پیش‌تنظیم‌های رنگ‌پردازی
+	Color Grading Presets	پیش‌تنظیم‌های رنگ‌پردازی
+	Color Grading Section	بخش رنگ‌پردازی
 	Color Key	کلید رنگ
 	Color Management · {n} item	مدیریت رنگ · {n} مورد
 	Color Management · {n} items	مدیریت رنگ · {n} مورد
@@ -704,7 +704,7 @@
 	Complexity	پیچیدگی
 	Composite In Back	ترکیب در پشت
 	Composite In Front	ترکیب در جلو
-	Composite in Linear Color	ترکیب در رنگ خطی
+	Composite in Linear Color	ترکیب در فضای رنگ خطی
 	Composite on Original	ترکیب روی اصل
 	Composite on the GPU when available	ترکیب روی GPU در صورت دسترس‌پذیری
 	Composite Using	ترکیب با استفاده از
@@ -788,7 +788,7 @@
 	Crossover 3	فرکانس گذر ۳
 	Crossovers	فرکانس‌های گذر
 	Crystals	بلورها
-	Cube LUT	جدول جست‌وجوی مکعبی
+	Cube LUT	LUT مکعبی
 	Cube Spin	چرخش مکعب
 	Cue Source this many seconds before a script mark or candle row.	منبع را این تعداد ثانیه پیش از علامت فیلم‌نامه یا ردیف شمع آماده کن.
 	Curl Radius	شعاع پیچش
@@ -824,7 +824,7 @@
 	Darker Color	رنگ تیره‌تر
 	Darkest	تیره‌ترین
 	Date Modified	تاریخ تغییر
-	Day for night: darker, cooler and less saturated	روز به‌جای شب: تیره‌تر، سردتر و کم‌اشباع‌تر
+	Day for night: darker, cooler and less saturated	تبدیل روز به شب: تیره‌تر، سردتر و کم‌اشباع‌تر
 	days	روز
 	Decay	افت
 	Decay Time (RT60)	زمان افت (RT60)
@@ -876,16 +876,16 @@
 	Delete Marker	حذف نشانگر
 	Delete Markers	حذف نشانگرها
 	Delete Mask Vertices	حذف رأس‌های ماسک
-	Delete Media Cache Files	حذف پرونده‌های نهان رسانه
+	Delete Media Cache Files	حذف پرونده‌های حافظهٔ نهان رسانه
 	Delete oldest files when the cache exceeds	حذف قدیمی‌ترین پرونده‌ها هنگامی که حافظهٔ نهان بیش از
 	Delete Preset	حذف پیش‌تنظیم
-	Delete Redoable Actions	حذف کنش‌های قابل‌ازنو
+	Delete Redoable Actions	حذف کنش‌های قابل انجام دوباره
 	Delete Render Files	حذف پرونده‌های رندر
-	Delete Render Files In to Out	حذف پرونده‌های رندر از ورود تا خروج
+	Delete Render Files In to Out	حذف پرونده‌های رندر بین نقاط ورود و خروج
 	Delete Search Bin	حذف سبد جست‌وجو
 	Delete selected captions	حذف زیرنویس‌های انتخاب‌شده
 	Delete selected markers	حذف نشانگرهای انتخاب‌شده
-	Delete the dimmed actions after the current state? They cannot be redone.	کنش‌های کم‌رنگ پس از وضعیت کنونی حذف شوند؟ قابل‌ازنو نخواهند بود.
+	Delete the dimmed actions after the current state? They cannot be redone.	کنش‌های کم‌رنگ پس از وضعیت کنونی حذف شوند؟ دیگر نمی‌توان آن‌ها را دوباره انجام داد.
 	Delete this preset	حذف این پیش‌تنظیم
 	Delete Track	حذف ترک
 	Delete Tracks	حذف ترک‌ها
@@ -950,7 +950,7 @@
 	Distribute Space Horizontally	توزیع افقی فاصله
 	Distribute Space Vertically	توزیع عمودی فاصله
 	Distribute Vertically	توزیع عمودی
-	Do not delete cache files automatically	پرونده‌های نهان خودکار حذف نشوند
+	Do not delete cache files automatically	پرونده‌های حافظهٔ نهان خودکار حذف نشوند
 	Docking Action	کنش اتصال پنل
 	DOCX Document (.docx)	سند DOCX ‏(‎.docx)
 	Does Not Contain	شامل نیست
@@ -971,7 +971,7 @@
 	DPX Sequence	دنبالهٔ DPX
 	Draft decoding at reduced playback resolution (H.264: faster, some frames less filtered)	رمزگشایی پیش‌نویس با وضوح کاهش‌یافتهٔ پخش (H.264: سریع‌تر، بعضی فریم‌ها با فیلتر کمتر)
 	Drag a clip to slide it between its neighbours.	برای لغزاندن کلیپ میان همسایه‌هایش، آن را بکشید.
-	Drag a clip to slip its source in/out without moving it.	برای لغزاندن ورود/خروج منبع بدون جابجایی کلیپ، آن را بکشید.
+	Drag a clip to slip its source in/out without moving it.	برای جابه‌جایی نقاط ورود و خروج منبع بدون تغییر جای کلیپ، آن را بکشید.
 	Drag an edge to change the clip's speed so it fills the new duration.	لبه را بکشید تا سرعت کلیپ تغییر کند و مدت جدید را پُر کند.
 	Drag an edit point to ripple trim; later clips move to keep the gap closed.	نقطهٔ تدوین را برای پیرایش موجی بکشید؛ کلیپ‌های بعدی جابه‌جا می‌شوند تا شکاف بسته بماند.
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	نقطهٔ تدوین را برای پیرایش غلتشی بکشید: خروج یک کلیپ و ورود بعدی با هم جابه‌جا می‌شوند.
@@ -992,11 +992,11 @@
 	Dropping frames	افت فریم
 	Dry	خشک
 	Dry Out	خروجی خشک
-	Dry Up a Roomy Voice	خشک کردن صدای اتاق‌دار
+	Dry Up a Roomy Voice	کاهش طنین اتاق در صدا
 	Duck against:	کاهش صدا نسبت به:
-	Duck Deep Under Dialogue	کاهش شدید زیر گفت‌وگو
-	Duck Under Dialogue	کاهش زیر گفت‌وگو
-	Duck Under Voice and Effects	کاهش زیر صدا و جلوه‌ها
+	Duck Deep Under Dialogue	کاهش شدید صدا هنگام گفت‌وگو
+	Duck Under Dialogue	کاهش صدا هنگام گفت‌وگو
+	Duck Under Voice and Effects	کاهش صدا هنگام گفتار و جلوه‌ها
 	Ducking	کاهش خودکار بلندی صدا
 	Duration (frames):	مدت (فریم):
 	Duration:	مدت:
@@ -1009,9 +1009,9 @@
 	Dynamics Processing	پردازش دامنهٔ پویا
 	Early Reflections	بازتاب‌های اولیه
 	Earthquake	زمین‌لرزه
-	Ease In	شتاب ورودی
+	Ease In	نرم‌سازی ورود
 	Ease In and Out	نرم‌سازی ورود و خروج
-	Ease Out	شتاب خروجی
+	Ease Out	نرم‌سازی خروج
 	Easing	نرم‌سازی حرکت
 	Echo	پژواک
 	Echo Glow	درخشش اکو
@@ -1084,7 +1084,7 @@
 	End Credits	تیتراژ پایانی
 	End Credits – Roll	تیتراژ پایانی: پیمایشی
 	End of Ramp	پایان رمپ
-	End Off Screen	پایان خارج از نمایشگر
+	End Off Screen	پایان خارج از قاب
 	End Point	نقطهٔ پایان
 	End:	پایان:
 	End: {tc}	پایان: {tc}
@@ -1095,7 +1095,7 @@
 	Enter a project name	نام پروژه را وارد کنید
 	Enter a valid HH:MM:SS:FF timecode	کد زمانی معتبر HH:MM:SS:FF وارد کنید
 	Enter a valid HTTP or HTTPS URL without credentials	نشانی معتبر HTTP یا HTTPS بدون اطلاعات ورود وارد کنید
-	Enter six hex digits, for example FF80C0.	شش رقم شانزده‌شانزدهی، مانند FF80C0 وارد کنید.
+	Enter six hex digits, for example FF80C0.	شش رقم مبنای ۱۶، مانند FF80C0، وارد کنید.
 	Entire Source	تمام منبع
 	Entry	مدخل
 	Enumerate Cameras	فهرست کردن دوربین‌ها
@@ -1113,7 +1113,7 @@
 	Example clip unavailable	کلیپ نمونه در دسترس نیست
 	Exciter Amount	مقدار تحریک‌کننده
 	Exciter Mode	حالت تحریک‌کننده
-	Exclude Unused Clips	حذف کلیپ‌های استفاده‌نشده
+	Exclude Unused Clips	کنار گذاشتن کلیپ‌های استفاده‌نشده
 	Existing XMP files written by other applications are left unchanged.	پرونده‌های XMP موجود که برنامه‌های دیگر نوشته‌اند، بدون تغییر می‌مانند.
 	Exit Trim Mode	خروج از حالت پیرایش
 	Expand All Tracks	گسترش همهٔ ترک‌ها
@@ -1168,7 +1168,7 @@
 	Fast (bilinear)	سریع (دوخطی)
 	Fast Timeline Scroll:	پیمایش سریع خط زمان:
 	Faster Motion	حرکت سریع‌تر
-	Faux Bold	پررنگ مصنوعی
+	Faux Bold	ضخیم مصنوعی
 	Faux Italic	مورب مصنوعی
 	Favorites only	فقط علاقه‌مندی‌ها
 	FCPXML…	FCPXML…
@@ -1182,9 +1182,9 @@
 	Female	زن
 	Fewer · More	کمتر · بیشتر
 	FFT Filter	فیلتر FFT
-	Field Options	گزینه‌های میدان
-	Field Options…	گزینه‌های میدان…
-	Field Order	ترتیب میدان
+	Field Options	گزینه‌های فیلد
+	Field Options…	گزینه‌های فیلد…
+	Field Order	ترتیب فیلدها
 	File Extension	پسوند پرونده
 	File Name & Location	نام و محل پرونده
 	File Name:	نام فایل:
@@ -1230,7 +1230,7 @@
 	Filter Resonance	تشدید فیلتر
 	Final Cut Pro XML…	Final Cut Pro XML…
 	Final Delay	تأخیر نهایی
-	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	صدور Final Draft:\n    • macOS: پرونده → صدور → فیلم‌نامه → تدوین مبتنی بر فیلم‌نامهٔ Avid ‏(‎.txt).\n    • Windows: پرونده → صدور → سند → ذخیره با نوع → تدوین مبتنی بر فیلم‌نامهٔ Avid ‏(‎.txt).
+	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	صدور از Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
 	Find Edges	یافتن لبه‌ها
 	Find in	یافتن در
 	Find in Project	یافتن در پروژه
@@ -1245,10 +1245,10 @@
 	FLAC stores whole-number samples only	FLAC فقط نمونه‌های عدد صحیح ذخیره می‌کند
 	FLAC, stereo 48 kHz 24-bit, lossless	FLAC، استریوی ۴۸ کیلوهرتز و ۲۴ بیت، بی‌اتلاف
 	Flanger	فلنجر
-	Flare	درخشش
-	Flare Brightness	روشنایی درخشش
-	Flare Center	مرکز درخشش
-	Flare Color	رنگ درخشش
+	Flare	فلر
+	Flare Brightness	روشنایی فلر
+	Flare Center	مرکز فلر
+	Flare Color	رنگ فلر
 	Flash Cue	نشانهٔ Flash
 	Flash Cue Marker	نشانگر نشانهٔ Flash
 	Flash Cue Point	نقطهٔ نشانهٔ Flash
@@ -1263,19 +1263,19 @@
 	Focus Shape	شکل فوکوس
 	Focus Size	اندازهٔ فوکوس
 	Fold Motion	حرکت تاشونده
-	Foldback	برگشت تا
+	Foldback	بازتاخوردگی سیگنال
 	Folders	پوشه‌ها
 	Font family	خانوادهٔ قلم
 	Font Style	سبک قلم
 	Fonts used in the project	قلم‌های استفاده‌شده در پروژه
 	Fonts used in the project:	قلم‌های استفاده‌شده در پروژه:
-	For color management parameters, go to the Settings tab in the Color Grading panel.	برای پارامترهای مدیریت رنگ به زبانهٔ تنظیمات در پنل درجه‌بندی رنگ بروید.
+	For color management parameters, go to the Settings tab in the Color Grading panel.	برای پارامترهای مدیریت رنگ به زبانهٔ تنظیمات در پنل رنگ‌پردازی بروید.
 	For color management parameters, go to the Settings tab in the Lumetri Color panel.	برای پارامترهای مدیریت رنگ به زبانهٔ تنظیمات در پنل رنگ Lumetri بروید.
-	For SDI and frame-wrapped MXF: a packet on every frame of a 29.97 fps sequence, not only on the frames with captions	برای SDI و MXF فریم‌بسته: بسته‌ای در هر فریم سکانس ۲۹٫۹۷ فریم بر ثانیه، نه فقط فریم‌های دارای زیرنویس
+	For SDI and frame-wrapped MXF: a packet on every frame of a 29.97 fps sequence, not only on the frames with captions	برای SDI و MXF با بسته‌بندی فریم‌به‌فریم: بسته‌ای در هر فریم سکانس ۲۹٫۹۷ فریم بر ثانیه، نه فقط فریم‌های دارای زیرنویس
 	Forest	جنگل
 	Format and size	قالب و اندازه
 	Four Scopes (RGB, 8 bit)	چهار سنجه (RGB، ‏۸ بیت)
-	Four Scopes (YUV, float, no clamp)	چهار سنجه (YUV، شناور، بدون محدودسازی)
+	Four Scopes (YUV, float, no clamp)	چهار سنجه (YUV، ممیز شناور، بدون محدودسازی)
 	fr	فریم
 	Fractal Influence	تأثیر فراکتال
 	Fractal Type	نوع فراکتال
@@ -1323,11 +1323,11 @@
 	Front Only	فقط جلو
 	Full screen	تمام‌صفحه
 	Full Screen on Monitor	تمام‌صفحه روی نمایشگر
-	Fuzz	فاز
+	Fuzz	فاز (Fuzz)
 	G	G
 	Gain	بهره
 	Gamut Warning Color	رنگ هشدار گسترهٔ رنگ
-	Gang to Program	همگام کردن با برنامه
+	Gang to Program	همگام کردن با نمایشگر برنامه
 	Gap	فاصله
 	Gap Color	رنگ شکاف
 	Gaps	شکاف‌ها
@@ -1357,16 +1357,16 @@
 	Go Back	بازگشت
 	Go Forward	رفتن به جلو
 	Go to Gap	رفتن به شکاف
-	Go to In	رفتن به ورود
-	Go to In (Shift+I)	رفتن به ورود (Shift+I)
+	Go to In	رفتن به نقطهٔ ورود
+	Go to In (Shift+I)	رفتن به نقطهٔ ورود (Shift+I)
 	Go to In Point	رفتن به نقطهٔ ورود
 	Go to Next Caption Segment	رفتن به بخش زیرنویس بعدی
 	Go to Next Edit Point	رفتن به نقطهٔ تدوین بعدی
 	Go to Next Edit Point on Any Track	رفتن به نقطهٔ تدوین بعدی در هر ترک
 	Go to next keyframe	رفتن به فریم کلیدی بعدی
 	Go to Next Marker	رفتن به نشانگر بعدی
-	Go to Out	رفتن به خروج
-	Go to Out (Shift+O)	رفتن به خروج (Shift+O)
+	Go to Out	رفتن به نقطهٔ خروج
+	Go to Out (Shift+O)	رفتن به نقطهٔ خروج (Shift+O)
 	Go to Out Point	رفتن به نقطهٔ خروج
 	Go to Previous Caption Segment	رفتن به بخش زیرنویس قبلی
 	Go to Previous Edit Point	رفتن به نقطهٔ تدوین قبلی
@@ -1382,7 +1382,7 @@
 	Golden Hour	ساعت طلایی
 	GPU acceleration is unavailable; preview renders on the CPU	شتاب GPU در دسترس نیست؛ پیش‌نمایش با پردازنده رندر می‌شود
 	GPU Rendering	رندر GPU
-	Grab bag	کیسهٔ برگزیده
+	Grab bag	متفرقه
 	Gradient Angle	زاویهٔ گرادیان
 	Gradient End	پایان گرادیان
 	Gradient Layer	لایهٔ گرادیان
@@ -1405,7 +1405,7 @@
 	Graphics…	گرافیک‌ها…
 	Green Blurriness	تاری سبز
 	Green Curve	منحنی سبز
-	Green Offset	جابجایی سبز
+	Green Offset	افست سبز
 	Green Power	توان سبز
 	Green Slope	شیب سبز
 	Green-Blue	سبز-آبی
@@ -1457,14 +1457,14 @@
 	HDR White	سفید HDR
 	HDV	HDV
 	Head	سر
-	Head and Tail	سر و دُم
+	Head and Tail	ابتدا و انتها
 	Head Size	اندازهٔ سر
 	Heading	سرتیتر
 	Hear this voice	شنیدن این صدا
 	HELP	راهنما
 	Help script unavailable	فیلم‌نامهٔ راهنما در دسترس نیست
-	Hex	شانزده‌شانزدهی
-	Hex color	رنگ شانزده‌شانزدهی
+	Hex	مبنای ۱۶
+	Hex color	رنگ مبنای ۱۶
 	Hide All Caption Tracks	پنهان کردن همهٔ ترک‌های زیرنویس
 	Hide Back Face	پنهان کردن وجه پشت
 	Hide Demo Project	پنهان کردن پروژهٔ نمایشی
@@ -1480,8 +1480,8 @@
 	High Quality 1080p HD	کیفیت بالا 1080p HD
 	High Quality 2160p 4K	کیفیت بالا 2160p 4K
 	High Quality Playback	پخش با کیفیت بالا
-	High Shelf	قفسهٔ بالا
-	High Shelf Gain	بهرهٔ قفسهٔ بالا
+	High Shelf	شلف فرکانس بالا
+	High Shelf Gain	بهرهٔ شلف فرکانس بالا
 	High Tone	تُن بالا
 	Highlight	برجسته‌سازی
 	Highlight Blue Balance	توازن آبی روشنایی‌ها
@@ -1535,7 +1535,7 @@
 	Ignore Options	گزینه‌های نادیده‌گرفتن
 	Ignore Video	نادیده گرفتن ویدیو
 	Image Control	کنترل تصویر
-	Image Overlay	روکش تصویر
+	Image Overlay	هم‌پوشانی تصویر
 	Image Sequence	دنبالهٔ تصویر
 	Immersive Video	ویدیوی فراگیر
 	Import a preset file…	وارد کردن پروندهٔ پیش‌تنظیم…
@@ -1558,7 +1558,7 @@
 	Imported {n} preset(s); {warnings} with unsupported parameters	{n} پیش‌تنظیم وارد شد؛ {warnings} مورد با پارامترهای پشتیبانی‌نشده
 	Imported “{name}”	«{name}» وارد شد
 	Impulse	ضربه
-	In	داخل
+	In	ورود
 	in	اینچ
 	In a Room	در اتاق
 	In Point	نقطهٔ ورود
@@ -1567,8 +1567,8 @@
 	In the browser, attach a proxy to one clip at a time	در مرورگر، هر بار نسخهٔ واسط را به یک کلیپ پیوست کنید
 	In the Media Cache	در حافظهٔ نهان رسانه
 	In the project	در پروژه
-	In/Out Duration	مدت ورود/خروج
-	In:	در:
+	In/Out Duration	مدت بازهٔ ورود تا خروج
+	In:	ورود:
 	In: {name}	ورود: {name}
 	Include Alpha Channel	شامل کردن کانال آلفا
 	Include captions on import	شامل کردن زیرنویس‌ها هنگام وارد کردن
@@ -1597,7 +1597,7 @@
 	Inner Radius	شعاع درونی
 	Input	ورودی
 	Input Boost	تقویت ورودی
-	Input LUT	جدول جست‌وجوی ورودی
+	Input LUT	LUT ورودی
 	Insert (,)	درج (,)
 	Insert and overwrite sequences as nests or individual clips	درج و بازنویسی سکانس‌ها به‌صورت تودرتو یا کلیپ‌های جداگانه
 	Insert Edit	تدوین درجی
@@ -1733,7 +1733,7 @@ audio.volume	Level	سطح
 	Linked Selection	انتخاب پیوندی
 	Linked {n} clip(s)	{n} کلیپ پیوند خورد
 	Liquid Distortion	اعوجاج مایع
-	List Color Grading Presets	فهرست پیش‌تنظیم‌های درجه‌بندی رنگ
+	List Color Grading Presets	فهرست پیش‌تنظیم‌های رنگ‌پردازی
 	Loaded “{name}”	«{name}» بارگذاری شد
 	Loading language font…	در حال بارگذاری قلم زبان…
 	Loading the speech model	در حال بارگذاری مدل گفتار
@@ -1747,7 +1747,7 @@ audio.volume	Level	سطح
 	Logo Cutout	برش نشان
 	Long Shadow	سایهٔ بلند
 	Look	ظاهر
-	Look LUT	جدول جست‌وجوی ظاهر
+	Look LUT	LUT ظاهر
 	Look-Ahead Time	زمان پیش‌نگری
 	Lookahead	پیش‌نگری
 	Looks for a newer FilmCraft release and offers to update.	نسخهٔ جدیدتر FilmCraft را جست‌وجو و به‌روزرسانی پیشنهاد می‌کند.
@@ -1761,10 +1761,10 @@ audio.volume	Level	سطح
 	Louver	کرکره
 	Low Frequency Cut	قطع فرکانس پایین
 	Low Pass	پایین‌گذر
-	Low Shelf	قفسهٔ پایین
-	Low Shelf Gain	بهرهٔ قفسهٔ پایین
+	Low Shelf	شلف فرکانس پایین
+	Low Shelf Gain	بهرهٔ شلف فرکانس پایین
 	Low Tone	تُن پایین
-	Lower First	پایین نخست
+	Lower First	فیلد پایینی نخست
 	Lower Left	پایین چپ
 	Lower Right	پایین راست
 	Lower Third – Rule	زیرنویس یک‌سوم پایینی: خط
@@ -1787,7 +1787,7 @@ audio.volume	Level	سطح
 	Lumetri Presets	پیش‌تنظیم‌های Lumetri
 	Lumetri Scopes	سنجه‌های Lumetri
 	Luminance Threshold	آستانهٔ درخشندگی
-	LUT	جدول جست‌وجو
+	LUT	LUT
 	M	M
 	Magnify	بزرگ‌نمایی
 	Magnify (Legacy)	بزرگ‌نمایی (قدیمی)
@@ -1804,7 +1804,7 @@ audio.volume	Level	سطح
 	Make Subclip	ایجاد زیرکلیپ
 	Make Subclip…	ایجاد زیرکلیپ…
 	Make Subsequence	ایجاد زیرسکانس
-	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	{n} کلیپ انتخاب‌شده آفلاین می‌شود. تا پیوند دوباره، لوح آفلاین نمایش می‌دهند.
+	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	{n} کلیپ انتخاب‌شده آفلاین می‌شود. تا پیوند دوباره، صفحهٔ آفلاین به‌جای تصویر آن‌ها نمایش داده می‌شود.
 	Makeup	جبران بهره
 	Male	مرد
 	Manage Colors	مدیریت رنگ‌ها
@@ -1817,14 +1817,14 @@ audio.volume	Level	سطح
 	Map White To	نگاشت سفید به
 	Maps full-range levels into 16–235 (video range) with a luma curve	سطوح کامل را با منحنی روشنایی به ۱۶ تا ۲۳۵ (دامنهٔ ویدیو) نگاشت می‌کند
 	Mark Clip	علامت‌گذاری کلیپ
-	Mark In	علامت ورود
-	Mark In (Hover Scrub)	علامت ورود (مرور با نشانگر)
-	Mark In (I)	علامت ورود (I)
-	Mark Offscreen	علامت خارج از نمایشگر
-	Mark or clear the selected candle rows as off-screen	علامت‌گذاری یا پاک کردن حالت خارج از نمایشگر ردیف‌های شمع انتخاب‌شده
-	Mark Out	علامت خروج
-	Mark Out (Hover Scrub)	علامت خروج (مرور با نشانگر)
-	Mark Out (O)	علامت خروج (O)
+	Mark In	تعیین نقطهٔ ورود
+	Mark In (Hover Scrub)	تعیین نقطهٔ ورود (مرور با نشانگر)
+	Mark In (I)	تعیین نقطهٔ ورود (I)
+	Mark Offscreen	علامت‌گذاری خارج از قاب
+	Mark or clear the selected candle rows as off-screen	افزودن یا برداشتن علامت خارج از قاب برای ردیف‌های شمع انتخاب‌شده
+	Mark Out	تعیین نقطهٔ خروج
+	Mark Out (Hover Scrub)	تعیین نقطهٔ خروج (مرور با نشانگر)
+	Mark Out (O)	تعیین نقطهٔ خروج (O)
 	Mark Selection	علامت‌گذاری انتخاب
 	Mark Split	علامت جداسازی
 	Mark this line at the Source playhead	علامت‌گذاری این خط در نشانگر پخش منبع
@@ -1886,7 +1886,7 @@ audio.volume	Level	سطح
 	Media Browser Settings	تنظیمات مرورگر رسانه
 	Media Cache	حافظهٔ نهان رسانه
 	Media Cache Database	پایگاه دادهٔ حافظهٔ نهان رسانه
-	Media Cache Files	پرونده‌های نهان رسانه
+	Media Cache Files	پرونده‌های حافظهٔ نهان رسانه
 	Media Cache Management	مدیریت حافظهٔ نهان رسانه
 	Media Cache…	حافظهٔ نهان رسانه…
 	Media colour space (from file metadata): {detected}	فضای رنگ رسانه (از فرادادهٔ پرونده): {detected}
@@ -1932,7 +1932,7 @@ audio.volume	Level	سطح
 	Min	کمینه
 	Minimize All Tracks	کمینه کردن همهٔ ترک‌ها
 	Minimum time	کمینهٔ زمان
-	Minimum time interval thinning	کاهش فریم‌ها با کمینهٔ فاصلهٔ زمانی
+	Minimum time interval thinning	کاهش فریم‌های کلیدی بر اساس کمینهٔ فاصلهٔ زمانی
 	Minor Radius	شعاع کوچک
 	minute(s)	دقیقه
 	Mirror Alternate	قرینه‌سازی متناوب
@@ -1968,7 +1968,7 @@ audio.volume	Level	سطح
 	Motion Camera	دوربین حرکتی
 	Motion Graphics Template…	الگوی موشن‌گرافیک…
 	Motion Preset	پیش‌تنظیم حرکت
-	Motion Tween	میان‌فریم حرکت
+	Motion Tween	درون‌یابی حرکت
 	Move All Audio Targets Down	انتقال همهٔ هدف‌های صدا به پایین
 	Move All Audio Targets Up	انتقال همهٔ هدف‌های صدا به بالا
 	Move All Video Targets Down	انتقال همهٔ هدف‌های ویدیو به پایین
@@ -2031,7 +2031,7 @@ audio.volume	Level	سطح
 	Name and role on a coloured slab that widens with the name.	نام و نقش روی لوح رنگی که با طول نام عریض می‌شود.
 	Name Color	رنگ نام
 	Name over a thin rule that always matches the name's width.	نام بالای خط نازکی که همیشه هم‌عرض نام است.
-	Name Overlay	روکش نام
+	Name Overlay	نمایش نام روی تصویر
 	Name Size	اندازهٔ نام
 	Name the preset	نام‌گذاری پیش‌تنظیم
 	Names	نام‌ها
@@ -2062,7 +2062,7 @@ audio.volume	Level	سطح
 	New narration	روایت جدید
 	New Offline File	پروندهٔ آفلاین جدید
 	New Project	پروژهٔ جدید
-	New Project Panel	پنل پروژهٔ جدید
+	New Project Panel	پنل جدید پروژه
 	New Project Shortcut	میان‌بر پروژهٔ جدید
 	New Rectangle	مستطیل جدید
 	New Search Bin	سبد جست‌وجوی جدید
@@ -2091,11 +2091,11 @@ audio.volume	Level	سطح
 	no Chinese font is installed on this system; the interface stays in English	قلم چینی روی سیستم نصب نیست؛ رابط انگلیسی می‌ماند
 	No cleanup is due. Check Bin Backup Limits to change the policy.	پاک‌سازی لازم نیست. برای تغییر سیاست، محدودیت‌های پشتیبان سبد را بررسی کنید.
 	no clip	بدون کلیپ
-	No contributor data was built into this copy.	هیچ دادهٔ مشارکت‌کننده‌ای در این نسخه ساخته نشده است.
+	No contributor data was built into this copy.	داده‌ای دربارهٔ مشارکت‌کنندگان در این نسخه گنجانده نشده است.
 	No effects	بدون جلوه
 	No events.	رویدادی وجود ندارد.
 	No export preset named `{name}`	پیش‌تنظیم صدوری با نام `{name}` وجود ندارد
-	No Fields (Progressive Scan)	بدون میدان (پویش پیشرونده)
+	No Fields (Progressive Scan)	بدون فیلد (پویش پیشرونده)
 	No file dialog is available here; type the path instead.	کادر انتخاب پرونده اینجا در دسترس نیست؛ به‌جایش مسیر را تایپ کنید.
 	No file service is available	سرویس پرونده در دسترس نیست
 	no GPU adapter: the CPU compositor is used	آداپتور GPU نیست: ترکیب‌گر پردازنده استفاده می‌شود
@@ -2110,7 +2110,7 @@ audio.volume	Level	سطح
 	No matching markers	نشانگر مطابقی نیست
 	No matching text.	متن مطابقی نیست.
 	No matching words.	واژهٔ مطابقی نیست.
-	No model credits were built into this copy.	هیچ اعتبار مدلی در این نسخه ساخته نشده است.
+	No model credits were built into this copy.	اطلاعاتی دربارهٔ پدیدآورندگان مدل در این نسخه گنجانده نشده است.
 	No Motion	بدون حرکت
 	No multi-camera clip at the playhead	کلیپ چنددوربینی در نشانگر پخش نیست
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	افزونه‌ای نصب نیست. تغییرات از اجرای بعدی FilmCraft اعمال می‌شوند.
@@ -2140,7 +2140,7 @@ audio.volume	Level	سطح
 	Normalize Mix Track to:	نرمال‌سازی ترک میکس به:
 	Normalize Mix Track…	نرمال‌سازی ترک میکس…
 	not available in this session	در این نشست در دسترس نیست
-	Not every caption fits this format	همهٔ زیرنویس‌ها در این قالب جا نمی‌گیرند
+	Not every caption fits this format	همهٔ زیرنویس‌ها با این قالب سازگار نیستند
 	Not matched yet	هنوز تطبیق نیافته
 	Not Now	اکنون نه
 	Not supported by FilmCraft's encoders yet	هنوز رمزگذارهای FilmCraft پشتیبانی نمی‌کنند
@@ -2185,12 +2185,12 @@ audio.volume	Level	سطح
 	Numbered BMP stills (24-bit)	تصاویر BMP شماره‌دار (۲۴ بیت)
 	Numbered DPX stills (10-bit RGB)	تصاویر DPX شماره‌دار (RGB ده‌بیتی)
 	Numbered JPEG stills (quality 90)	تصاویر JPEG شماره‌دار (کیفیت ۹۰)
-	Numbered OpenEXR stills (half float, linear, uncompressed)	تصاویر OpenEXR شماره‌دار (نیمه‌شناور، خطی، بدون فشرده‌سازی)
+	Numbered OpenEXR stills (half float, linear, uncompressed)	تصاویر OpenEXR شماره‌دار (ممیز شناور ۱۶ بیتی، خطی، بدون فشرده‌سازی)
 	Numbered PNG stills at the sequence's frame size	تصاویر PNG شماره‌دار با اندازهٔ فریم سکانس
 	Numbered Targa stills (24-bit, uncompressed)	تصاویر Targa شماره‌دار (۲۴ بیت، بدون فشرده‌سازی)
 	Numbered TIFF stills (RGB, 8-bit)	تصاویر TIFF شماره‌دار (RGB هشت‌بیتی)
 	Obsolete	منسوخ
-	Off Screen	خارج از نمایشگر
+	Off Screen	خارج از قاب
 	Offline All	آفلاین کردن همه
 	Offline File…	پروندهٔ آفلاین…
 	Offset (Turbulence)	جابجایی (آشفتگی)
@@ -2204,11 +2204,11 @@ audio.volume	Level	سطح
 	OMF…	OMF…
 	Omni	همه‌جهته
 	On Original Image	روی تصویر اصلی
-	On Transparent	روی شفاف
+	On Transparent	روی پس‌زمینهٔ شفاف
 	Only you can change AI Integrations: control input can't set its values.	فقط شما می‌توانید یکپارچه‌سازی هوش مصنوعی را تغییر دهید؛ ورودی کنترل نمی‌تواند مقادیر آن را تنظیم کند.
 	Only you can change AI Integrations: these values were changed by an agent or a script, so they were put back. Set them yourself and click OK.	فقط شما می‌توانید یکپارچه‌سازی هوش مصنوعی را تغییر دهید؛ این مقادیر توسط عامل یا اسکریپت تغییر کرده بود و بازگردانده شد. خودتان تنظیم کنید و تأیید را بزنید.
-	Opacity 0 → 100 % over the first second	تیرگی ۰ → ۱۰۰٪ در ثانیهٔ اول
-	Opacity 100 → 0 % over the last second	تیرگی ۱۰۰ → ۰٪ در ثانیهٔ آخر
+	Opacity 0 → 100 % over the first second	ماتی ۰ → ۱۰۰٪ در ثانیهٔ اول
+	Opacity 100 → 0 % over the last second	ماتی ۱۰۰ → ۰٪ در ثانیهٔ آخر
 	Open a project clip in Source to insert or overwrite.	برای درج یا بازنویسی، کلیپ پروژه را در منبع باز کنید.
 	Open a sequence to export	برای صدور، سکانسی باز کنید
 	Open a sequence to search its graphics	برای جست‌وجوی گرافیک، سکانسی باز کنید
@@ -2250,7 +2250,7 @@ audio.volume	Level	سطح
 	Order	ترتیب
 	Ordering	ترتیب
 	Ordering:	ترتیب:
-	Out	بیرون
+	Out	خروج
 	out	خروج
 	Out Point	نقطهٔ خروج
 	Out Points	نقطه‌های خروج
@@ -2265,7 +2265,7 @@ audio.volume	Level	سطح
 	Outro Duration	مدت خروجی
 	Outside Color	رنگ بیرون
 	Overflow	سرریز
-	Override media colour space:	بازنویسی فضای رنگ رسانه:
+	Override media colour space:	تعیین دستی فضای رنگ رسانه:
 	Overshoot	فراجهش
 	Overwrite	بازنویسی
 	Overwrite (.)	بازنویسی (.)
@@ -2278,11 +2278,11 @@ audio.volume	Level	سطح
 	Paint Bucket	سطل رنگ
 	Paint On Black	نقاشی روی سیاه
 	Paint On Original Image	نقاشی روی تصویر اصلی
-	Paint On Transparent	نقاشی روی شفاف
+	Paint On Transparent	نقاشی روی پس‌زمینهٔ شفاف
 	Paint On White	نقاشی روی سفید
 	Paint Style	سبک نقاشی
 	Paint Surface	سطح نقاشی
-	Pan	جابه‌جایی نما
+	Pan	پنینگ
 	Pan (Y Axis)	پنینگ (محور Y)
 	Pan / balance (drag; double-click: centre)	پنینگ / توازن (بکشید؛ دوبار کلیک: مرکز)
 	Panel shortcuts override application shortcuts while that panel has focus	هنگام تمرکز پنل، میان‌برهای پنل بر میان‌برهای برنامه اولویت دارند
@@ -2340,7 +2340,7 @@ audio.volume	Level	سطح
 	Plain Text (.txt)	متن ساده (‎.txt)
 	Plain text .txt supported.	متن سادهٔ ‎.txt پشتیبانی می‌شود.
 	Plain-text script	فیلم‌نامهٔ متن ساده
-	Plate	لوح
+	Plate	پلیت
 	Plateau Wipe	گذار فلاتی
 	Plateaus	فلات‌ها
 	Plates	پلیت‌ها
@@ -2366,7 +2366,7 @@ audio.volume	Level	سطح
 	Playhead Centering Range	بازهٔ وسط‌چینی نشانگر پخش
 	Playhead position determines trim monitor loop playback	موقعیت نشانگر پخش، تکرار پخش نمایشگر پیرایش را تعیین می‌کند
 	Playhead:	نشانگر پخش:
-	Playing in time	پخش به‌موقع
+	Playing in time	پخش در زمان واقعی
 	Plugins	افزونه‌ها
 	Plugins…	افزونه‌ها…
 	PNG	PNG
@@ -2393,7 +2393,7 @@ audio.volume	Level	سطح
 	Point Text	متن نقطه‌ای
 	Pointer Color	رنگ نشانگر
 	Policy	سیاست
-	Polygon Sides	ضلع‌های چندضلعی
+	Polygon Sides	تعداد ضلع‌های چندضلعی
 	Pop Motion	حرکت جهشی
 	Position & Rotation	موقعیت و چرخش
 	Position Amount	مقدار موقعیت
@@ -2500,8 +2500,8 @@ audio.volume	Level	سطح
 	Random Seed	بذر تصادفی
 	Randomize Colors	تصادفی‌سازی رنگ‌ها
 	Range marker	نشانگر بازه
-	Rate Stretch Tool	ابزار کشش نرخ
-	Ray	نیم‌خط
+	Rate Stretch Tool	ابزار کشش زمانی
+	Ray	پرتو
 	Ray Color	رنگ پرتو
 	Ray Length	طول پرتو
 	Rays Only	فقط پرتوها
@@ -2525,7 +2525,7 @@ audio.volume	Level	سطح
 	Reconnected {count} Script candle(s)	{count} شمع فیلم‌نامه دوباره متصل شد
 	Record	ضبط
 	Record (voice-over on the record-enabled track)	ضبط (روایت روی ترک آمادهٔ ضبط)
-	Record script marks	ضبط علامت‌های فیلم‌نامه
+	Record script marks	ثبت علامت‌های فیلم‌نامه
 	Recorded {n} multi-camera cut(s)	{n} برش چنددوربینی ضبط شد
 	Recording voice-over…	در حال ضبط روایت…
 	Recover Sequence	بازیابی سکانس
@@ -2535,7 +2535,7 @@ audio.volume	Level	سطح
 	Recovery copy: {dir}	نسخهٔ بازیابی: {dir}
 	Red Blurriness	تاری قرمز
 	Red Curve	منحنی قرمز
-	Red Offset	جابجایی قرمز
+	Red Offset	افست قرمز
 	Red Power	توان قرمز
 	Red Slope	شیب قرمز
 	Red-Blue	قرمز-آبی
@@ -2564,10 +2564,10 @@ audio.volume	Level	سطح
 	Refresh Project	تازه‌سازی پروژه
 	Refresh Sort Order	تازه‌سازی ترتیب مرتب‌سازی
 	Rel	رهاسازی
-	Release	رهاسازی
+	Release	زمان رهاسازی
 	Release Time	زمان رهاسازی
 	Relink canceled; Script marks were preserved.	پیوند دوباره لغو شد؛ علامت‌های فیلم‌نامه حفظ شدند.
-	Relink others automatically	پیوند دوبارهٔ خودکار دیگران
+	Relink others automatically	پیوند دوبارهٔ خودکار سایر موارد
 	Remaining	باقی‌مانده
 	Remix	بازترکیب
 	Remix Properties	ویژگی‌های بازترکیب
@@ -2586,7 +2586,7 @@ audio.volume	Level	سطح
 	Remove from Favorites	حذف از علاقه‌مندی‌ها
 	Remove from Recent Files	حذف از پرونده‌های اخیر
 	Remove keyframe	حذف فریم کلیدی
-	Remove Media Cache Files	حذف پرونده‌های نهان رسانه
+	Remove Media Cache Files	حذف پرونده‌های حافظهٔ نهان رسانه
 	Remove Pauses	حذف مکث‌ها
 	Remove Row	حذف ردیف
 	Remove saved color	حذف رنگ ذخیره‌شده
@@ -2598,8 +2598,8 @@ audio.volume	Level	سطح
 	Render audio clip effects	رندر جلوه‌های کلیپ صوتی
 	Render audio when rendering video	رندر صدا هنگام رندر ویدیو
 	Render Edit in Audition files to:	رندر پرونده‌های ویرایش در Audition به:
-	Render Effects In to Out	رندر جلوه‌ها از ورود تا خروج
-	Render In to Out	رندر از ورود تا خروج
+	Render Effects In to Out	رندر جلوه‌ها بین نقاط ورود و خروج
+	Render In to Out	رندر بین نقاط ورود و خروج
 	Render Selection	رندر انتخاب
 	Rendered preview	پیش‌نمایش رندرشده
 	Renderer	رندرکننده
@@ -2626,7 +2626,7 @@ audio.volume	Level	سطح
 	Reset Interface Zoom	بازنشانی بزرگ‌نمایی رابط
 	Reset Parameter	بازنشانی پارامتر
 	Reset Tile Count	بازنشانی تعداد کاشی‌ها
-	Reset to As Shot	بازنشانی به هنگام عکاسی
+	Reset to As Shot	بازنشانی به تنظیمات زمان ثبت
 	Reset to Grid	بازنشانی به شبکه
 	Reset to Saved Layout	بازنشانی به چیدمان ذخیره‌شده
 	Resize floating panel	تغییر اندازهٔ پنل شناور
@@ -2634,11 +2634,11 @@ audio.volume	Level	سطح
 	Response	پاسخ
 	Responsive Design - Position	طراحی واکنش‌گرا: موقعیت
 	Responsive Design - Time	طراحی واکنش‌گرا: زمان
-	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	طراحی واکنش‌گرا: زمان، فریم‌های کلیدی لایهٔ گرافیک را بازنگاشت می‌کند؛ جلوه‌های کلیپ مانند تیرگی و حرکت زمان رسانه را حفظ می‌کنند
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	طراحی واکنش‌گرا: زمان، فریم‌های کلیدی لایهٔ گرافیک را بازنگاشت می‌کند؛ جلوه‌های کلیپ مانند ماتی و حرکت زمان رسانه را حفظ می‌کنند
 	Restore Arrangement	بازیابی آرایش
 	Restore Captions from Source Clip	بازیابی زیرنویس‌ها از کلیپ منبع
 	Restore Copy	بازیابی نسخه
-	Restore Frame	بازیابی فریم
+	Restore Frame	بازگردانی قاب
 	Restore open sequences when opening projects	بازیابی سکانس‌های باز هنگام باز کردن پروژه‌ها
 	Restore Original	بازیابی اصل
 	Restore Program Monitor	بازیابی نمایشگر برنامه
@@ -2655,7 +2655,7 @@ audio.volume	Level	سطح
 	Reveal Sequence in Project	نمایان کردن سکانس در پروژه
 	Reverb	طنین
 	Reverb Amount	میزان طنین
-	Reverse Field Dominance	معکوس کردن تقدم میدان
+	Reverse Field Dominance	معکوس کردن تقدم فیلدها
 	Reverse Match Frame	تطبیق معکوس فریم
 	Reverse Speed	سرعت معکوس
 	Revert Remix	بازگردانی بازترکیب
@@ -2673,14 +2673,14 @@ audio.volume	Level	سطح
 	Right click is reserved for opening slider settings and cannot be assigned.	کلیک راست برای باز کردن تنظیمات لغزنده رزرو شده و قابل تخصیص نیست.
 	Right to left	راست به چپ
 	Ripple Delete	حذف موجی
-	Ripple Delete Head Frame	حذف موجی فریم سر
+	Ripple Delete Head Frame	حذف موجی فریم آغازین
 	Ripple Edit Tool	ابزار تدوین موجی
 	Ripple Edit, Shifting Trailing Clips	تدوین موجی با جابجایی کلیپ‌های پسین
 	Ripple Sequence Markers	جابجایی موجی نشانگرهای سکانس
 	Ripple trim adds edits to keep both sides of trim in sync	پیرایش موجی نقاط تدوین می‌افزاید تا دو سمت پیرایش همگام بمانند
-	Ripple Trim In	پیرایش موجی ورود
+	Ripple Trim In	پیرایش موجی نقطهٔ ورود
 	Ripple Trim Next Edit to Playhead	پیرایش موجی نقطهٔ تدوین بعدی تا نشانگر پخش
-	Ripple Trim Out	پیرایش موجی خروج
+	Ripple Trim Out	پیرایش موجی نقطهٔ خروج
 	Ripple Trim Previous Edit to Playhead	پیرایش موجی نقطهٔ تدوین قبلی تا نشانگر پخش
 	Role	نقش
 	Roll	غلتش
@@ -2708,7 +2708,7 @@ audio.volume	Level	سطح
 	Sat vs Sat	اشباع در برابر اشباع
 	Saturation at 50 %	اشباع در ۵۰٪
 	Saturation Min	کمینهٔ اشباع
-	Save .cfa and .pek media cache files next to original media files when possible	در صورت امکان، پرونده‌های نهان ‎.cfa و ‎.pek کنار پرونده‌های رسانهٔ اصلی ذخیره شوند
+	Save .cfa and .pek media cache files next to original media files when possible	در صورت امکان، پرونده‌های حافظهٔ نهان ‎.cfa و ‎.pek کنار پرونده‌های رسانهٔ اصلی ذخیره شوند
 	Save All	ذخیرهٔ همه
 	Save Arrangement	ذخیرهٔ آرایش
 	Save Arrangement…	ذخیرهٔ آرایش…
@@ -2749,16 +2749,16 @@ audio.volume	Level	سطح
 	Scan Lines	خطوط پویش
 	Scan Presets Folder	پویش پوشهٔ پیش‌تنظیم‌ها
 	Scene	صحنه
-	Scene Edit Detection	تشخیص تدوین صحنه
-	Scene Edit Detection: analysing in the background (see Progress)	تشخیص تدوین صحنه: تحلیل در پس‌زمینه (پیشرفت را ببینید)
-	Scene Edit Detection…	تشخیص تدوین صحنه…
+	Scene Edit Detection	تشخیص برش صحنه
+	Scene Edit Detection: analysing in the background (see Progress)	تشخیص برش صحنه: تحلیل در پس‌زمینه (پیشرفت را ببینید)
+	Scene Edit Detection…	تشخیص برش صحنه…
 	Scene:	صحنه:
 	Scientific Filter	فیلتر علمی
 	Scope	محدوده
 	Scope settings	تنظیمات سنجه
 	Scratch disk location for Captured Audio	محل دیسک موقت برای صدای ضبط‌شده
 	Screen	اسکرین
-	Script	خط
+	Script	فیلم‌نامه
 	Script help	راهنمای فیلم‌نامه
 	Script line	خط فیلم‌نامه
 	Script mark	علامت فیلم‌نامه
@@ -2800,7 +2800,7 @@ audio.volume	Level	سطح
 	Select a bin in the Project panel	سبدی در پنل پروژه انتخاب کنید
 	Select a candle first.	ابتدا شمعی انتخاب کنید.
 	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	ردیف شمع را انتخاب کنید، فریم مطابق را در منبع بیابید و دکمهٔ لوزی علامت در فیلم‌نامه را بزنید. برای بازگشت به فریم روی علامت کلیک کنید.
-	Select a clip to grade	کلیپی برای درجه‌بندی رنگ انتخاب کنید
+	Select a clip to grade	کلیپی برای رنگ‌پردازی انتخاب کنید
 	Select a clip to see its properties	برای دیدن ویژگی‌ها کلیپی انتخاب کنید
 	Select a clip to view its metadata.	برای دیدن فراداده کلیپی انتخاب کنید.
 	Select a graphic clip, or use the Type tool (T) on the Program monitor	کلیپ گرافیکی انتخاب کنید یا ابزار متن (T) را در نمایشگر برنامه به کار ببرید
@@ -2830,7 +2830,7 @@ audio.volume	Level	سطح
 	Select Next Graphic	انتخاب گرافیک بعدی
 	Select Next Layer	انتخاب لایهٔ بعدی
 	Select Next Panel	انتخاب پنل بعدی
-	Select one available media clip, subclip, or multicamera source in Project first.	ابتدا یک کلیپ رسانه، زیرکلیپ یا منبع چنددوربینی در پروژه انتخاب کنید.
+	Select one available media clip, subclip, or multicamera source in Project first.	ابتدا یک کلیپ رسانه، زیرکلیپ یا منبع چنددوربینیِ در دسترس را در پروژه انتخاب کنید.
 	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	برای تغییر نام، یک کلیپ (یا کلیپ پیوندی) در خط زمان، یا یک مورد در پنل پروژه انتخاب کنید
 	Select only media clips or subclips in Project.	در پروژه فقط کلیپ رسانه یا زیرکلیپ انتخاب کنید.
 	Select Playback Resolution	انتخاب وضوح پخش
@@ -2864,7 +2864,7 @@ audio.volume	Level	سطح
 	Separate Audio	جدا کردن صدا
 	Separate Files	پرونده‌های جداگانه
 	Sepia Tone	ته‌رنگ سپیا
-	Sequence	دنباله
+	Sequence	سکانس
 	Sequence Color Management	مدیریت رنگ سکانس
 	Sequence From Clip	سکانس از کلیپ
 	Sequence Name	نام سکانس
@@ -2887,7 +2887,7 @@ audio.volume	Level	سطح
 	Set Creative Look	تعیین ظاهر خلاقانه
 	Set focus on the Timeline when performing Insert/Overwrite edits	تمرکز روی خط زمان هنگام تدوین درجی/بازنویسی
 	Set Gain to:	تنظیم بهره روی:
-	Set Input LUT	تعیین جدول جست‌وجوی ورودی
+	Set Input LUT	تعیین LUT ورودی
 	Set Playhead	تعیین نشانگر پخش
 	Set Poster Frame	تعیین فریم معرف
 	Set Project Panel View	تعیین نمای پنل پروژه
@@ -2899,7 +2899,7 @@ audio.volume	Level	سطح
 	Set Work Area Bar In Point	تعیین نقطهٔ ورود نوار محدودهٔ کاری
 	Set Work Area Bar Out Point	تعیین نقطهٔ خروج نوار محدودهٔ کاری
 	Setting	تنظیم
-	Setup	راه‌اندازی
+	Setup	چیدمان
 	SFX	جلوه‌های صوتی
 	Shadow Angle	زاویهٔ سایه
 	Shadow Blue Balance	توازن آبی سایه
@@ -2908,7 +2908,7 @@ audio.volume	Level	سطح
 	Shadow Distance	فاصلهٔ سایه
 	Shadow Green Balance	توازن سبز سایه
 	Shadow Only	فقط سایه
-	Shadow Opacity	تیرگی سایه
+	Shadow Opacity	ماتی سایه
 	Shadow Red Balance	توازن قرمز سایه
 	Shadow Size	اندازهٔ سایه
 	Shadow Tint	ته‌رنگ سایه
@@ -2994,7 +2994,7 @@ audio.volume	Level	سطح
 	Single-band Compressor	فشرده‌ساز تک‌بانده
 	Sinusoidal	سینوسی
 	Six procedural 1080p clips with sound	شش کلیپ رویه‌ای 1080p همراه صدا
-	Size / Opacity	اندازه / تیرگی
+	Size / Opacity	اندازه / ماتی
 	Skew Axis	محور کجی
 	Slab Color	رنگ لوح
 	Slats	تیغه‌ها
@@ -3040,17 +3040,17 @@ audio.volume	Level	سطح
 	Soft Wipe	گذار نرم
 	Soften Harshness	کاهش تندی صدا
 	software rendering	رندر نرم‌افزاری
-	Solid	پیوسته
+	Solid	یکدست
 	Solid Colors	رنگ‌های یکدست
-	Solo	تک‌نمایی
-	Solo safe	محفوظ از تک‌نمایی
+	Solo	تک‌نوازی
+	Solo safe	حفظ پخش در حالت تک‌نوازی
 	Something went wrong while drawing the window. Your project is still open; save it to be safe.	هنگام ترسیم پنجره مشکلی رخ داد. پروژه هنوز باز است؛ برای اطمینان ذخیره کنید.
 	Sort Icons	مرتب‌سازی آیکون‌ها
 	Sort Order	ترتیب مرتب‌سازی
 	Source and sequence	منبع و سکانس
 	Source channels the selected audio clips play:	کانال‌های منبع که کلیپ‌های صوتی انتخاب‌شده پخش می‌کنند:
-	Source In/Out	ورود/خروج منبع
-	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	ورود/خروج منبع فقط یک فریم است. برای صدور کل سکانس «تمام منبع» را انتخاب کنید.
+	Source In/Out	بازهٔ ورود تا خروج منبع
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	بازهٔ بین نقاط ورود و خروج منبع فقط یک فریم است. برای صدور کل سکانس «تمام منبع» را انتخاب کنید.
 	Source Play/Stop	پخش/توقف منبع
 	Source Point	نقطهٔ منبع
 	Source Settings	تنظیمات منبع
@@ -3108,7 +3108,7 @@ audio.volume	Level	سطح
 	Start Color	رنگ آغاز
 	Start Export Queue	آغاز صف صدور
 	Start of Ramp	آغاز رمپ
-	Start Off Screen	آغاز خارج از نمایشگر
+	Start Off Screen	آغاز خارج از قاب
 	Start Point	نقطهٔ آغاز
 	Start Queue	آغاز صف
 	Start Voice-over Recording	آغاز ضبط روایت
@@ -3171,26 +3171,26 @@ audio.volume	Level	سطح
 	Stroke 2 Color	رنگ دورخط ۲
 	Stroke 2 Type	نوع دورخط ۲
 	Stroke 2 Width	عرض دورخط ۲
-	Stroke Angle	زاویهٔ دورخط
-	Stroke Density	تراکم دورخط
-	Stroke Length (secs)	طول دورخط (ثانیه)
+	Stroke Angle	زاویهٔ رد قلم‌مو
+	Stroke Density	تراکم ردهای قلم‌مو
+	Stroke Length (secs)	مدت رد قلم‌مو (ثانیه)
 	Stroke line cap	انتهای خط دورخط
 	Stroke line join	اتصال خط دورخط
 	Stroke Only	فقط دورخط
-	Stroke Randomness	تصادفی بودن دورخط
+	Stroke Randomness	تغییرات تصادفی رد قلم‌مو
 	Stroke Type	نوع دورخط
-	Stroke Width	پهنای ضربه
+	Stroke Width	عرض دورخط
 	Studio Reverb	طنین استودیویی
 	Subclip End	پایان زیرکلیپ
 	Subclip Start	آغاز زیرکلیپ
 	Subclip:	زیرکلیپ:
 	Subclip: {name}	زیرکلیپ: {name}
 	SubRip Subtitle (.srt)	زیرنویس SubRip ‏(‎.srt)
-	Subspace Warp	تاب‌دادن زیر‌فضا
+	Subspace Warp	تغییرشکل زیر‌فضا
 	Sum multichannel outputs to mono in Source Monitor	جمع خروجی‌های چندکاناله به مونو در نمایشگر منبع
 	Super Narrow	بسیار باریک
-	Surface Gloss	درخشش سطح
-	Surface Material	مادهٔ سطح
+	Surface Gloss	براقیت سطح
+	Surface Material	متریال سطح
 	Surround Reverb	طنین فراگیر
 	Swap	تعویض
 	Swap Channels	تعویض کانال‌ها
@@ -3260,9 +3260,9 @@ audio.volume	Level	سطح
 	That’s the candle. It shows which rows the take covers. Double-click the candle or its thumbnail to open the take in Source. Press Space to play.	این همان شمع است. ردیف‌های تحت پوشش برداشت را نشان می‌دهد. برای باز کردن برداشت در منبع، روی شمع یا بندانگشتی آن دوبار کلیک کنید. برای پخش Space بزنید.
 	The active sequence changed. Cancel and open Project Settings again.	سکانس فعال تغییر کرد. لغو کنید و تنظیمات پروژه را دوباره باز کنید.
 	The clip or the sequence changed while the Clip Mismatch question was open; the edit was not made.	کلیپ یا سکانس هنگام باز بودن پرسش ناسازگاری کلیپ تغییر کرد؛ تدوین انجام نشد.
-	The clip's effects changed while the LUT was chosen; the LUT was not set.	جلوه‌های کلیپ هنگام انتخاب جدول جست‌وجو تغییر کرد؛ جدول تنظیم نشد.
+	The clip's effects changed while the LUT was chosen; the LUT was not set.	جلوه‌های کلیپ هنگام انتخاب LUT تغییر کرد؛ LUT تنظیم نشد.
 	The connected displays changed. Choose again.	نمایشگرهای متصل تغییر کردند. دوباره انتخاب کنید.
-	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	سرور کنترل غیرفعال است: FILMCRAFT_CONTROL_TOKEN باید شامل ۶۴ نویسهٔ تصادفی شانزده‌شانزدهی باشد (docs/control-protocol.md را ببینید)
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	سرور کنترل غیرفعال است: FILMCRAFT_CONTROL_TOKEN باید شامل ۶۴ نویسهٔ تصادفی مبنای ۱۶ باشد (docs/control-protocol.md را ببینید)
 	The default graphics are used from the next start.	گرافیک پیش‌فرض از اجرای بعدی استفاده می‌شود.
 	The download failed. Check your connection and try again.	دانلود شکست خورد. اتصال را بررسی و دوباره تلاش کنید.
 	The frame rate changed. Reopen the marker to continue.	نرخ فریم تغییر کرد. برای ادامه نشانگر را دوباره باز کنید.
@@ -3287,7 +3287,7 @@ audio.volume	Level	سطح
 	This clip does not match the sequence settings.	این کلیپ با تنظیمات سکانس مطابقت ندارد.
 	This format does not support 16 bit	این قالب ۱۶ بیت را پشتیبانی نمی‌کند
 	This Nightly window can't take AI agents. Use the stable FilmCraft for them, or plain filmcraft-cli mcp --headless, which works without a window.	این پنجرهٔ Nightly عامل هوش مصنوعی نمی‌پذیرد. برای عامل‌ها از FilmCraft پایدار یا filmcraft-cli mcp --headless که بدون پنجره کار می‌کند استفاده کنید.
-	This preference is not available yet.	این ترجیح هنوز در دسترس نیست.
+	This preference is not available yet.	این تنظیم هنوز در دسترس نیست.
 	This project is open	این پروژه باز است
 	This replacement could be different footage. Old script marks would point to the wrong frames.	ممکن است این جایگزین رسانهٔ دیگری باشد. علامت‌های قدیمی فیلم‌نامه به فریم‌های نادرست اشاره خواهند کرد.
 	This save contains no sequences.	این ذخیره سکانسی ندارد.
@@ -3316,7 +3316,7 @@ audio.volume	Level	سطح
 	Timebase	مبنای زمان
 	Timebase:	مبنای زمان:
 	Timecode Conversion	تبدیل کد زمانی
-	Timecode Overlay	روکش کد زمانی
+	Timecode Overlay	نمایش کد زمانی روی تصویر
 	Timecode:	کد زمانی:
 	Timecode…	کد زمانی…
 	Timeline Display Settings	تنظیمات نمایش خط زمان
@@ -3343,13 +3343,13 @@ audio.volume	Level	سطح
 	Toggle All Video Targets	تغییر وضعیت همهٔ هدف‌های ویدیو
 	Toggle animation	تغییر وضعیت پویانمایی
 	Toggle Audio During Scrubbing	تغییر وضعیت صدا هنگام مرور
-	Toggle Color Grading Section	تغییر نمایش بخش درجه‌بندی رنگ
+	Toggle Color Grading Section	تغییر نمایش بخش رنگ‌پردازی
 	Toggle Full Screen	تغییر حالت تمام‌صفحه
 	Toggle Mute for All Targeted Audio Tracks	تغییر بی‌صدایی همهٔ ترک‌های صوتی هدف
-	Toggle off-screen passage	تغییر وضعیت بخش خارج از نمایشگر
+	Toggle off-screen passage	تغییر وضعیت بخش خارج از قاب
 	Toggle Proxies	تغییر وضعیت نسخه‌های واسط
-	Toggle Script Offscreen	تغییر وضعیت خارج از نمایشگر فیلم‌نامه
-	Toggle Solo for All Targeted Audio Tracks	تغییر تک‌نمایی همهٔ ترک‌های صوتی هدف
+	Toggle Script Offscreen	تغییر وضعیت خارج از قاب در فیلم‌نامه
+	Toggle Solo for All Targeted Audio Tracks	تغییر تک‌نوازی همهٔ ترک‌های صوتی هدف
 	Toggle Source/Program Monitor Focus	تعویض تمرکز نمایشگر منبع/برنامه
 	Toggle Target Audio 1	تغییر هدف صدای ۱
 	Toggle Target Audio 2	تغییر هدف صدای ۲
@@ -3371,7 +3371,7 @@ audio.volume	Level	سطح
 	Toggle Trim Type	تعویض نوع پیرایش
 	Toggle View	تعویض نما
 	Tone	تُن
-	Top Center	بالای مرکز
+	Top Center	وسطِ بالا
 	Total Duration	مدت کل
 	Touch	لمس
 	Track Color	رنگ ترک
@@ -3420,7 +3420,7 @@ audio.volume	Level	سطح
 	Transmit Multi-Camera View	ارسال نمای چنددوربینی
 	Transparency Grid	شبکهٔ شفافیت
 	Transparent Video…	ویدیوی شفاف…
-	Transport	انتقال
+	Transport	کنترل پخش
 	Trash	زباله‌دان
 	Travel Motion	حرکت جابه‌جایی
 	Treble	زیر
@@ -3431,10 +3431,10 @@ audio.volume	Level	سطح
 	Trim Edit	پیرایش نقطهٔ تدوین
 	Trim Forward	پیرایش رو به جلو
 	Trim Forward Many	پیرایش چندگامی رو به جلو
-	Trim In	پیرایش ورود
+	Trim In	پیرایش نقطهٔ ورود
 	Trim Monitor	نمایشگر پیرایش
 	Trim Next Edit to Playhead	پیرایش نقطهٔ تدوین بعدی تا نشانگر پخش
-	Trim Out	پیرایش خروج
+	Trim Out	پیرایش نقطهٔ خروج
 	Trim Previous Edit to Playhead	پیرایش نقطهٔ تدوین قبلی تا نشانگر پخش
 	Trimming	پیرایش
 	Trim…	پیرایش…
@@ -3468,7 +3468,7 @@ audio.volume	Level	سطح
 	Unhide Track Slider	نمایان کردن لغزندهٔ ترک
 	Uniform Scale	مقیاس یکنواخت
 	Uniform Spacing	فاصلهٔ یکنواخت
-	Universal Counting Leader…	راهنمای شمارش عمومی…
+	Universal Counting Leader…	لیدر شمارش معکوس استاندارد…
 	Unlink	قطع پیوند
 	Unreadable	ناخوانا
 	Unrendered: render to play back in real time	رندر نشده: برای پخش بلادرنگ رندر کنید
@@ -3488,7 +3488,7 @@ audio.volume	Level	سطح
 	Update timeline dynamically during ripple edits.	به‌روزرسانی پویای خط زمان هنگام تدوین موجی.
 	Upgrade Caption to Graphic	ارتقای زیرنویس به گرافیک
 	Upgrade to Source Graphic	ارتقا به گرافیک منبع
-	Upper First	بالا نخست
+	Upper First	فیلد بالایی نخست
 	Upper Frequency	فرکانس بالا
 	Upper Left	بالا چپ
 	Upper Right	بالا راست
@@ -3530,7 +3530,7 @@ audio.volume	Level	سطح
 	Vertical Flip	وارونه‌سازی عمودی
 	Vertical Margin	حاشیهٔ عمودی
 	Vertical Text	متن عمودی
-	Vertical text cannot wrap in a box	متن عمودی نمی‌تواند در کادر شکسته شود
+	Vertical text cannot wrap in a box	شکست خودکار خط در کادر برای متن عمودی ممکن نیست
 	Very Narrow	بسیار باریک
 	VHS Damage	آسیب VHS
 	video	ویدیو
@@ -3576,9 +3576,9 @@ audio.volume	Level	سطح
 	Vignette	وینیت
 	Vimeo 1080p Full HD	Vimeo 1080p Full HD
 	Vimeo 2160p 4K Ultra HD	Vimeo 2160p 4K Ultra HD
-	Vocal Booth	اتاقک ضبط آواز
-	Vocal Enhancer	بهبوددهندهٔ آواز
-	Vocal pitch	زیر و بمی آواز
+	Vocal Booth	اتاقک ضبط صدا
+	Vocal Enhancer	بهبوددهندهٔ صدای انسان
+	Vocal pitch	زیر و بمی صدا
 	Voice in a Hall	صدا در تالار
 	Voice-over Record	ضبط روایت
 	Voice-over record (right-click: Voice-Over Record Settings…)	ضبط روایت (کلیک راست: تنظیمات ضبط روایت…)
@@ -3588,7 +3588,7 @@ audio.volume	Level	سطح
 	Voice-over recording stopped (nothing recorded)	ضبط روایت متوقف شد (چیزی ضبط نشد)
 	Voice-over take discarded	برداشت روایت کنار گذاشته شد
 	Voiceover	روایت
-	Volume	حجم
+	Volume	بلندی صدا
 	Volume (drag; double-click: 0 dB)	بلندی صدا (بکشید؛ دوبار کلیک: ۰ دسی‌بل)
 	Volumetric Rays	پرتوهای حجمی
 	VR Blur	تاری واقعیت مجازی
@@ -3620,20 +3620,20 @@ audio.volume	Level	سطح
 	Warm Voice	صدای گرم
 	Warm, soft late-afternoon light	نور گرم و نرم اواخر بعدازظهر
 	Warnings and Errors	هشدارها و خطاها
-	Warp Stabilizer	تثبیت‌کنندهٔ تاب‌دادن
+	Warp Stabilizer	تثبیت‌کننده با تغییرشکل
 	WAV, stereo 48 kHz 16-bit PCM	WAV، استریوی ۴۸ کیلوهرتز و PCM شانزده‌بیتی
 	WAV, stereo 48 kHz 24-bit PCM	WAV، استریوی ۴۸ کیلوهرتز و PCM بیست‌وچهاربیتی
 	Wave Height	ارتفاع موج
 	Wave Speed	سرعت موج
-	Wave Warp	تاب‌دادن موجی
+	Wave Warp	تغییرشکل موجی
 	Wave Width	عرض موج
 	Waveform	شکل موج
 	Waveform (Luma)	شکل‌موج (روشنایی)
 	Waveform (RGB)	شکل‌موج (RGB)
 	Waveform ({kind})	شکل‌موج ({kind})
-	Waveform Audio	صدای Waveform
-	Waveform Audio 48 kHz 16-bit	صدای Waveform با ۴۸ کیلوهرتز و ۱۶ بیت
-	Waveform Audio 48 kHz 24-bit	صدای Waveform با ۴۸ کیلوهرتز و ۲۴ بیت
+	Waveform Audio	صدای WAV
+	Waveform Audio 48 kHz 16-bit	صدای WAV با ۴۸ کیلوهرتز و ۱۶ بیت
+	Waveform Audio 48 kHz 24-bit	صدای WAV با ۴۸ کیلوهرتز و ۲۴ بیت
 	Waveform Type	نوع شکل‌موج
 	Wavelength	طول موج
 	Web & Social	وب و شبکه‌های اجتماعی
@@ -3669,7 +3669,7 @@ audio.volume	Level	سطح
 	Work Area Bar	نوار محدودهٔ کاری
 	Working Color Space	فضای رنگ کاری
 	Working Color Space:	فضای رنگ کاری:
-	Wrap Back	پیچش عقب
+	Wrap Back	بازگردانی چرخه‌ای
 	Wrap margin	حاشیهٔ شکست متن
 	Write	نوشتن
 	Write Automation	نوشتن خودکارسازی

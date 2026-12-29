@@ -39,8 +39,8 @@
 	16bit	16 بیت
 	175%	175%
 	180°	۱۸۰°
-	2-up Horizontal	دو نما کنار هم
-	2-up Vertical	دو نما روی هم
+	2-up Horizontal	دو نما روی هم
+	2-up Vertical	دو نما کنار هم
 	200%	200%
 	24 fps	24 فریم در ثانیه
 	24bit	24 بیت
@@ -48,9 +48,9 @@
 	250%	250%
 	3 by 3 Average	میانگین 3 در 3
 	3 x 3	3×3
-	3-up Horizontal	سه نما کنار هم
-	3-up Stacked	سه نما روی هم
-	3-up Vertical	سه نما روی هم
+	3-up Horizontal	سه نما روی هم
+	3-up Stacked	یک نمای بزرگ کنار دو نمای روی هم
+	3-up Vertical	سه نما کنار هم
 	30 fps	30 فریم بر ثانیه
 	30 frames @ 30 fps	30 فریم @ 30 فریم در ثانیه
 	300%	300%
@@ -110,7 +110,7 @@
 	A picked document is no longer open.	یک سند انتخاب شده دیگر باز نیست.
 	A Save Images is still running	ذخیره تصاویر هنوز در حال اجرا است
 	A save to {name} is still running; try again when it finishes	ذخیره در {name} هنوز در حال اجرا است. وقتی تمام شد دوباره امتحان کنید
-	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	محتویات یک شی هوشمند برای ویرایش باز است. قبل از تبدیل سند محتویات را ببندید (ابتدا آن را ذخیره کنید تا ویرایش های آن حفظ شود).
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	محتویات شیء هوشمند برای ویرایش باز است؛ پیش از تبدیل شیء، سند محتویات آن را ببندید (برای حفظ ویرایش‌ها، ابتدا آن را ذخیره کنید).
 	A tool preset keeps the tool together with its options.	پیش‌تنظیم ابزار، ابزار را همراه با گزینه‌های آن نگه می‌دارد.
 	A tool preset with this name already exists	پیش‌تنظیم ابزاری با این نام از قبل وجود دارد
 	a Type Path takes no pasted components	نمی‌توان مؤلفه‌های کپی‌شده را در مسیر متن چسباند
@@ -143,7 +143,7 @@
 	Add artboard	صفحهٔ طراحی را اضافه کنید
 	Add beauty precomp from the AOVs	افزودن ترکیب‌بندی نهایی از خروجی‌های AOV
 	Add disk	دیسک را اضافه کنید
-	Add Frame to Layer	فریم را به لایه اضافه کنید
+	Add Frame to Layer	افزودن قاب به لایه
 	Add from device	از دستگاه اضافه کنید
 	Add image	افزودن تصویر
 	Add Layer Above to Selection	لایه بالا را به انتخاب اضافه کنید
@@ -197,7 +197,7 @@
 	Adjust the degree of diffusion	درجه انتشار را تنظیم کنید
 	Adjust the text selection box to include up to 3 lines of text.	کادر انتخاب متن را طوری تنظیم کنید که حداکثر 3 خط متن را شامل شود.
 	Adjustment	تنظیم
-	Adjustment Brush Tool	ابزار قلم‌مو تنظیم
+	Adjustment Brush Tool	ابزار قلم‌موی تنظیم
 	Adjustment Brush tool	ابزار قلم‌موی تنظیم
 	Adjustment Composite	کامپوزیت تنظیم
 	Adjustment Layer	لایهٔ تنظیم
@@ -225,9 +225,9 @@
 	Again	دوباره
 	AHD (adaptive homogeneity)	AHD (همگنی تطبیقی)
 	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	برنامه های هوش مصنوعی مانند Claude می توانند اسناد را در این پنجره باز، ویرایش و ذخیره کنند. فقط برنامه های موجود در این رایانه می توانند متصل شوند.
-	AI Blend into Scene	ترکیب هوش مصنوعی در صحنه
-	AI Integrations	یکپارچگی‌های هوش مصنوعی
-	AI Integrations…	ادغام هوش مصنوعی…
+	AI Blend into Scene	ادغام با صحنه با هوش مصنوعی
+	AI Integrations	اتصال‌های هوش مصنوعی
+	AI Integrations…	اتصال‌های هوش مصنوعی…
 smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	محتوای AI/PDF/EPS به عنوان SVG ویرایش می شود. ذخیره جایگزین منبع تعبیه شده می شود. ویژگی های فرمت خاص ممکن است تغییر کند.
 	Airbrush Pressure Flow	ایربراش با جریان وابسته به فشار
 	Airbrush Soft	ایربراش نرم
@@ -250,7 +250,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Align:	تراز:
 	Aligned	هم‌راستا
 	All Classes	همهٔ رده‌ها
-	All Layers No Adjustments	همه لایه ها بدون تنظیمات
+	All Layers No Adjustments	همهٔ لایه‌ها به‌جز لایه‌های تنظیم
 	All open documents	همه سند‌های باز
 	All Paths	همه مسیرها
 	All shortcuts reset to PhotoCraft defaults.	همه میانبرها به پیش‌فرض PhotoCraft بازنشانی می‌شوند.
@@ -280,7 +280,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Always use Pressure for Opacity. When off, Brush Preset controls pressure	همیشه از فشار برای ماتی استفاده کنید. در صورت غیرفعال بودن، پیش‌تنظیم قلم‌مو نحوهٔ تأثیر فشار را تعیین می‌کند
 	Always use pressure for size	همیشه برای اندازه از فشار استفاده کنید
 	Always use Pressure for Size. When off, Brush Preset controls pressure	همیشه از فشار برای اندازه استفاده کنید. در صورت غیرفعال بودن، پیش‌تنظیم قلم‌مو نحوهٔ تأثیر فشار را تعیین می‌کند
-	Always use sidecar XMP files	همیشه از فایل های sidecar XMP استفاده کنید
+	Always use sidecar XMP files	همیشه از فایل‌های جانبی XMP استفاده کنید
 	Ambience	محیط
 	Ambient	محیط
 cameraRaw	Amount	مقدار
@@ -338,9 +338,9 @@ shape	Appearance	ظاهر
 	Apply Layer Mask	ماسک لایه را اعمال کنید
 	Apply Mask	ماسک را اعمال کنید
 	Apply mask to layer before removing?	قبل از برداشتن ماسک روی لایه اعمال شود؟
-	Apply next selected layer comp	ترکیب لایه انتخابی بعدی را اعمال کنید
+	Apply next selected layer comp	اعمال ترکیب‌بندی انتخاب‌شدهٔ بعدی لایه‌ها
 	Apply Per Tip	اعمال به ازای هر نوک قلم‌مو
-	Apply previous selected layer comp	ترکیب لایه انتخابی قبلی را اعمال کنید
+	Apply previous selected layer comp	اعمال ترکیب‌بندی انتخاب‌شدهٔ قبلی لایه‌ها
 	Apply the pen's tilt and rotation to the tip shape	شیب و چرخش قلم را به شکل نوک اعمال کنید
 	Apply the removal ({key})	اعمال حذف ({key})
 	Apply to All	اعمال بر همه
@@ -391,7 +391,7 @@ cameraRaw	Aqua	آبی فیروزه‌ای
 	Artboard…	صفحهٔ طراحی…
 	Artist	هنرمند
 	As Typed	همانطور که تایپ شده است
-	As:	همانطور که:
+	As:	با نام:
 	Ask	پرسیدن
 	Ask before saving layered tiff	قبل از ذخیره tiff لایه ای بپرسید
 	Ask Before Saving Saved Embedded	قبل از ذخیره ذخیره شده جاسازی شده سؤال کنید
@@ -518,7 +518,7 @@ cameraRaw	Blacks	بخش‌های سیاه
 	Bleed	حاشیهٔ برش
 	Bleed...	حاشیهٔ برش...
 	Blend	ترکیب
-	Blend Clipped Layers as Group	لایه های بریده شده را به صورت گروهی ترکیب کنید
+	Blend Clipped Layers as Group	ترکیب لایه‌های دارای ماسک برش به‌صورت گروه
 	Blend If	ترکیب در صورت
 	Blend If:	ترکیب در صورت:
 	Blend Images Together	تصاویر را با هم ترکیب کنید
@@ -590,7 +590,7 @@ fontWeight	Bold	ضخیم
 	Brush Name	نام قلم مو
 	Brush name	نام قلم‌مو
 	Brush picker	انتخابگر قلم‌مو
-	Brush Pose	حالت قلم مو
+	Brush Pose	وضعیت قلم‌مو
 	Brush Preset	پیش‌تنظیم قلم‌مو
 	Brush preset changes are not saved: {error}	تغییرات پیش‌تنظیم قلم‌مو ذخیره نمی شوند: {error}
 	Brush Preset Options	گزینه های پیش‌تنظیم قلم‌مو
@@ -625,7 +625,7 @@ fontWeight	Bold	ضخیم
 	Burn Tool	ابزار تیره‌کردن
 	Burn tool	ابزار تیره‌کردن
 	burn tool	ابزار تیره‌کردن
-	Butt / Flat	لب به لب / تخت
+	Butt / Flat	انتهای تخت
 	Button Mode	حالت دکمه
 	Button Mode On	حالت دکمه روشن
 	Byline	نام پدیدآورنده
@@ -664,7 +664,7 @@ cameraRaw	Cancelled opening {name}	باز کردن {name} لغو شد
 	Cancelled {label}	{label} لغو شد
 cameraRaw	Cancelled {label}	{label} لغو شد
 	Candle Light	نور شمع
-	Cannot erase to history because the source history state has no matching layer.	نمی توان در تاریخچه پاک کرد زیرا وضعیت تاریخچه منبع هیچ لایه منطبقی ندارد.
+	Cannot erase to history because the source history state has no matching layer.	پاک کردن بر اساس تاریخچه ممکن نیست، زیرا در وضعیت منبع تاریخچه لایهٔ متناظری وجود ندارد.
 	Canvas border	حاشیه بوم
 	Canvas color	رنگ بوم
 	Canvas custom color	رنگ سفارشی بوم
@@ -677,8 +677,8 @@ cameraRaw	Cancelled {label}	{label} لغو شد
 	Canvas Size	اندازه بوم
 	Canvas Size…	اندازهٔ بوم…
 	Canvas Texture	بافت بوم
-	Caps	حروف بزرگ
-	Caption Credits	عنوان اعتبار
+	Caps	شکل انتهای خط
+	Caption Credits	اطلاعات انتساب شرح تصویر
 	Capture	ثبت
 	Capture Brush Size in Preset	اندازه قلم مو را در حالت پیش‌تنظیم ضبط کنید
 	Capture Comp	ثبت ترکیب‌بندی
@@ -753,7 +753,7 @@ cameraRaw	Cancelled {label}	{label} لغو شد
 	Choose an action to run.	اقدامی را برای اجرا انتخاب کنید.
 	Choose an editor executable first	ابتدا فایل اجرایی یک ویرایشگر را انتخاب کنید
 	Choose an object and have the adjustment applied to it	یک شی را انتخاب کنید و تنظیمات را روی آن اعمال کنید
-	Choose an object rectangle	یک مستطیل شی را انتخاب کنید
+	Choose an object rectangle	انتخاب شیء با کادر مستطیلی
 	Choose an unused filename with Save As while the update is active.	زمانی که به‌روزرسانی فعال است، نام فایل استفاده‌نشده‌ای را با Save As انتخاب کنید.
 smartSvg	Choose executable…	انتخاب فایل اجرایی…
 	Choose files for batch lens correction.	فایل ها را برای اصلاح دسته ای لنز انتخاب کنید.
@@ -764,7 +764,7 @@ smartSvg	Choose the application used to edit this SVG:	برنامه مورد ا�
 	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	دو یا چند فایل را از مجموعه ای از نوردهی ها برای ادغام و ایجاد یک تصویر با محدوده دینامیکی بالا انتخاب کنید.
 	Choose two or more files to load into an image stack.	دو یا چند فایل را برای بارگیری در پشته تصویر انتخاب کنید.
 	Choose two or more files to merge	دو یا چند فایل را برای ادغام انتخاب کنید
-	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	انتخاب کنید که آیا ابزار Remove می تواند از هوش مصنوعی مولد استفاده کند یا خیر. خودکار بسته به صحنه تصمیم می گیرد
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	تعیین کنید آیا ابزار حذف می‌تواند از هوش مصنوعی مولد استفاده کند. حالت خودکار بر اساس صحنه تصمیم می‌گیرد
 	Choose which layers to sample	انتخاب کنید کدام لایه ها را نمونه برداری کنید
 	Choose...	انتخاب...
 	Chromatic Aberration	انحراف رنگی
@@ -822,8 +822,8 @@ cameraRaw	Clarity	وضوح
 	Click to apply, ⌥-click to clear overrides, double-click for Style Options	برای اعمال کلیک کنید؛ برای پاک کردن تنظیمات اختصاصی، ⌥ را نگه دارید و کلیک کنید؛ برای گزینه‌های سبک دوبار کلیک کنید
 	Click to choose a new background color.	برای انتخاب رنگ پس زمینه جدید کلیک کنید.
 	Click to choose a new foreground color	برای انتخاب رنگ پیش زمینه جدید کلیک کنید
-	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	برای انتخاب رنگ پیش زمینه جدید کلیک کنید. گزینه های Shift، Alt و Ctrl را اضافه می کنند.
-	Click to choose a new foreground color; Shift, Option and Command add options.	برای انتخاب رنگ پیش زمینه جدید کلیک کنید. گزینه های Shift، Option و Command را اضافه می کنند.
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	برای انتخاب رنگ پیش‌زمینهٔ جدید کلیک کنید؛ Shift، Alt و Ctrl گزینه‌های بیشتری فراهم می‌کنند.
+	Click to choose a new foreground color; Shift, Option and Command add options.	برای انتخاب رنگ پیش‌زمینهٔ جدید کلیک کنید؛ Shift، Option و Command گزینه‌های بیشتری فراهم می‌کنند.
 	Click to delete the color sampler.	برای حذف نمونه رنگ کلیک کنید.
 	Click to edit the gradient	برای ویرایش گرادینت کلیک کنید
 	Click to fill similar colors	برای پر کردن رنگ های مشابه کلیک کنید
@@ -834,12 +834,12 @@ cameraRaw	Clarity	وضوح
 	Click to place the selection's points; Shift, Alt and Ctrl add options.	برای قرار دادن نقطه‌های ناحیهٔ انتخاب کلیک کنید؛ Shift، Alt و Ctrl گزینه‌های بیشتری فراهم می‌کنند.
 	Click to place the selection's points; Shift, Option and Command add options.	برای قرار دادن نقطه‌های ناحیهٔ انتخاب کلیک کنید؛ Shift، Option و Command گزینه‌های بیشتری فراهم می‌کنند.
 	Click to place · Alt-click or drag off-canvas to remove	برای قرار دادن کلیک کنید · برای حذف، Alt را نگه دارید و کلیک کنید یا آن را به بیرون بوم بکشید
-	Click to refresh histogram with uncached data	برای بازخوانی هیستوگرام با داده های ذخیره نشده کلیک کنید
+	Click to refresh histogram with uncached data	برای بازخوانی هیستوگرام با داده‌های تازه و بدون استفاده از حافظهٔ نهان کلیک کنید
 	Click to refresh object finder.	برای تازه کردن شی یاب کلیک کنید.
 	Click to restore the current color	برای بازیابی رنگ فعلی کلیک کنید
 	Click to restore the current colour	برای بازیابی رنگ فعلی کلیک کنید
-	Click to sample the foreground color  ·  {key}-click for background	برای نمونه رنگ پیش زمینه کلیک کنید · {key} برای پس زمینه کلیک کنید
-	Click to sample the foreground colour  ·  {key}-click for background	برای نمونه رنگ پیش زمینه کلیک کنید · {key} برای پس زمینه کلیک کنید
+	Click to sample the foreground color  ·  {key}-click for background	برای نمونه‌برداری رنگ پیش‌زمینه کلیک کنید · برای رنگ پس‌زمینه، {key} را نگه دارید و کلیک کنید
+	Click to sample the foreground colour  ·  {key}-click for background	برای نمونه‌برداری رنگ پیش‌زمینه کلیک کنید · برای رنگ پس‌زمینه، {key} را نگه دارید و کلیک کنید
 	Click to set the first fastening point; Shift, Alt and Ctrl add options.	برای تنظیم اولین نقطه اتصال کلیک کنید. گزینه های Shift، Alt و Ctrl را اضافه می کنند.
 	Click to set the first fastening point; Shift, Option and Command add options.	برای تنظیم اولین نقطه اتصال کلیک کنید. گزینه های Shift، Option و Command را اضافه می کنند.
 	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	برای بزرگ‌نمایی کلیک کنید · برای کوچک‌نمایی، {key} را نگه دارید و کلیک کنید · برای بزرگ‌نمایی/کوچک‌نمایی به راست/چپ بکشید
@@ -848,7 +848,7 @@ cameraRaw	Clarity	وضوح
 	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	برای بزرگ‌نمایی کلیک کنید یا با کشیدن کادر، ناحیه‌ای را برای بزرگ‌نمایی مشخص کنید. Option و Command گزینه‌های بیشتری فراهم می‌کنند.
 	Click to zoom out. Alt and Ctrl give more options.	برای کوچک‌نمایی کلیک کنید. Alt و Ctrl گزینه‌های بیشتری فراهم می‌کنند.
 	Click to zoom out. Option and Command give more options.	برای کوچک‌نمایی کلیک کنید. Option و Command گزینه‌های بیشتری فراهم می‌کنند.
-	Click with the Note tool to add a note.	برای افزودن یادداشت با ابزار Note کلیک کنید.
+	Click with the Note tool to add a note.	برای افزودن یادداشت، با ابزار یادداشت کلیک کنید.
 	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	کلیک کنید و در امتداد لبه حرکت کنید · برای تثبیت نقطه کلیک کنید · برای بخش مستقیم، {alt} را نگه دارید و کلیک کنید · برای بستن مسیر دوبار کلیک کنید
 	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	کلیک کنید: گوشه · کشیدن: صاف · اولین نقطه کلیک کنید: بستن · پایان {key} · Esc لغو
 	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	کلیک کنید: گوشه · کشیدن: صاف · روی نقطه اول کلیک کنید: بستن · ↩ پایان · Esc لغو
@@ -858,8 +858,8 @@ cameraRaw	Clarity	وضوح
 	Clip Thumbnails to Document Bounds	محدود کردن تصاویر بندانگشتی به محدودهٔ سند
 	Clip Thumbnails to Layer Bounds	محدود کردن تصاویر بندانگشتی به محدودهٔ لایه
 	Clip thumbnails to layer bounds	محدود کردن تصاویر بندانگشتی به محدودهٔ لایه
-	Clip to layer below	کلیپ به لایه زیر
-	Clipped	بریده شده
+	Clip to layer below	محدود کردن به لایهٔ زیرین
+	Clipped	دارای ماسک برش
 	Clipping Path	مسیر برش
 	Clipping Path…	مسیر برش…
 	Clockwise	ساعتگرد
@@ -874,7 +874,7 @@ cameraRaw	Clarity	وضوح
 	clone stamp tool	ابزار مهر همانندساز
 	Close All Other Groups	همه گروه های دیگر را ببندید
 	Close Other Panels in Group	بستن پنل‌های دیگر گروه
-	Close Others	دیگران را ببندید
+	Close Others	بستن بقیه
 	Close Style Options	گزینه های سبک را ببندید
 	Close Tab Group	بستن گروه زبانه‌ها
 	Close the Color Picker first.	ابتدا انتخابگر رنگ را ببندید.
@@ -895,7 +895,7 @@ cameraRaw	Clarity	وضوح
 	Coated-cmyk	Coated-cmyk
 	Coerce to sRGB	تبدیل اجباری به sRGB
 	Collage	کلاژ
-	Collapse All Groups	کوچک کردن همه گروه ها
+	Collapse All Groups	جمع کردن همهٔ گروه‌ها
 	Collapse group  ({key}-click: all groups)	جمع کردن گروه ({key}-کلیک کنید: همه گروه ها)
 	Collapse group  (⌥-click: all groups)	جمع کردن گروه (⌥-کلیک کنید: همه گروه ها)
 	Collapse Panel Group	جمع‌کردن گروه پنل
@@ -926,10 +926,10 @@ cameraRaw	Color Grading	تنظیم تون رنگ
 	Color Indicates Masked Areas	رنگ قسمت های ماسک شده را نشان می دهد
 	Color Indicates Selected Areas	رنگ مناطق انتخاب شده را نشان می دهد
 	Color Indicates:	رنگ نشان می دهد:
-	Color Lookup	جستجوی رنگ
-	Color Lookup Tables	جداول جستجوی رنگ
-	Color Lookup Tables…	جداول جستجوی رنگ…
-	Color Lookup…	جستجوی رنگ…
+	Color Lookup	نگاشت رنگ با جدول
+	Color Lookup Tables	جدول‌های نگاشت رنگ
+	Color Lookup Tables…	جدول‌های نگاشت رنگ…
+	Color Lookup…	نگاشت رنگ با جدول…
 	Color Management Policies	سیاست های مدیریت رنگ
 	Color management: {error}	مدیریت رنگ: {error}
 	Color marks masked areas	رنگ قسمت های پوشانده را علامت گذاری می کند
@@ -942,7 +942,7 @@ cameraRaw	Color Mixer	ترکیب‌کنندهٔ رنگ
 	Color Percentile	صدک رنگ
 	Color picker	انتخابگر رنگ
 	Color Picker (Background Color)	انتخابگر رنگ (رنگ پس زمینه)
-	Color Picker (Crop Shield Color)	انتخابگر رنگ (رنگ سپر برش)
+	Color Picker (Crop Shield Color)	انتخابگر رنگ (رنگ پوشش ناحیهٔ برش‌خورده)
 	Color Picker (Custom Canvas Color)	انتخابگر رنگ (رنگ بوم سفارشی)
 	Color Picker (Fill Color)	انتخابگر رنگ (رنگ پُرکننده)
 	Color Picker (Foreground Color)	انتخابگر رنگ (رنگ پیش زمینه)
@@ -1007,19 +1007,19 @@ cameraRaw	Color Priority	اولویت رنگ
 	Cone - Inverted	مخروط - معکوس
 	Confetti	کاغذرنگی
 	Confirm	تایید کنید
-	Confirm or cancel the open action step dialog first	ابتدا گفتگوی مرحله اقدام باز را تأیید یا لغو کنید
+	Confirm or cancel the open action step dialog first	ابتدا پنجرهٔ بازِ مرحلهٔ کنش را تأیید یا لغو کنید
 	Confirm or cancel the pending menu item first.	ابتدا مورد منوی معلق را تأیید یا لغو کنید.
 	Confirm or cancel the pending Record Again editor first.	ابتدا ویرایشگر ضبط دوباره در انتظار را تأیید یا لغو کنید.
 	Confirm this history copy in the editor.	این کپی تاریخچه را در ویرایشگر تأیید کنید.
 	Conform	مطابقت دهید
 	Connectivity	قابلیت اتصال
-	Consolidate All to Here	همه را در اینجا ادغام کنید
-	Consolidate All to Tabs	ادغام همه در برگه ها
+	Consolidate All to Here	گردآوری همه در اینجا
+	Consolidate All to Tabs	گردآوری همه در زبانه‌ها
 	Constant	ثابت
 	Constrain proportions	حفظ تناسب
 	Constrain Within	محدود کردن در
-	Constraints	محدودیت ها
-	Constraints ({n})	محدودیت ها ({n})
+	Constraints	قیدها
+	Constraints ({n})	قیدها ({n})
 	Contact Sheet II	برگهٔ تصاویر بندانگشتی II
 	Contact Sheet II…	برگهٔ تصاویر بندانگشتی II…
 	Content-Aware	آگاه به محتوا
@@ -1033,7 +1033,7 @@ cameraRaw	Color Priority	اولویت رنگ
 	Content-Aware Move Tool	ابزار جابه‌جایی با توجه به محتوا
 	Content-Aware Move tool	ابزار جابجایی آگاه از محتوا
 	Content-Aware Scale	مقیاس‌بندی با توجه به محتوا
-	Contents:	مطالب:
+	Contents:	محتویات:
 	Contextual	وابسته به بافت
 	Contextual Alternates	جایگزین‌های بافتاری
 	Contextual Task Bar	نوار وظیفهٔ بافتاری
@@ -1046,7 +1046,7 @@ cameraRaw	Contrast	کنتراست
 	Contrasty	پرکنتراست
 	Contributors: {contributors} · Commits: {commits}	مشارکت‌کنندگان: {contributors} · ثبت‌ها: {commits}
 	Control	کنترل
-	Control Color	کنترل رنگ
+	Control Color	رنگ کنترل
 	Control how closely the patch preserves edges and texture	کنترل کنید که پچ چقدر لبه ها و بافت را حفظ می کند
 	Control how much the patch color adapts to its surroundings	میزان سازگاری رنگ پچ با محیط اطراف خود را کنترل کنید
 	Control port	پورت کنترل
@@ -1088,19 +1088,19 @@ cameraRaw	Contrast	کنتراست
 	Converted to layers. Smart filters that could not be kept were discarded: {count}	به لایه‌ها تبدیل شد. فیلترهای هوشمندی که قابل حفظ نبودند کنار گذاشته شدند: {count}
 	Convolution	کانولوشن
 	Cool	سرد
-	Cooling Filter (80)	فیلتر خنک کننده (80)
-	Cooling Filter (82)	فیلتر خنک کننده (82)
-	Cooling Filter (LBB)	فیلتر خنک کننده (LBB)
-	Cooling L B B	خنک کننده L B B
-	Cooling80	خنک کننده 80
-	Cooling82	خنک کننده 82
+	Cooling Filter (80)	فیلتر سردکنندهٔ رنگ (80)
+	Cooling Filter (82)	فیلتر سردکنندهٔ رنگ (82)
+	Cooling Filter (LBB)	فیلتر سردکنندهٔ رنگ (LBB)
+	Cooling L B B	سردکنندهٔ رنگ L B B
+	Cooling80	سردکنندهٔ رنگ 80
+	Cooling82	سردکنندهٔ رنگ 82
 	Copied SVG	SVG کپی شد
 	Copper	مس
 	Copy Color as HTML	رنگ را به صورت HTML کپی کنید
 	Copy Color's Hex Code	کد هگز رنگ را کپی کنید
 	Copy Complete Stroke	دورخط کامل را کپی کنید
 	Copy CSS	کپی CSS
-	Copy Fill	پر کردن را کپی کنید
+	Copy Fill	کپی پُرکننده
 	Copy Layer Style	کپی سبک لایه
 	Copy Merged	کپی نتیجهٔ ادغام
 	Copy Shape Attributes	کپی ویژگی های شکل
@@ -1120,7 +1120,7 @@ cameraRaw	Contrast	کنتراست
 	Could not check for updates.	بررسی به‌روزرسانی‌ها ممکن نشد.
 	Could not complete the Free Transform command because the layer is locked.	فرمان تبدیل آزاد اجرا نشد، زیرا لایه قفل است.
 	Could not complete your request because its group is locked	درخواست شما تکمیل نشد زیرا گروه آن قفل است
-	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	نمی‌توان درخواست شما را تکمیل کرد زیرا این ابزار با تصاویر Indexed Color کار نمی‌کند. لطفاً قبل از استفاده، تصویر را به RGB یا حالت پشتیبانی شده دیگری تبدیل کنید.
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	نمی‌توان درخواست شما را تکمیل کرد زیرا این ابزار با تصاویر رنگ شاخص‌دار کار نمی‌کند. لطفاً قبل از استفاده، تصویر را به RGB یا حالت پشتیبانی شده دیگری تبدیل کنید.
 	Could not create a new sampler because the maximum number of samplers is {max}.	نمونه‌بردار جدید ایجاد نشد زیرا حداکثر تعداد نمونه‌بردار {max} است.
 	Could not define the custom shape because the current path is empty.	نمی توان شکل سفارشی را تعریف کرد زیرا مسیر فعلی خالی است.
 	Could not open	باز نشد
@@ -1136,27 +1136,27 @@ cameraRaw	Contrast	کنتراست
 	Could not use Puppet Warp: no opaque pixels	نمی توان از وارپ عروسکی استفاده کرد: بدون پیکسل مات
 	Could not use Puppet Warp: the layer is empty	نمی توان از وارپ عروسکی استفاده کرد: لایه خالی است
 	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	نمی توان از پاک کن پس زمینه استفاده کرد زیرا با تصاویر 32 بیتی در هر کانال کار نمی کند (تبدیل تصویر به 8 یا 16 بیت در هر کانال برای ویرایش).
-	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از پاک کن پس زمینه استفاده کرد زیرا با تصاویر Bitmap کار نمی کند (تبدیل تصویر به حالت Grayscale برای ویرایش).
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از پاک کن پس زمینه استفاده کرد زیرا با تصاویر بیت‌مپ کار نمی کند (تبدیل تصویر به حالت خاکستری برای ویرایش).
 	Could not use the brush tool because the target channel is hidden.	نمی توان از ابزار قلم‌مو استفاده کرد زیرا کانال هدف پنهان است.
 	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	استفاده از مهر همانندساز ممکن نیست، زیرا ناحیهٔ منبع تعیین نشده است (برای تعیین نقطهٔ منبع، Alt را نگه دارید و کلیک کنید).
 	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	استفاده از مهر همانندساز ممکن نیست، زیرا ناحیهٔ منبع تعیین نشده است (برای تعیین نقطهٔ منبع، Option را نگه دارید و کلیک کنید).
-	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از ابزار جابجایی آگاه از محتوا استفاده کرد زیرا با تصاویر Indexed Color کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
+	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از ابزار جابجایی آگاه از محتوا استفاده کرد زیرا با تصاویر رنگ شاخص‌دار کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
 	Could not use the Content-Aware Move tool because the layer is locked.	نمی توان از ابزار جابجایی آگاه از محتوا استفاده کرد زیرا لایه قفل شده است.
 	Could not use the Content-Aware Move tool because the selected area is empty.	نمی توان از ابزار جابجایی آگاه از محتوا استفاده کرد زیرا ناحیه انتخاب شده خالی است.
 	Could not use the Content-Aware Move tool because the target layer is hidden.	نمی توان از ابزار جابجایی آگاه از محتوا استفاده کرد زیرا لایه هدف پنهان است.
 	Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer.	استفاده از ابزار گرادیان ممکن نیست، زیرا برای ویرایش پیکسل‌های لایهٔ متن، ابتدا باید لایه را رستری کنید.
 	Could not use the gradient tool because the smart object is not directly editable.	نمی‌توان از ابزار گرادیان استفاده کرد زیرا شی هوشمند مستقیماً قابل ویرایش نیست.
-	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از پاک کن جادویی استفاده کرد زیرا با تصاویر Bitmap کار نمی کند (تبدیل تصویر به حالت Grayscale برای ویرایش).
-	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از پاک کن جادویی استفاده کرد زیرا با تصاویر Indexed Color کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از پاک کن جادویی استفاده کرد زیرا با تصاویر بیت‌مپ کار نمی کند (تبدیل تصویر به حالت خاکستری برای ویرایش).
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از پاک کن جادویی استفاده کرد زیرا با تصاویر رنگ شاخص‌دار کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
 	Could not use the move tool because the layer is locked.	نمی توان از ابزار حرکت استفاده کرد زیرا لایه قفل شده است.
-	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از ابزار وصله استفاده کرد زیرا با تصاویر Indexed Color کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
-	Could not use the patch tool because the layer is locked.	نمی توان از ابزار Patch استفاده کرد زیرا لایه قفل شده است.
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی توان از ابزار وصله استفاده کرد زیرا با تصاویر رنگ شاخص‌دار کار نمی کند (تبدیل تصویر به حالت رنگ RGB برای ویرایش).
+	Could not use the patch tool because the layer is locked.	استفاده از ابزار وصله ممکن نیست، زیرا لایه قفل است.
 	Could not use the patch tool because the selected area is empty.	نمی توان از ابزار وصله استفاده کرد زیرا ناحیه انتخاب شده خالی است.
 	Could not use the patch tool because the target layer is hidden.	نمی توان از ابزار وصله استفاده کرد زیرا لایه هدف پنهان است.
-	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از ابزار برش پرسپکتیو استفاده کرد زیرا با تصاویر Bitmap کار نمی کند (تبدیل تصویر به حالت Grayscale برای ویرایش).
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	نمی توان از ابزار برش پرسپکتیو استفاده کرد زیرا با تصاویر بیت‌مپ کار نمی کند (تبدیل تصویر به حالت خاکستری برای ویرایش).
 	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	نمی توان از ابزار برش پرسپکتیو استفاده کرد زیرا نقطه مرکزی به درستی قرار ندارد یا گوشه ها به درستی انتخاب نشده اند.
 	Could not use the perspective crop tool because the image contains unsupported layers types.	نمی توان از ابزار برش پرسپکتیو استفاده کرد زیرا تصویر حاوی انواع لایه های پشتیبانی نشده است.
-	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	نمی‌توان از قلم‌مو درمان لکه‌ای استفاده کرد زیرا با تصاویر رنگی نمایه شده کار نمی‌کند (تصویر را برای ویرایش به حالت رنگی RGB تبدیل کنید).
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	استفاده از قلم‌موی ترمیم نقطه‌ای ممکن نیست، زیرا با تصاویر رنگ شاخص‌دار کار نمی‌کند (برای ویرایش، تصویر را به حالت رنگ RGB تبدیل کنید).
 	Could not use the type tool because the layer is locked.	نمی توان از ابزار متن استفاده کرد زیرا لایه قفل شده است.
 	Could not use the {tool} because the target layer is a group.	نمی توان از {tool} استفاده کرد زیرا لایه هدف یک گروه است.
 	Could not write {name}: {error}	نمی توان {name} نوشت: {error}
@@ -1212,7 +1212,7 @@ cameraRaw	Contrast	کنتراست
 	Create new channel	ایجاد کانال جدید
 	Create new count group	ایجاد گروه شمارش جدید
 	Create new document from current state	ایجاد سند جدید از وضعیت فعلی
-	Create new fill or adjustment layer	لایه پر یا تنظیم جدید ایجاد کنید
+	Create new fill or adjustment layer	ایجاد لایهٔ پُرکننده یا تنظیم جدید
 	Create new gradient	گرادیان جدید ایجاد کنید
 	Create new group	ایجاد گروه جدید
 	Create new layer	لایه جدید ایجاد کنید
@@ -1247,21 +1247,21 @@ cameraRaw	Contrast	کنتراست
 	Crop Factor	عامل برش
 	Crop presets	از پیش تنظیمات برش
 	Crop Preview	پیش نمایش برش
-	Crop Shield color	رنگ سپر برش
+	Crop Shield color	رنگ پوشش ناحیهٔ برش‌خورده
 	Crop the image before closing?	تصویر را قبل از بستن برش دهید؟
 	Crop the image?	تصویر را برش دهید؟
 	Crop Tool	ابزار برش
 	Crop tool	ابزار برش
 	Crops a four-cornered area and straightens its perspective.	ناحیه‌ای چهارگوش را برش می‌دهد و پرسپکتیو آن را اصلاح می‌کند.
-	Cross Process	فرآیند متقابل
+	Cross Process	ظهور متقاطع
 	Cross Weave	بافت متقاطع
 	Crosswise	متقاطع
 	CSV (*.CSV)	CSV (*.CSV)
 	Currency	پول
 	current	جاری
-	Current & Below	فعلی و زیر
-	Current & Below No Adjustments	فعلی و زیر بدون تنظیمات
-	Current Brush Load	بار قلم‌مو فعلی
+	Current & Below	لایهٔ فعلی و لایه‌های زیرین
+	Current & Below No Adjustments	لایهٔ فعلی و لایه‌های زیرین به‌جز لایه‌های تنظیم
+	Current Brush Load	رنگ موجود در قلم‌مو
 	Current Colors	رنگ‌های جاری
 	Current document	سند جاری
 	Current Layer	لایه جاری
@@ -1299,7 +1299,7 @@ cameraRaw	Curve	منحنی
 	Customize Toolbar	سفارشی کردن نوار ابزار
 	Custom…	سفارشی…
 	Cutout	کاغذبری
-	Cuts the image into slices for export.	تصویر را برای خروجی‌گیری به برش برش می دهد.
+	Cuts the image into slices for export.	تصویر را برای خروجی‌گیری به برش‌های جداگانه تقسیم می‌کند.
 	Cw	ساعت‌گرد
 	Cyan  ·  Red	فیروزه ای · قرمز
 	Cyans	فیروزه ای
@@ -1315,7 +1315,7 @@ cameraRaw	Curve	منحنی
 	D1/DV PAL (1.09)	D1/DV PAL (1.09)
 	D1/DV PAL Widescreen (1.46)	صفحه عریض D1/DV PAL (1.46)
 	Dab	داب
-	Daisies	بابونه
+	Daisies	گل‌های مینا
 	Damaged Photoshop document	سند Photoshop آسیب دیده
 	Danish	دانمارکی
 	Dark Intensity	شدت تیرگی
@@ -1340,7 +1340,7 @@ cameraRaw	Darks	بخش‌های تیره
 	Data Points	نقاط داده
 	Data points must be set before measurements can be recorded.	نقاط داده باید قبل از ثبت اندازه گیری تنظیم شوند.
 	Data Points:	نقاط داده:
-	Data set {set} has more values than the first line has names.	مجموعه داده {set} مقادیر بیشتری نسبت به خط اول دارد.
+	Data set {set} has more values than the first line has names.	مجموعه‌دادهٔ {set} بیش از تعداد نام‌های خط اول مقدار دارد.
 	Data set {set} lacks a value for at least one variable.	مجموعه داده {set} فاقد مقدار حداقل یک متغیر است.
 	Data Set:	مجموعه داده ها:
 	Data Set: {name}  ({index}/{total})	مجموعه داده: {name} ({index}/{total})
@@ -1354,7 +1354,7 @@ cameraRaw	Darks	بخش‌های تیره
 	Data sets not exported (replacement file not found): {names}	مجموعه داده ها صادر نشد (فایل جایگزین یافت نشد): {names}
 	Data Sets…	مجموعه داده…
 cameraData	Date Taken	تاریخ عکاسی
-	DateTime Original	DateTime اصلی
+	DateTime Original	تاریخ و زمان اصلی
 	Day For Night	روز برای شب
 	DDS Import	وارد کردن DDS
 	DDS Options	گزینه های DDS
@@ -1369,7 +1369,7 @@ cameraData	Date Taken	تاریخ عکاسی
 	Decrease Type Size by 10	کاهش اندازهٔ متن به میزان 10
 	Deep	عمیق
 	Deep Blue	آبی سیر
-	Deep Emerald	زمرد عمیق
+	Deep Emerald	سبز زمردی سیر
 	Deep Red	قرمز سیر
 	Deep Shadows	سایه های عمیق
 	Deep Yellow	زرد سیر
@@ -1392,7 +1392,7 @@ cameraData	Date Taken	تاریخ عکاسی
 	Define Pattern	الگو را تعریف کنید
 	Define Pattern…	تعریف الگو…
 	Define…	تعریف…
-	Definition	تعریف
+	Definition	وضوح جزئیات
 	Defringe	حذف حاشیهٔ رنگی
 	Defringe…	حذف حاشیهٔ رنگی…
 	Degrees	درجه
@@ -1454,7 +1454,7 @@ cameraRaw	Dehaze	مه‌زدایی
 	Delete vector mask	ماسک برداری را حذف کنید
 	Delete Workspace…	حذف فضای کاری…
 	Delete {count} layers? {names}	{count} لایه حذف شود؟ {names}
-	Demosaic	بازسازی موزاییک رنگ
+	Demosaic	بازسازی رنگ از موزاییک حسگر
 	Density	تراکم
 	Density:	تراکم:
 	Depth Jitter	نوسان تصادفی عمق
@@ -1482,10 +1482,10 @@ cameraRaw	Developing {name}	در حال پردازش {name}
 	Diagonal (Descending)	مورب (نزولی)
 	Diagonal Lines	خطوط مورب
 	Diamond Gradient	گرادیان لوزی
-	Difference Clouds	ابرهای متفاوت
+	Difference Clouds	ابرهای تفاضلی
 	Diffuse	پخشی
 	Diffuse…	پراکنده…
-	Diffusion Dither	دیفیوژن دیتر
+	Diffusion Dither	دیتر با انتشار خطا
 	Digits:	ارقام:
 	Dimensions:	ابعاد:
 	Dir	جهت
@@ -1564,7 +1564,7 @@ cameraRaw	Developing {name}	در حال پردازش {name}
 	Don't Replace	جایگزین نکنید
 	Don't show again	دیگر نشان نده
 	Dont Enlarge	بزرگ نکنید
-	Double click layer mask launches select and mask	ماسک لایه دوبار کلیک کنید انتخاب و ماسک را اجرا می کند
+	Double click layer mask launches select and mask	دوبار کلیک روی ماسک لایه، بخش انتخاب و ماسک را باز می‌کند
 	Double click to change Quick Mask Mode options	برای تغییر گزینه های حالت ماسک سریع دوبار کلیک کنید
 	Double Line	خط دوتایی
 	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	بکشید (کمند) یا روی نقاط کلیک کنید (چندضلعی) · {add}: افزودن · {sub}: کاستن
@@ -1582,7 +1582,7 @@ cameraRaw	Developing {name}	در حال پردازش {name}
 	Drag the arrow to set the angle, the dots to set the roundness	فلش را برای تنظیم زاویه، نقطه ها را برای تنظیم گردی بکشید
 	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.	دستگیره ها را روی طرح کلی بکشید تا اندازه را تغییر دهید و آن را بچرخانید، مربع را برای گرد کردن گوشه های آن، و نقطه های داخل را برای تعیین جایی که تاری شروع می شود، بکشید.
 	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.	دستگیره ها را روی طرح کلی بکشید تا اندازه را تغییر دهید و آن را بچرخانید. حلقه زاویه تاری را تعیین می کند.
-	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	پین را بکشید تا نوار حرکت کند، یا حلقه آن را برای تغییر تاری آن بکشید. خطوط ثابت را بکشید تا نوار تیز باز شود، خطوط چین خورده را برای تنظیم انتقال، و نقاط را برای چرخاندن آن بکشید.
+	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	برای جابه‌جایی نوار، پین را بکشید و برای تغییر تاری، حلقهٔ آن را بکشید. خطوط پیوسته را برای پهن‌تر کردن نوار واضح، خط‌چین‌ها را برای تنظیم گذار و نقطه‌ها را برای چرخاندن آن بکشید.
 	Drag to draw a gradient	برای رسم یک گرادیان بکشید
 	Drag to draw the curve · {key}-click draws a straight line	برای رسم منحنی بکشید · {key}-کلیک کنید یک خط مستقیم رسم می کند
 	Drag to fill with a gradient.	بکشید تا با یک گرادیان پر شود.
@@ -1610,8 +1610,8 @@ cameraRaw	Developing {name}	در حال پردازش {name}
 	Drags layers and selected pixels to a new place.	لایه ها و پیکسل های انتخاب شده را به یک مکان جدید می کشد.
 	Draw the outline freehand, or drag a rectangle or an ellipse	طرح کلی را با دست بکشید، یا یک مستطیل یا یک بیضی بکشید
 	Draw to modify the curve	برای اصلاح منحنی رسم کنید
-	Draw with the Pen tool (P) or make a work path from a selection.	با ابزار Pen (P) رسم کنید یا یک مسیر کاری از یک انتخاب ایجاد کنید.
-	Drawn on the CPU: {reason}. Click for System Info.	طراحی شده روی CPU: {reason}. برای اطلاعات سیستم کلیک کنید.
+	Draw with the Pen tool (P) or make a work path from a selection.	با ابزار قلم (P) رسم کنید یا از ناحیهٔ انتخاب، مسیر کاری بسازید.
+	Drawn on the CPU: {reason}. Click for System Info.	ترسیم‌شده روی CPU: {reason}. برای اطلاعات سیستم کلیک کنید.
 	Draws a crosshair at the center of the brush outline.	در مرکز دورخط قلم‌مو، نشانگر نشانه‌روی رسم می‌کند.
 	Draws a frame that holds and masks an image.	قابی را ترسیم می کند که یک تصویر را نگه می دارد و ماسک می کند.
 	Draws a path that follows the pointer.	مسیری را ترسیم می کند که نشانگر را دنبال می کند.
@@ -1685,7 +1685,7 @@ smartSvg	Edit SVG Smart Object	شی هوشمند SVG را ویرایش کنید
 	Editor	ویرایشگر
 	Edits	ویرایش ها
 	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.	ویرایش‌هایی که کل سند را تغییر می‌دهند، مانند حالت ترکیبی، کدورت یا نمایان بودن یک لایه، همه آن را دوباره ترسیم می‌کنند.
-	Effect cache mb	حافظهٔ نهان جلوه‌ها (mb)
+	Effect cache mb	حافظهٔ نهان جلوه‌ها (مگابایت)
 cameraRaw	Effects	جلوه ها
 	Efficiency	کارایی
 	Efficiency: 100%	راندمان: 100%
@@ -1693,9 +1693,9 @@ cameraRaw	Effects	جلوه ها
 	Elliptical Marquee Tool	ابزار انتخاب بیضی
 	Elliptical Marquee tool	ابزار انتخاب بیضی
 	Email	ایمیل
-	Embed All Linked	همه پیوندها را جاسازی کنید
+	Embed All Linked	جاسازی همهٔ اشیای پیوندی
 	Embed Color Profile	تعبیه نمایه رنگ
-	Embed Linked	پیوند داده شده را جاسازی کنید
+	Embed Linked	جاسازی شیء پیوندی
 	Embed profiles	تعبیه پروفایل ها
 	Embedded Profile Mismatch	ناهمخوانی نمایهٔ جای‌گذاری‌شده
 	Embedded the linked Smart Object	شی هوشمند پیوند داده شده را جاسازی کرد
@@ -1747,9 +1747,9 @@ cameraRaw	Effects	جلوه ها
 	Entire Image	تصویر کامل
 	Entropy	آنتروپی
 	Equalize	هم‌ترازسازی سطوح
-	Equalize Entire Image Based On Selected Area	کل تصویر را بر اساس ناحیه انتخاب شده برابر کنید
+	Equalize Entire Image Based On Selected Area	یکسان‌سازی هیستوگرام کل تصویر بر اساس ناحیهٔ انتخاب‌شده
 	Equalize Histogram	یکسان سازی هیستوگرام
-	Equalize Selected Area Only	فقط منطقه انتخاب شده را برابر کنید
+	Equalize Selected Area Only	یکسان‌سازی هیستوگرام فقط در ناحیهٔ انتخاب‌شده
 	Erase only contiguous pixels	فقط پیکسل های به هم پیوسته را پاک کنید
 	Erase range of similar colors	محدوده رنگ های مشابه را پاک کنید
 	Erase to History is unavailable because the canvas and history source have different sizes.	پاک کردن بر اساس تاریخچه در دسترس نیست، زیرا اندازهٔ بوم و منبع تاریخچه متفاوت است.
@@ -1771,7 +1771,7 @@ cameraRaw	Effects	جلوه ها
 	EV:	EV:
 	Even Color Weights	وزن‌های برابر رنگ
 	Event	رویداد
-	Exclude Overlapping Shapes	اشکال همپوشانی را حذف کنید
+	Exclude Overlapping Shapes	حذف نواحی هم‌پوشان شکل‌ها
 	Excluded Area	منطقه مستثنی شده
 	Executable	فایل اجرایی
 	EXIF	EXIF
@@ -1780,8 +1780,8 @@ cameraRaw	Effects	جلوه ها
 	Exit Quick Mask Mode	از حالت ماسک سریع خارج شوید
 	Expand All Groups	همه گروه ها را گسترش دهید
 	Expand Detection Area	گسترش ناحیه تشخیص
-	Expand group  ({key}-click: all groups)	بزرگ کردن گروه ({key}-کلیک کنید: همه گروه ها)
-	Expand group  (⌥-click: all groups)	بزرگ کردن گروه (⌥-کلیک کنید: همه گروه‌ها)
+	Expand group  ({key}-click: all groups)	باز کردن گروه (کلیک همراه با {key}: همهٔ گروه‌ها)
+	Expand group  (⌥-click: all groups)	باز کردن گروه (کلیک همراه با ⌥: همهٔ گروه‌ها)
 	Expand layer group on click	گروه لایه را با کلیک گسترش دهید
 	Expand New Effects	افکت های جدید را گسترش دهید
 	Expand Panel Group	گروه پنل را گسترش دهید
@@ -1800,7 +1800,7 @@ cameraRaw	Effects	جلوه ها
 	Export Paths to File	خروجی‌گیری مسیرها به فایل
 	Export Preferences	برون‌بری تنظیمات
 	Export Preferences…	برون‌بری تنظیمات…
-	Export Presets	پیش‌تنظیم‌های برون‌بری
+	Export Presets	خروجی‌گیری پیش‌تنظیم‌ها
 	Export Selected Artboards	خروجی‌گیری صفحه‌های طراحی انتخاب شده
 	Export Selected Brushes…	خروجی‌گیری قلم‌مو های انتخابی…
 	Export Selected Gradients…	صادر کردن گرادیان های انتخابی…
@@ -1826,7 +1826,7 @@ cameraRaw	Effects	جلوه ها
 cameraData	Exposure	نوردهی
 cameraRaw	Exposure	نوردهی
 	Exposure and Gamma	نوردهی و گاما
-	Exposure needs an RGB or Grayscale document (this one is {mode})	نوردهی به سند RGB یا Grayscale نیاز دارد (این سند {mode} است)
+	Exposure needs an RGB or Grayscale document (this one is {mode})	نوردهی به سند RGB یا خاکستری نیاز دارد (حالت این سند {mode} است)
 	Exposure Program	برنامه نوردهی
 	Exposure Time, f-Stop and ISO	زمان نوردهی، عدد دیافراگم و ISO
 	Exposure Time:	زمان نوردهی:
@@ -1899,11 +1899,11 @@ layers	Fill	پُرکردن
 	Fill Color	رنگ پُرکننده
 	Fill color	رنگ پُرکننده
 	Fill composite image	تصویر ترکیبی را پر کنید
-	Fill Content	پر کردن محتوا
+	Fill Content	محتوای پُرکننده
 	Fill Frame Proportionally	پُرکردن متناسب قاب
 	Fill from History	پرکردن بر اساس تاریخچه
 	Fill Holes	سوراخ ها را پر کنید
-	Fill Layer	لایه پر
+	Fill Layer	لایهٔ پُرکننده
 	Fill Light	نور پُرکننده
 	Fill Mode	حالت پر کردن
 	Fill new type layers with placeholder	پرکردن لایه‌های متن جدید با متن جای‌نگهدار
@@ -1930,12 +1930,12 @@ layers	Fill	پُرکردن
 	Fill with {mode}-neutral color (black)	پرکردن با رنگ خنثی حالت {mode} (سیاه)
 	Fill with {mode}-neutral color (white)	پرکردن با رنگ خنثی حالت {mode} (سفید)
 layers	Fill:	پر کردن:
-	Fills or strokes an outline you draw.	طرحی را که ترسیم می‌کنید پر یا خط می‌کشد.
+	Fills or strokes an outline you draw.	داخل شکلی را که می‌کشید پر می‌کند یا دورخط آن را رسم می‌کند.
 	Fills pixels of a similar color with the foreground color.	پیکسل های یک رنگ مشابه را با رنگ پیش زمینه پر می کند.
 	Fills with a blend between colors along a line you drag.	با یک ترکیب بین رنگ ها در امتداد خطی که می کشید پر می شود.
 	Fill…	پر کردن…
 	Film & Video	فیلم و ویدیو
-	Film Grain	دانه فیلم
+	Film Grain	دانه‌بندی فیلم
 	Filter for adjustment layers	فیلتر برای لایه های تنظیم
 	Filter for embedded smart objects	فیلتر برای اشیاء هوشمند تعبیه شده
 	Filter for linked smart objects that are missing	فیلتر برای اشیاء هوشمند مرتبط که گم شده اند
@@ -1996,8 +1996,8 @@ layers	Fill:	پر کردن:
 	Flatten Frames Into Clips	ادغام فریم‌ها در کلیپ‌ها
 	Flatten Frames Into Layers	ادغام فریم‌ها در لایه‌ها
 	Flatten Image	یکپارچه کردن تصویر
-	Flip Canvas Horizontal	فلیپ بوم افقی
-	Flip Canvas Vertical	برگرداندن بوم عمودی
+	Flip Canvas Horizontal	قرینه‌سازی افقی بوم
+	Flip Canvas Vertical	قرینه‌سازی عمودی بوم
 	Flip vertically	قرینه‌سازی عمودی
 	Flip X	قرینه‌سازی در راستای X
 	Flip X Jitter	وارونگی تصادفی در راستای X
@@ -2039,10 +2039,10 @@ cameraData	Focal Length (35 mm)	فاصله کانونی (35 میلی متر)
 	Frame from Layers	قاب از لایه ها
 	Frame from Layers…	قاب از لایه ها…
 	Frame Rate	نرخ فریم
-	Frame Sync	همگام سازی قاب
+	Frame Sync	همگام‌سازی فریم
 	Frame Tool	ابزار قاب
 	Frame tool	ابزار قاب
-	Frame {current} / {total}	قاب {current} / {total}
+	Frame {current} / {total}	فریم {current} / {total}
 	Free Transform a Copy	تبدیل آزاد یک نسخه
 	Free Transform is still being applied; try again when it has finished.	تبدیل آزاد هنوز در حال اعمال است؛ پس از پایان آن دوباره امتحان کنید.
 	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	تبدیل آزاد برای صفحهٔ طراحی در دسترس نیست. برای تبدیل محتویات آن، یک لایه درون آن انتخاب کنید.
@@ -2051,12 +2051,12 @@ cameraData	Focal Length (35 mm)	فاصله کانونی (35 میلی متر)
 	Freeform Pen Tool	ابزار قلم آزاد
 	Freeform Pen tool	ابزار قلم آزاد
 	Freehand	آزاددست
-	Freeze Lasso	کمند فریز کنید
-	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Freeze Lasso: برای یخ زدن یک ناحیه بکشید، برای آب کردن آن Alt-drag کنید (L)
-	Freeze Mask	ماسک فریز
+	Freeze Lasso	کمند انجماد
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	کمند انجماد: برای ثابت نگه داشتن ناحیه، با کشیدن آن را انتخاب کنید؛ برای آزاد کردن ناحیه، Alt را نگه دارید و بکشید (L)
+	Freeze Mask	ماسک انجماد
 	French (Canada)	فرانسوی (کانادا)
 	Frequency:	فرکانس:
-	Fresco	فرسک
+	Fresco	فرسکو
 	From Center	از مرکز
 	From Left	از سمت چپ
 	From Right	از سمت راست
@@ -2121,7 +2121,7 @@ cameraRaw	Global	سراسری
 	Gouache Flat	تخت گواش
 	GPS	جی پی اس
 	GPU	پردازنده گرافیکی
-	GPU acceleration could not continue. Your documents are unchanged.	شتاب GPU نمی تواند ادامه یابد. مدارک شما بدون تغییر است.
+	GPU acceleration could not continue. Your documents are unchanged.	شتاب‌دهی GPU نتوانست ادامه یابد. سندهای شما تغییر نکرده‌اند.
 	GPU acceleration resumed.	شتاب GPU از سر گرفته شد.
 	GPU adapter	آداپتور GPU
 	GPU Backend	سامانهٔ پردازش GPU
@@ -2133,7 +2133,7 @@ cameraRaw	Global	سراسری
 	GPU memory budget: {budget}	بودجه حافظه GPU: {budget}
 	GPU Memory Full	حافظه GPU پر است
 	GPU retry scheduled	تلاش مجدد GPU برنامه ریزی شده است
-	Grab bag	کیسهٔ برگزیده
+	Grab bag	گلچین متنوع
 	Grade Balance	تعادل رنگ‌پردازی
 	Grade Blending	ترکیب رنگ‌پردازی
 	Grade Global	رنگ‌پردازی سراسری
@@ -2155,7 +2155,7 @@ cameraRaw	Global	سراسری
 	Gradient presets: choose a gradient preset	از پیش تنظیم گرادیان: یک پیش تنظیم گرادیان را انتخاب کنید
 	Gradient stops	ایستگاه‌های گرادیان
 	Gradient style	سبک گرادیان
-	Gradient style: how the gradient runs from its start	سبک گرادیان: نحوه اجرای گرادیان از ابتدا
+	Gradient style: how the gradient runs from its start	سبک گرادیان: نحوهٔ امتداد گرادیان از نقطهٔ آغاز
 	Gradient tool	ابزار گرادیان
 	gradient tool	ابزار گرادیان
 	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	درون یابی اصلاح شده با گرادیان: تیز و سریع، با کمی حاشیه رنگ در جزئیات.
@@ -2184,7 +2184,7 @@ cameraRaw	Grain	دانه‌بندی
 	Gray, White	خاکستری، سفید
 	Gray-gamma-2.2	Gray-gamma-2.2
 	Gray:	خاکستری:
-	Grayscale Ramp	رمپ مقیاس خاکستری
+	Grayscale Ramp	طیف خاکستری
 	Grayscale Slider	لغزنده مقیاس خاکستری
 	Greek	یونانی
 cameraRaw	Green	سبز
@@ -2201,7 +2201,7 @@ cameraRaw	Green	سبز
 	Grid unit	واحد شبکه
 	Grid:	شبکه:
 	Gridline Every	خط شبکه هر
-	Group and Contents	گروه و مطالب
+	Group and Contents	گروه و محتویات
 	Group from Layers	گروه از لایه ها
 	Group from Layers…	گروه از لایه ها…
 	Group Images by Folder	گروه بندی تصاویر بر اساس پوشه
@@ -2212,8 +2212,8 @@ cameraRaw	Green	سبز
 	Group · {n} layer	گروه · {n} لایه
 @plural	Group · {n} layer|Group · {n} layers	گروه · {n} لایه|گروه · {n} لایه
 	Group…	گروه…
-	Grow	رشد
-	Grows a selection over similar areas as you paint.	در حین رنگ آمیزی، انتخابی را در مناطق مشابه رشد می دهد.
+	Grow	گسترش ناحیهٔ انتخاب
+	Grows a selection over similar areas as you paint.	هنگام کشیدن قلم‌مو، ناحیهٔ انتخاب را روی بخش‌های مشابه گسترش می‌دهد.
 	Guide color	رنگ راهنما
 	Guide Layout…	چیدمان راهنما…
 	Guide style	سبک راهنما
@@ -2228,7 +2228,7 @@ cameraRaw	Green	سبز
 	Halftone Dots	نقطه‌های هافتون
 	Halftone Screen	شبکهٔ هافتون
 	Hand tool	ابزار دست
-	Hand Tool (hold)	ابزار دستی (نگه داشتن)
+	Hand Tool (hold)	ابزار دست (نگه دارید)
 	Handwritten	دست‌نویس
 	Hanging Punctuation	نقطه‌گذاری آویزان
 	Hard Edge	لبه سخت
@@ -2288,7 +2288,7 @@ cameraRaw	Green	سبز
 cameraRaw	Highlight Clipping Warning (O)	هشدار از دست رفتن جزئیات روشن (O)
 	Highlight Color	رنگ بخش‌های روشن
 	Highlight Compression	فشرده‌سازی بخش‌های روشن
-	Highlight Mode	حالت برجسته
+	Highlight Mode	حالت ترکیب بخش‌های روشن
 	Highlight Opacity	تیرگی بخش‌های روشن
 	Highlight Priority	اولویت بخش‌های روشن
 cameraRaw	Highlight Priority	اولویت بخش‌های روشن
@@ -2322,14 +2322,14 @@ cameraRaw	Highlights	بخش‌های روشن
 	Horizontal Type Tool	ابزار متن افقی
 	Horizontal Type tool	ابزار متن افقی
 	Hotspot	هات اسپات
-	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	نگه داشتن یک ابزار در نوار ابزار کارتی را با نام، میانبر و کارهایی که انجام می دهد نشان می دهد.
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	با قرار دادن نشانگر روی ابزاری در نوار ابزار، کارتی با نام، میان‌بر و شرح عملکرد آن نمایش داده می‌شود.
 	How expanded crop area gets filled	نحوهٔ پرکردن ناحیهٔ گسترش‌یافتهٔ برش
 	How far to let the erasing spread	تا کجا باید اجازه داد پاک کردن پخش شود
 	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.	میزان فشار قلم، شدت اثر قلم‌مو را تعیین می‌کند. برای تغییرشکل منحنی، نقطه‌ها را بکشید.
 	How many of the fonts you used last the font menu lists at its top.	تعداد فونت‌های اخیراً استفاده‌شده که در بالای منوی فونت فهرست می‌شوند.
 	How often fastening points are placed by themselves	هر چند وقت یکبار نقاط بست به خودی خود قرار می گیرند
-	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	نحوه پر شدن موزاییک فیلتر رنگی دوربین. هنگامی که فایل باز می شود اعمال می شود. پیش نمایش روشی را نشان می دهد که با آن باز شده است.
-	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	نحوه پر شدن موزاییک فیلتر رنگی دوربین. هنگامی که فایل باز می شود اعمال می شود. پیش نمایش روشی را نشان می دهد که با آن باز شده است.
+	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	روش بازسازی رنگ از موزاییک فیلتر رنگی حسگر دوربین. هنگام باز شدن فایل اعمال می‌شود؛ پیش‌نمایش، روش استفاده‌شده برای باز کردن آن را نشان می‌دهد.
+	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	روش بازسازی رنگ از موزاییک فیلتر رنگی حسگر دوربین. هنگام باز شدن فایل اعمال می‌شود؛ پیش‌نمایش، روش استفاده‌شده برای باز کردن آن را نشان می‌دهد.
 	How thick the brush outline is drawn on the canvas.	طرح قلم مو چقدر ضخیم روی بوم کشیده شده است.
 	Hsb	Hsb
 	HSB Color	رنگ HSB
@@ -2380,14 +2380,14 @@ cameraRaw	Hue	فام
 	Images saved: {written} of {count}. Could not be saved: {failed}	تصاویر ذخیره شده: {written} از {count}. ذخیره نشد: {failed}
 	Import .GRD	وارد کردن .GRD
 	Import as New Group	وارد کردن به عنوان گروه جدید
-	Import as New Group keeps “{group}” and adds the file as a new group beside it.	Import as New Group "{group}" را نگه می دارد و فایل را به عنوان یک گروه جدید در کنار آن اضافه می کند.
+	Import as New Group keeps “{group}” and adds the file as a new group beside it.	«وارد کردن به‌عنوان گروه جدید»، گروه «{group}» را حفظ می‌کند و فایل را به‌صورت گروهی جدید کنار آن می‌افزاید.
 	Import Brush from Image…	وارد کردن قلم مو از تصویر…
 	Import Brushes	وارد کردن قلم‌مو
-	Import brushes (.abr)	قلم‌مو های وارد کردنی (.abr)
+	Import brushes (.abr)	وارد کردن قلم‌موها (.abr)
 	Import Brushes…	وارد کردن قلم‌مو…
 	Import Brushes… (.abr or image)	وارد کردن قلم‌مو… (.abr یا تصویر)
 	Import Brushes… (.abr)	وارد کردن قلم‌مو… (.abr)
-	Import Conversion Report	گزارش تبدیل وارد کردن
+	Import Conversion Report	گزارش تبدیل هنگام وارد کردن
 	Import Data Set	وارد کردن مجموعه داده
 	Import Data Set is not open.	وارد کردن مجموعه داده باز نیست.
 	Import Gradients	وارد کردن گرادیان
@@ -2402,7 +2402,7 @@ cameraRaw	Hue	فام
 	Import Shortcuts…	وارد کردن میانبرها…
 	Import Styles…	وارد کردن سبک‌ها…
 	Import Swatches…	وارد کردن نمونه…
-	Import-time outcomes. Editing uses native PhotoCraft rules.	نتایج زمان وارد کردن ویرایش از قوانین بومی PhotoCraft استفاده می کند.
+	Import-time outcomes. Editing uses native PhotoCraft rules.	نتایج هنگام وارد کردن فایل. ویرایش بر اساس قواعد بومی PhotoCraft انجام می‌شود.
 	Imported	واردشده
 	Imported {name}	{name} وارد شد
 @plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	{n} قلم‌مو از {file} وارد شد|{n} قلم‌مو از {file} وارد شد
@@ -2441,9 +2441,9 @@ cameraRaw	Hue	فام
 	Indent left margin	تورفتگی حاشیه سمت چپ
 	Indent Right	تورفتگی سمت راست
 	Indent right margin	تورفتگی حاشیه سمت راست
-	Indexed	نمایه شده است
-	Indexed Color	رنگ نمایه شده
-	Indexed Color…	رنگ نمایه شده…
+	Indexed	شاخص‌دار
+	Indexed Color	رنگ شاخص‌دار
+	Indexed Color…	رنگ شاخص‌دار…
 	Indicates	نشان می دهد
 	Indigo	نیل
 	Indonesian	اندونزیایی
@@ -2466,7 +2466,7 @@ cameraRaw	Hue	فام
 	Input Folder	پوشه ورودی
 	Input Levels	سطوح ورودی
 	Input Mode	حالت ورودی
-	Insert Blank Frame	قاب خالی را درج کنید
+	Insert Blank Frame	درج فریم خالی
 	Insert Menu Item	درج مورد منو
 	Insert Stop	درج توقف
 	Insert Stop…	درج توقف…
@@ -2474,9 +2474,9 @@ cameraRaw	Hue	فام
 	Installed RAM: {ram} MB; this limit: {percent}%	رم نصب شده: {ram} MB; این محدودیت: {percent}%
 	Installed version: {version}	نسخه نصب شده: {version}
 	Integer	عدد صحیح
-	Integrated Density	چگالی یکپارچه
-	Integrations	ادغام ها
-	Integrations…	ادغام…
+	Integrated Density	چگالی انتگرالی
+	Integrations	اتصال‌ها
+	Integrations…	اتصال‌ها…
 	Intent	هدف
 	Interface Options…	گزینه های رابط…
 	Interface…	رابط…
@@ -2535,10 +2535,10 @@ fontWeight	Italic	مورب
 	Japan Color for Newspaper	رنگ ژاپن برای روزنامه
 	Japan General Purpose 2	هدف عمومی ژاپن 2
 	Japan Magazine Advertisement Color	رنگ آگهی مجله ژاپن
-	Japan Prepress 2	پیش پرس ژاپن 2
+	Japan Prepress 2	پیش‌ازچاپ ژاپن 2
 	Japan Web/Internet	وب/اینترنت ژاپن
 	Japanese 78	ژاپنی 78
-	Japanese Expert	کارشناس ژاپنی
+	Japanese Expert	شکل‌های ویژهٔ ژاپنی
 	Japanese Traditional	سنتی ژاپنی
 	Jitter	لرزش تصادفی
 	Join the ArtCraft Discord ({url})	به ArtCraft Discord بپیوندید ({url})
@@ -2554,7 +2554,7 @@ fontWeight	Italic	مورب
 	Kana	کانا
 	Kannada	کنادا
 	Keep	نگه‌داشتن
-	Keep pattern upright	الگو را صاف نگه دارید
+	Keep pattern upright	حفظ جهت قائم الگو
 	Keep proportions	نسبت ها را حفظ کنید
 	Keep Relative Position During Layer Reordering	موقعیت نسبی را در طول مرتب سازی مجدد لایه ها حفظ کنید
 	Keep the same source offset between strokes	حفظ افست یکسان منبع بین حرکت‌های قلم‌مو
@@ -2563,7 +2563,7 @@ fontWeight	Italic	مورب
 	Keep this tab open and export a copy of any available Actions.	این برگه را باز نگه دارید و یک کپی از هر اقدام موجود صادر کنید.
 	Keep this tab open to retain your brushes.	این زبانه را باز نگه دارید تا قلم‌مو های خود را حفظ کنید.
 	Keep Using CPU	به استفاده از CPU ادامه دهید
-	Keep view in sync	مشاهده را همگام نگه دارید
+	Keep view in sync	همگام نگه داشتن نما
 	Keep Waiting	منتظر باشید
 	Keeping existing data sets during import is not supported yet.	حفظ مجموعه داده‌های موجود در حین وارد کردن هنوز پشتیبانی نمی‌شود.
 	Keeps the current texture when switching presets.	هنگام تعویض تنظیمات پیش‌تنظیم، بافت فعلی را حفظ می کند.
@@ -2586,10 +2586,10 @@ fontWeight	Italic	مورب
 	Landscape, 6 x 4	افقی، 6 × 4
 	Landscape, 7 x 5	افقی، 7 × 5
 	Language: {name}	زبان: {name}
-	Large document: redrawing on the CPU	سند بزرگ: طراحی مجدد روی CPU
+	Large document: redrawing on the CPU	سند بزرگ: ترسیم مجدد روی CPU
 	Large List	لیست بزرگ
 	Large tabs	زبانه های بزرگ
-	Large Thumbnail	تصویر کوچک بزرگ
+	Large Thumbnail	تصویر بندانگشتی بزرگ
 	Large Thumbnails	تصاویر بندانگشتی بزرگ
 	Lasso around an area, then drag the selection	دور یک منطقه کمند کنید، سپس انتخاب را بکشید
 	Lasso tool	ابزار کمند
@@ -2663,7 +2663,7 @@ cameraData	Lens	لنز
 	Lens Blur	تاری عدسی
 	Lens Blur…	تاری لنز…
 	Lens Correction	تصحیح لنز
-	Lens Correction needs a lens profile: Match Best Profile or a profile file	Lens Correction به نمایه لنز نیاز دارد: مطابقت با بهترین نمایه یا یک فایل نمایه
+	Lens Correction needs a lens profile: Match Best Profile or a profile file	تصحیح لنز به نمایهٔ لنز نیاز دارد: از گزینهٔ «مطابقت با بهترین نمایه» یا یک فایل نمایه استفاده کنید
 	Lens Correction needs at least one source file	تصحیح لنز حداقل به یک فایل منبع نیاز دارد
 	Lens Correction Profile	نمایه اصلاح لنز
 	Lens Corrections	اصلاحات لنز
@@ -2694,7 +2694,7 @@ fontWeight	Light	سبک
 cameraRaw	Lights	بخش‌های روشن
 	Limit Playback	محدود کردن پخش
 	Limits	محدودیت‌ها
-	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.	پیکسل‌های هر سند باز به‌همراه تاریخچهٔ آن را محدود می‌کند. هنگام عبور از حد، قدیمی‌ترین وضعیت‌های واگرد کنار گذاشته می‌شوند.
+	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.	مصرف حافظهٔ پیکسل‌های هر سند باز و تاریخچهٔ آن را محدود می‌کند. هنگام عبور از حد، قدیمی‌ترین وضعیت‌های واگرد کنار گذاشته می‌شوند.
 	Limits:	محدودیت ها:
 	Line Color	رنگ خط
 	Line preview	پیش نمایش خط
@@ -2718,11 +2718,11 @@ cameraRaw	Lights	بخش‌های روشن
 	Link with Layer	پیوند با لایه
 	Linked	پیوندشده
 	Linux display server	سرور نمایش Linux
-	Liquify	مایع‌سازی
+	Liquify	تغییرشکل سیال
 	Liquify belongs to a different document	تغییر شکل سیال متعلق به سند دیگری است
 	Liquify is not open	تغییر شکل سیال باز نیست
 	Liquify was canceled before it was applied.	تغییر شکل سیال قبل از اعمال لغو شد.
-	Liquify…	مایع کردن…
+	Liquify…	تغییرشکل سیال…
 	Lithuanian	لیتوانیایی
 	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	پس از باز کردن این فایل، حافظه کمی باقی می ماند. ابتدا سایر برنامه ها را ببندید، در غیر این صورت ممکن است حافظه PhotoCraft تمام شود.
 	Live Preview	پیش نمایش زنده
@@ -2788,7 +2788,7 @@ cameraRaw	Loaded RAW Develop settings from {file}	تنظیمات پردازش RA
 	Log Errors to File	ثبت خطاها در فایل
 	Logical Length:	طول منطقی:
 	Logical Units:	واحدهای منطقی:
-	Lookup	جستجو
+	Lookup	نگاشت جدولی
 	Loop	حلقه
 	Loose Curl	حلقه شل
 	Loose Long	شل بلند
@@ -2796,15 +2796,15 @@ cameraRaw	Loaded RAW Develop settings from {file}	تنظیمات پردازش RA
 	Lorem Ipsum	لورم ایپسوم
 	Lossless	بدون اتلاف
 	Low resolution previews	پیش نمایش با وضوح پایین
-	Low-Latency Drawing (vsync off, applies at next launch)	طراحی با تأخیر کم (vsync خاموش، در راه اندازی بعدی اعمال می شود)
+	Low-Latency Drawing (vsync off, applies at next launch)	ترسیم با تأخیر کم (vsync غیرفعال، از راه‌اندازی بعدی اعمال می‌شود)
 	Lower	پایین تر
 	Lowercase extension	پسوند حروف کوچک
-	Lum	لوم
+	Lum	روشنایی
 cameraRaw	Luminance	درخشندگی
 	Luminance Detail	جزئیات درخشندگی
 cameraRaw	Luminance Detail	جزئیات درخشندگی
 	Luminance Smoothness	صافی درخشندگی
-	Lut	لوت
+	Lut	LUT
 	LUT folder	پوشه LUT
 	LZW	LZW
 	LZW Compression	فشرده‌سازی LZW
@@ -2871,7 +2871,7 @@ cameraData	Make	سازنده
 	Mask Color	رنگ ماسک
 	Mask Incomplete Blocks	بلوک های ناقص را بپوشانید
 	Mask mode	حالت ماسک
-	Mask None	ماسک هیچ
+	Mask None	هیچ بخشی را ماسک نکنید
 	Mask Options	گزینه های ماسک
 	Mask Options…	گزینه های ماسک…
 	Mask properties	خواص ماسک
@@ -2885,16 +2885,16 @@ cameraRaw	Masking	ماسک‌گذاری
 	Match Best Profile	مطابقت با بهترین نمایه
 	Match Canvas	مطابقت با بوم
 	Match Case	تطبیق حالت حروف
-	Match Color	رنگ مطابقت
+	Match Color	تطبیق رنگ
 	Match Color…	مطابقت با رنگ…
-	Match Font	فونت مطابقت
-	Match Font is not available right now	Match Font در حال حاضر در دسترس نیست
+	Match Font	تطبیق فونت
+	Match Font is not available right now	تطبیق فونت در حال حاضر در دسترس نیست
 	Match Font…	مطابقت فونت…
-	Match Location	مکان مطابقت
+	Match Location	تطبیق موقعیت
 	Match Rotation	تطبیق چرخش
 	Match Zoom	مطابقت زوم
 	Math Symbols	نمادهای ریاضی
-	Matte Color	رنگ مات
+	Matte Color	رنگ زمینهٔ شفافیت
 	Matte Paper	کاغذ مات
 	Matting	اصلاح حاشیهٔ رنگی
 	Max distance from path	حداکثر فاصله از مسیر
@@ -2921,7 +2921,7 @@ fontWeight	Medium	متوسط
 	Medium Strokes	ضربه‌های متوسط
 	Medium Thumbnails	تصویرک‌های متوسط
 	Memory Usage	استفاده از حافظه
-	Memory usage mb	استفاده از حافظه mb
+	Memory usage mb	مصرف حافظه (مگابایت)
 	Memory Usage Percent	درصد مصرف حافظه
 	Memory usage percent	درصد مصرف حافظه
 	Menu For	منو برای
@@ -2930,14 +2930,14 @@ fontWeight	Medium	متوسط
 	Merge Channels	ادغام کانال ها
 	Merge Channels…	ادغام کانال ها…
 	Merge Clipping Mask	ادغام ماسک برش
-	Merge Down	ادغام پایین
+	Merge Down	ادغام با لایهٔ زیرین
 	Merge Group	ادغام گروه
 	Merge Shape Components	ادغام اجزای شکل
 	Merge Spot Channel	کانال اسپات را ادغام کنید
 	Merge to HDR Pro	ادغام به HDR Pro
 	Merge to HDR Pro is unavailable	ادغام به HDR Pro در دسترس نیست
 	Merge to HDR Pro…	ادغام به HDR Pro…
-	Merge Visible	ادغام قابل مشاهده
+	Merge Visible	ادغام لایه‌های نمایان
 	Merged	ادغام شد
 	Merged Layers	لایه های ادغام شده
 	Mesh Size	اندازه مش
@@ -2958,7 +2958,7 @@ cameraRaw	Midtones	تون‌های میانی
 	milliseconds	میلی‌ثانیه
 	Minimalistic	مینیمالیست
 	Minimize Panel	کوچک کردن پنل
-	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	برش در سایه ها و هایلایت ها را به حداقل می رساند و رنگ ها را از تغییر رنگ جلوگیری می کند
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	از دست رفتن جزئیات سایه‌ها و بخش‌های روشن را به حداقل می‌رساند و از تغییر فام رنگ‌ها جلوگیری می‌کند
 	Minimum Depth	حداقل عمق
 	Minimum Diameter	حداقل قطر
 	Minimum Layer…	لایهٔ فیلتر حداقل…
@@ -2971,7 +2971,7 @@ cameraRaw	Midtones	تون‌های میانی
 	Missing glyph protection	محافظت در برابر گلیف‌های ناموجود
 	Missing Profiles:	نمایه‌های گم‌شده:
 	Missing Profiles: Ask When Opening	نمایه‌های گمشده: هنگام باز کردن سؤال شود
-	Miter	تیز
+	Miter	فارسی‌بُر
 	Miter limit	حد اتصال فارسی‌بُر
 	Mix	میکس
 	Mix Jitter	نوسان تصادفی ترکیب
@@ -3042,7 +3042,7 @@ cameraData	Model	مدل
 	Native equivalent	معادل بومی
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	کشیدن و رها کردن فایل بومی هنوز در Wayland پشتیبانی نمی‌شود. از File › Open استفاده کنید یا تصویر را در مدیریت فایل خود کپی کنید و با {paste} پیست کنید.
 	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run PhotoCraft under XWayland with `WAYLAND_DISPLAY= photocraft`.	کشیدن و رها کردن فایل بومی هنوز در Wayland پشتیبانی نمی‌شود. از File › Open استفاده کنید یا PhotoCraft را در XWayland با `WAYLAND_DISPLAY= photocraft` اجرا کنید.
-	Native file drag-and-drop is unavailable	کشیدن و رها کردن فایل اصلی در دسترس نیست
+	Native file drag-and-drop is unavailable	کشیدن و رها کردن بومی فایل در دسترس نیست
 	Native layer {id} (removed; historical reference)	لایهٔ بومی {id} (حذف‌شده؛ ارجاع در تاریخچه)
 	Native layer: {name}	لایهٔ بومی: {name}
 	Native rules	قوانین بومی
@@ -3081,7 +3081,7 @@ cameraData	Model	مدل
 	New document…     ⌘N	سند جدید… ⌘N
 	New effect layer	لایه افکت جدید
 	New file	فایل جدید
-	New Fill Layer	لایه پر جدید
+	New Fill Layer	لایهٔ پُرکنندهٔ جدید
 	New Filter Layer	لایه فیلتر جدید
 	New Frame	قاب جدید
 	New from Clipboard	جدید از کلیپ بورد
@@ -3109,7 +3109,7 @@ cameraData	Model	مدل
 	New Snapshot…	عکس فوری جدید…
 	New Spot Channel	کانال جدید اسپات
 	New Spot Channel…	کانال جدید اسپات…
-	New Swatch Group…	گروه جدید سواچ…
+	New Swatch Group…	گروه نمونه‌رنگ جدید…
 	New Tool Preset	از پیش تنظیم ابزار جدید
 	New Tool Preset…	پیش تنظیم ابزار جدید…
 	New Type Layer	لایهٔ متن جدید
@@ -3127,7 +3127,7 @@ cameraData	Model	مدل
 	Next Document	سند بعدی
 	Next frame	فریم بعدی
 	Next note	یادداشت بعدی
-	Next Pasteboard Color	رنگ مقوا بعدی
+	Next Pasteboard Color	رنگ بعدی پیرامون بوم
 	Next Theme	تم بعدی
 	No active type edit	هیچ متنِ در حال ویرایشی وجود ندارد
 	No Adv. Blending	بدون ترکیب پیشرفته
@@ -3140,7 +3140,7 @@ cameraData	Model	مدل
 	No characters are selected	هیچ نویسه‌ای انتخاب نشده است
 layerLabel	No Color	بدون رنگ
 	No Color Management	بدون مدیریت رنگ
-	No contributor data was built into this copy.	هیچ دادهٔ مشارکت‌کننده‌ای در این نسخه ساخته نشده است.
+	No contributor data was built into this copy.	در این نسخه اطلاعات مشارکت‌کنندگان گنجانده نشده است.
 	No conversion report was recorded.	هیچ گزارش تبدیلی ثبت نشد.
 	No Cursor While Painting	بدون مکان نما در هنگام نقاشی
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	بدون شکل سفارشی "{name}": یکی را در نوار گزینه ها یا پنجره › Shapes انتخاب کنید
@@ -3164,17 +3164,17 @@ layerLabel	No Color	بدون رنگ
 	No matching fonts	قلم مطابقی نیست
 	No matching settings	تنظیمات منطبقی وجود ندارد
 	No menu item belongs to this chooser.	هیچ آیتمی از منو به این انتخابگر تعلق ندارد.
-	No model credits were built into this copy.	هیچ اعتبار مدلی در این نسخه ساخته نشده است.
+	No model credits were built into this copy.	در این نسخه اطلاعات انتساب مدل‌ها گنجانده نشده است.
 	No more found, one replacement made.	بیشتر پیدا نشد، یک جایگزین انجام شد.
 	No more found, {count} replacements made.	چیز دیگری یافت نشد، {count} جایگزین شد.
 	No object found there — drag a rectangle around it	هیچ شیئی در آنجا یافت نشد - یک مستطیل را در اطراف آن بکشید
 	No options for the Add Anchor Point Tool.	ابزار افزودن نقطهٔ لنگر گزینه‌ای ندارد.
 	No options for the Delete Anchor Point Tool.	ابزار حذف نقطهٔ لنگر گزینه‌ای ندارد.
 	no path components are selected	هیچ جزء مسیر انتخاب نشده است
-	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای ساخت ماسک وجود ندارد: با ابزار Pen یکی را رسم کنید یا در پانل Paths یکی را انتخاب کنید.
-	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای انتخاب وجود ندارد: یکی را با ابزار Pen رسم کنید یا یکی را در پانل Paths انتخاب کنید.
-	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای ایجاد شکل وجود ندارد: با ابزار Pen یکی را بکشید یا در پانل Paths یکی را انتخاب کنید.
-	No pattern to preview	هیچ الگوی برای پیش نمایش وجود ندارد
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای ساخت ماسک وجود ندارد؛ با ابزار قلم، مسیری رسم کنید یا از پنل مسیرها یکی را انتخاب کنید.
+	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای ساخت ناحیهٔ انتخاب وجود ندارد؛ با ابزار قلم، مسیری رسم کنید یا از پنل مسیرها یکی را انتخاب کنید.
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	مسیری برای ساخت شکل وجود ندارد؛ با ابزار قلم، مسیری رسم کنید یا از پنل مسیرها یکی را انتخاب کنید.
+	No pattern to preview	هیچ الگویی برای پیش‌نمایش وجود ندارد
 	No patterns	بدون الگو
 	No pin selected	پینی انتخاب نشده است
 	No pixels are more than 50% selected. The selection edges will not be visible.	هیچ پیکسلی بیش از 50٪ انتخاب نشده است. لبه های انتخابی قابل مشاهده نخواهند بود.
@@ -3185,14 +3185,14 @@ layerLabel	No Color	بدون رنگ
 	No recorded step belongs to this editor.	هیچ مرحله ضبط شده ای متعلق به این ویرایشگر نیست.
 	No Results	بدون نتیجه
 	No Results Found	هیچ نتیجه ای یافت نشد
-	No saved presets yet.	هنوز تنظیمات پیش‌تنظیم ذخیره نشده است.
+	No saved presets yet.	هنوز پیش‌تنظیمی ذخیره نشده است.
 	No Set	بدون مجموعه
-	No settings saved: these raws can't keep a sidecar here	هیچ تنظیماتی ذخیره نشده است: این خام‌ها نمی‌توانند یک سایدکار را در اینجا نگه دارند
-	No similar fonts: the current font doesn't say what it looks like.	فونت های مشابهی وجود ندارد: فونت فعلی نمی گوید که چگونه به نظر می رسد.
+	No settings saved: these raws can't keep a sidecar here	تنظیماتی ذخیره نشد؛ برای این فایل‌های RAW نمی‌توان در اینجا فایل جانبی نگه داشت
+	No similar fonts: the current font doesn't say what it looks like.	فونت مشابهی یافت نشد؛ فونت فعلی اطلاعاتی دربارهٔ ویژگی‌های ظاهری خود ندارد.
 	No sky was detected	هیچ آسمانی کشف نشد
 	No slices are selected. Click a slice in the preview to select it.	هیچ برشی انتخاب نشده است. برای انتخاب یک برش در پیش نمایش کلیک کنید.
 	No Spelling Suggestions	بدون پیشنهاد املایی
-	No step is waiting.	هیچ قدمی منتظر نیست
+	No step is waiting.	هیچ مرحله‌ای در انتظار نیست.
 	No subject found — try a rectangle around the object	سوژه‌ای یافت نشد؛ دور شیء مستطیلی بکشید
 	No subject found — try Object Selection or the Lasso	سوژه‌ای یافت نشد؛ ابزار انتخاب شیء یا کمند را امتحان کنید
 	No text is being edited	هیچ متنی در حال ویرایش نیست
@@ -3224,7 +3224,7 @@ cameraRaw	Noise Reduction	کاهش نویز
 	Not a web color: click for the nearest web color	رنگ وب نیست: برای نزدیکترین رنگ وب کلیک کنید
 	Not a web colour: click for the nearest web colour	رنگ وب نیست: برای نزدیکترین رنگ وب کلیک کنید
 	Not available yet	هنوز در دسترس نیست
-	Not Clipped	بریده نشده
+	Not Clipped	بدون ماسک برش
 	Not Empty	خالی نیست
 	Not enough grayscale documents for this mode.	اسناد خاکستری کافی برای این حالت وجود ندارد.
 	Not in Dictionary:	در واژه‌نامه نیست:
@@ -3258,10 +3258,10 @@ cameraRaw	Noise Reduction	کاهش نویز
 	Object Aware needs a segmentation model, which isn't available yet	حالت آگاه به شیء به مدل بخش‌بندی نیاز دارد که هنوز در دسترس نیست
 	Object Finder	شی یاب
 	Object Name / Title	نام / عنوان شی
-	Object Selection found nothing there — try a tighter rectangle	Object Selection چیزی در آنجا پیدا نکرد - یک مستطیل تنگ‌تر را امتحان کنید
+	Object Selection found nothing there — try a tighter rectangle	ابزار انتخاب شیء چیزی در آنجا پیدا نکرد؛ کادر مستطیلی را نزدیک‌تر به شیء بکشید
 	Object Selection Tool	ابزار انتخاب شی
 	Object Selection tool	ابزار انتخاب شی
-	Object Subtract	تفریق شی
+	Object Subtract	کاستن شیء از انتخاب
 	Ocean Ripple	موج اقیانوس
 	Odia	اودیا
 	off	خاموش
@@ -3272,7 +3272,7 @@ cameraRaw	Noise Reduction	کاهش نویز
 	Oil Paint	رنگ روغن
 	Oil Paint…	رنگ روغن…
 cameraRaw	OK	تأیید
-	Oldstyle	استایل قدیمی
+	Oldstyle	ارقام سبک قدیم
 	on	روشن
 	On Black	روی مشکی
 	On Layers	روی لایه ها
@@ -3283,7 +3283,7 @@ cameraRaw	OK	تأیید
 	Onion Skin	پوست پیاز
 	Only 8 bits can be read so far	تاکنون فقط 8 بیت قابل خواندن است
 	Only presets of the brush tools convert to brush presets.	فقط پیش‌تنظیم‌های ابزارهای قلم‌مو به پیش‌تنظیم قلم‌مو تبدیل می‌شوند.
-	Only Square Pixels is left.	فقط پیکسل مربع باقی مانده است.
+	Only Square Pixels is left.	فقط نسبت «پیکسل‌های مربعی» باقی مانده است.
 	Opacity Jitter	نوسان تصادفی ماتی
 	Opacity Mask	ماسک کدری
 	Opacity must be between 0% and 100%.	ماتی باید بین 0% و 100% باشد.
@@ -3302,7 +3302,7 @@ cameraRaw	Open	باز کردن
 	Open as Smart Object…	باز کردن به عنوان شی هوشمند…
 	Open As…	باز کردن به عنوان…
 	Open cancelled	باز کردن لغو شد
-	Open color-less EXR as ACEScg	EXR بدون رنگ را به صورت ACEScg باز کنید
+	Open color-less EXR as ACEScg	باز کردن EXR فاقد اطلاعات فضای رنگ به‌صورت ACEScg
 	Open Copy	کپی را باز کنید
 	Open documents as tabs	اسناد را به عنوان برگه باز کنید
 	Open Document…	باز کردن سند…
@@ -3313,9 +3313,9 @@ cameraRaw	Open	باز کردن
 	Open Folder	پوشه را باز کنید
 	Open Image	تصویر را باز کنید
 	Open Other Groups	گروه های دیگر را باز کنید
-	Open Panel in Own Window	پنل را در پنجره شخصی باز کنید
+	Open Panel in Own Window	پنل را در پنجرهٔ جداگانه باز کنید
 	Open paths use centered strokes	مسیرهای باز از دورخطِ وسط‌چین استفاده می‌کنند
-	Open Recent is unavailable on the web	Open Recent در وب در دسترس نیست
+	Open Recent is unavailable on the web	باز کردن موارد اخیر در نسخهٔ وب در دسترس نیست
 	open source	منبع باز
 	Open the history copy in the editor.	کپی تاریخچه را در ویرایشگر باز کنید.
 	Open the release page to choose an installer for your system.	صفحه انتشار را باز کنید تا یک نصب کننده برای سیستم خود انتخاب کنید.
@@ -3357,9 +3357,9 @@ smartSvg	Other application	برنامهٔ دیگر
 	Out	بیرون
 	Out Black	سیاهی خروجی
 	Out From Center	خارج از مرکز
-	Out Of Gamut	خارج از محدوده
-	Out of gamut for printing: click for the nearest printable color	خارج از محدوده برای چاپ: برای نزدیکترین رنگ قابل چاپ کلیک کنید
-	Out of gamut for printing: click for the nearest printable colour	خارج از محدوده برای چاپ: برای نزدیکترین رنگ قابل چاپ کلیک کنید
+	Out Of Gamut	خارج از گسترهٔ رنگ
+	Out of gamut for printing: click for the nearest printable color	خارج از گسترهٔ رنگ قابل چاپ؛ برای انتخاب نزدیک‌ترین رنگ قابل چاپ کلیک کنید
+	Out of gamut for printing: click for the nearest printable colour	خارج از گسترهٔ رنگ قابل چاپ؛ برای انتخاب نزدیک‌ترین رنگ قابل چاپ کلیک کنید
 	Out of memory	حافظه کافی نیست
 	Out White	سفیدی خروجی
 	Outer Bevel	پخ بیرونی
@@ -3408,13 +3408,13 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Painting tools show their tool icon as the pointer.	ابزارهای نقاشی نماد ابزار خود را به عنوان نشانگر نشان می دهند.
 	Paints a copy of the image from a source point you pick.	یک کپی از تصویر را از نقطه منبعی که شما انتخاب کرده اید رنگ می کند.
 	Paints a new color over the colors under the brush.	رنگ جدیدی را روی رنگ های زیر قلم مو رنگ می کند.
-	Paints a selection on or off with a brush.	انتخابی را با قلم مو روشن یا خاموش می کند.
+	Paints a selection on or off with a brush.	با قلم‌مو، ناحیه‌ای را به انتخاب اضافه می‌کند یا از آن می‌کاهد.
 	Paints an adjustment onto part of the image.	یک تنظیم را روی بخشی از تصویر نقاشی می کند.
 	Paints an earlier state back in with stylized strokes.	وضعیتی از تاریخچه را با ردهای قلم‌موی سبک‌پردازی‌شده دوباره نقاشی می‌کند.
 	Paints an earlier state of the image back in.	حالت قبلی تصویر را دوباره رنگ می کند.
 	Paints from the document's opening state	بر اساس وضعیت سند هنگام باز شدن نقاشی می‌کند
 	Paints from the History panel's source state	بر اساس وضعیت منبع در پنل تاریخچه نقاشی می‌کند
-	Paints hard-edged strokes with no smoothing.	خطوط لبه سخت را بدون صاف کردن رنگ می کند.
+	Paints hard-edged strokes with no smoothing.	ردهایی با لبهٔ سخت و بدون هموارسازی رسم می‌کند.
 	Paints out spots and blemishes from the area around them.	لکه‌ها و عیب‌ها را با استفاده از ناحیهٔ اطرافشان ترمیم می‌کند.
 	Paints over an object to remove it and fill in what was behind.	روی یک شی نقاشی می‌کشد تا آن را از بین ببرد و آنچه را که پشت آن بود پر کند.
 	Paints strokes in the foreground color with the current brush.	با قلم موی فعلی، خطوط را به رنگ پیش‌زمینه رنگ می‌کند.
@@ -3435,7 +3435,7 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Paragraph Styles Panel	پانل سبک پاراگراف
 	Paragraph Text Size	اندازه متن پاراگراف
 	Parallel	موازی
-	Pass Through	عبور از
+	Pass Through	عبور مستقیم
 	Paste Complete Stroke	چسباندن دورخط کامل
 	Paste Fill	چسباندن پُرکننده
 	Paste in Place	چسباندن در جای خود
@@ -3448,8 +3448,8 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Pastel	پاستلی
 	Pasting from other apps is unavailable	جای‌گذاری از برنامه‌های دیگر در دسترس نیست
 	Patch	پچ
-	Patch destination from source	وصله مقصد از منبع
-	Patch source from destination	منبع پچ از مقصد
+	Patch destination from source	ترمیم مقصد با استفاده از منبع
+	Patch source from destination	ترمیم منبع با استفاده از مقصد
 	Patch Tool	ابزار وصله
 	Patch tool	ابزار پچ
 	Patch:	پچ:
@@ -3467,7 +3467,7 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Paths to Illustrator…	خروجی‌گیری مسیرها به Illustrator…
 	Pattern Angle	زاویه الگو
 	Pattern Dither	دیتر الگو
-	Pattern Fill…	پر کردن الگو…
+	Pattern Fill…	پرکردن با الگو…
 	Pattern Name	نام الگو
 	Pattern Overlay	پوشش الگو
 	Pattern Overlay…	پوشش الگو…
@@ -3505,7 +3505,7 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Performance…	عملکرد…
 	Permission denied	اجازه رد شد
 	Persian	فارسی
-	Perspective Crop	پرسپکتیو کراپ
+	Perspective Crop	برش پرسپکتیو
 	Perspective Crop Tool	ابزار برش پرسپکتیو
 	Perspective Crop tool	ابزار برش پرسپکتیو
 	Perspective Warp	تغییرشکل پرسپکتیو
@@ -3520,7 +3520,7 @@ cameraRaw	Paint Overlay	پوشش رنگ
 	Photo Filter…	فیلتر عکس…
 	PhotoCraft	PhotoCraft
 smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
-	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft نمی تواند در این جلسه به کلیپ بورد سیستم دسترسی پیدا کند. در Wayland، یک جعبه ایمنی Flatpak پروتکلی را پنهان می کند که تصاویر سایر برنامه ها از طریق آن خوانده می شوند.
+	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft در این جلسه به کلیپ‌بورد سیستم دسترسی ندارد. در Wayland، محیط ایزولهٔ Flatpak پروتکلی را که تصاویر برنامه‌های دیگر از طریق آن خوانده می‌شوند، پنهان می‌کند.
 	PhotoCraft cannot search for WIA devices yet.	PhotoCraft هنوز نمی تواند دستگاه های WIA را جستجو کند.
 	PhotoCraft closed unexpectedly	PhotoCraft به طور غیرمنتظره ای بسته شد
 	PhotoCraft could not confirm that the running window received the files. Check its tabs before opening them again.	PhotoCraft نمی تواند تأیید کند که پنجره در حال اجرا فایل ها را دریافت کرده است. قبل از باز کردن مجدد برگه های آن را بررسی کنید.
@@ -3531,7 +3531,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	PhotoCraft مجموعهٔ میان‌بر {set} را از ویرایشگر تصویر دیگری در این رایانه پیدا کرد: {n} میان‌بر آن با میان‌برهای PhotoCraft متفاوت است. وارد شود؟
 	PhotoCraft is up to date.	PhotoCraft به روز است.
 	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.	PhotoCraft از ترکیب‌کننده تصویر CPU استفاده می‌کند. ممکن است پنجره همچنان از آداپتور گرافیکی شما استفاده کند.
-	PhotoCraft keeps retrying; until a save succeeds, preference changes are lost when it closes.	PhotoCraft به تلاش مجدد ادامه می دهد. تا زمانی که یک ذخیره موفقیت آمیز باشد، با بسته شدن آن، تغییرات اولویت از بین می رود.
+	PhotoCraft keeps retrying; until a save succeeds, preference changes are lost when it closes.	PhotoCraft به تلاش مجدد ادامه می‌دهد؛ تا ذخیره با موفقیت انجام نشود، تغییرات تنظیمات با بسته شدن برنامه از دست می‌روند.
 	PhotoCraft Manages Colors	PhotoCraft رنگ ها را مدیریت می کند
 	PhotoCraft Nightly	PhotoCraft Nightly
 	PhotoCraft Nightly could not record session health in its private profile. You can still edit, but abnormal-exit detection is unavailable.	PhotoCraft Nightly نتوانست سلامت جلسه را در نمایه خصوصی خود ثبت کند. همچنان می‌توانید ویرایش کنید، اما تشخیص خروج غیرعادی در دسترس نیست.
@@ -3561,7 +3561,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Picture Frame can't draw on this layer because the layer is locked.	قاب عکس نمی تواند روی این لایه ترسیم کند زیرا لایه قفل است.
 	Picture Frame…	قاب عکس…
 	Picture Package…	پکیج عکس…
-	Pillow Emboss	نقش برجسته بالش
+	Pillow Emboss	برجسته‌سازی بالشتی
 	Pin bar position	ثابت کردن موقعیت نوار
 	Pin Depth:	عمق پین:
 	Pin menu	منوی پین
@@ -3572,7 +3572,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Pixel Art	پیکسل آرت
 	Pixel Art Preview	پیش نمایش Pixel Art
 	Pixel Aspect Ratio	نسبت ابعاد پیکسل
-	Pixel Aspect Ratio Correction	تصحیح نسبت تصویر پیکسل
+	Pixel Aspect Ratio Correction	اصلاح نسبت ابعاد پیکسل
 	Pixel Grid	شبکه پیکسل
 	Pixel Layer	لایه پیکسل
 	Pixel Length:	طول پیکسل:
@@ -3592,7 +3592,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Place Scale Marker	قرار دادن نشانگر مقیاس
 	Place Scale Marker…	قرار دادن نشانگر مقیاس…
 	Places points whose color values the Info panel shows.	نقاطی را قرار می دهد که مقادیر رنگ آنها را پانل اطلاعات نشان می دهد.
-	Placing is not available for Indexed Color documents.	قرار دادن برای اسناد رنگی نمایه شده در دسترس نیست.
+	Placing is not available for Indexed Color documents.	قرار دادن فایل در سندهای رنگ شاخص‌دار در دسترس نیست.
 	Plane	صفحه
 	Planes	صفحه‌ها
 	Plaster	گچ
@@ -3640,7 +3640,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Posterize…	پوستر کردن…
 	PostScript (72 points/inch)	PostScript (72 پوینت/اینچ)
 	Precise	دقیق
-	Precision conversion	تبدیل دقیق
+	Precision conversion	تبدیل دقت عددی
 	Preferences can't be saved	تنظیمات برگزیده را نمی توان ذخیره کرد
 	Preferences saved	تنظیمات برگزیده ذخیره شد
 	Preferences were reset: {error}	تنظیمات برگزیده بازنشانی شد: {error}
@@ -3664,7 +3664,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Pressure for Opacity	فشار برای ماتی
 	Pressure for Size	فشار برای اندازه
 	Prevent Auto-Nesting	جلوگیری از تودرتوی خودکار
-	Prevent auto-nesting in and out of Artboards and Frames	از تودرتوی خودکار در داخل و خارج از صفحهٔ طراحی و Frames جلوگیری کنید
+	Prevent auto-nesting in and out of Artboards and Frames	جلوگیری از جابه‌جایی خودکار لایه‌ها به داخل یا بیرون صفحه‌های طراحی و قاب‌ها
 	Preview (Alt+P)	پیش نمایش (Alt+P)
 	Preview Image	پیش نمایش تصویر
 	Preview off	پیش نمایش خاموش است
@@ -3676,8 +3676,8 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Previous Document	سند قبلی
 	Previous frame	فریم قبلی
 	Previous note	یادداشت قبلی
-	Previous Pasteboard Color	رنگ مقوای قبلی
-	previous reading kept; the last re-read failed: {reason}	خواندن قبلی حفظ شد. آخرین بازخوانی ناموفق بود: {reason}
+	Previous Pasteboard Color	رنگ قبلی پیرامون بوم
+	previous reading kept; the last re-read failed: {reason}	دادهٔ خوانده‌شدهٔ قبلی حفظ شد؛ آخرین بازخوانی ناموفق بود: {reason}
 	Prime105	Prime105
 	Prime35	Prime35
 	Print One Copy	چاپ یک نسخه
@@ -3690,7 +3690,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Printed to {path}	به {path} چاپ شده است
 	Printer Manages Colors	چاپگر رنگ ها را مدیریت می کند
 	Printer Profile	نمایه چاپگر
-	Printer Properties needs an open PhotoCraft window.	Printer Properties به یک پنجره باز PhotoCraft نیاز دارد.
+	Printer Properties needs an open PhotoCraft window.	برای باز کردن ویژگی‌های چاپگر، باید پنجرهٔ PhotoCraft باز باشد.
 	Printer Setup	راه اندازی چاپگر
 	Printing Marks	علائم چاپ
 	Pro	حرفه ای
@@ -3717,14 +3717,14 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Promote	ارتقا
 	Proof Colors	پیش‌نمایش رنگ خروجی
 	Proof Setup…	تنظیم پیش‌نمایش رنگ…
-	Properties: show the layer's settings in the Properties panel	Properties: تنظیمات لایه را در پنل Properties نشان می دهد
+	Properties: show the layer's settings in the Properties panel	ویژگی‌ها: نمایش تنظیمات لایه در پنل ویژگی‌ها
 	ProPhoto	ProPhoto
 	ProPhoto RGB	ProPhoto RGB
 	Prophoto-compat	Prophoto-compat
 	Proportional	متناسب
 	Proportional Lining	ارقام هم‌قد با عرض متناسب
 	Proportional Metrics	متریک‌های تناسبی
-	Proportional Metrics is always on	معیارهای متناسب همیشه روشن است
+	Proportional Metrics is always on	متریک‌های تناسبی همیشه فعال است
 	Proportional Oldstyle	اعداد قدیمی تناسبی
 	Protect Detail	محافظت از جزئیات
 	Protect Foreground Color	محافظت از رنگ پیش زمینه
@@ -3743,7 +3743,7 @@ smartSvg	PhotoCraft (internal editor)	PhotoCraft (ویرایشگر داخلی)
 	Pupil Size:	اندازه مردمک:
 	Puppet Warp	تاب‌دهی عروسکی
 	Puppet Warp is not active	وارپ عروسکی فعال نیست
-	Purge	پاک‌سازی موارد بلااستفاده
+	Purge	پاک‌سازی حافظه
 	Purity	خلوص
 cameraRaw	Purple	بنفش
 	Push Left	به چپ فشار دهید
@@ -3757,7 +3757,7 @@ cameraRaw	Purple	بنفش
 	Quick export location	محل خروجی‌گیری سریع
 	Quick Mask	ماسک سریع
 	Quick Mask Options	گزینه های ماسک سریع
-	Quick Mask requires channels, and Bitmap documents have none.	ماسک سریع به کانال نیاز دارد و اسناد Bitmap هیچ کانالی ندارند.
+	Quick Mask requires channels, and Bitmap documents have none.	ماسک سریع به کانال نیاز دارد و سندهای بیت‌مپ کانالی ندارند.
 	Quick Selection	انتخاب سریع
 	Quick Selection found nothing there	انتخاب سریع چیزی در آنجا پیدا نکرد
 	Quick Selection Tool	ابزار انتخاب سریع
@@ -3775,7 +3775,7 @@ cameraRaw	Radius	شعاع
 	Rake	راک
 	Ran script {name}	اسکریپت {name} را اجرا کرد
 	Random Fill	پر کردن تصادفی
-	Randomize Length	طول تصادفی کنید
+	Randomize Length	تصادفی کردن طول
 	Randomize Shapes	تصادفی کردن اشکال
 	Range of colors to fill	طیف رنگی برای پر کردن
 	Rasterize Fill Content	رستری کردن محتوای پُرکننده
@@ -3823,7 +3823,7 @@ cameraRaw	RAW Develop isn't open	پردازش RAW باز نیست
 	Reconstruct	بازسازی کنید
 	Reconstruct All	بازسازی همه
 	Record Measurements	ثبت اندازه گیری ها
-	Record ● a sequence of edits, then play ▶ it on any document.	● دنباله ای از ویرایش ها را ضبط کنید، سپس ▶ آن را روی هر سندی پخش کنید.
+	Record ● a sequence of edits, then play ▶ it on any document.	● دنباله‌ای از ویرایش‌ها را ضبط کنید، سپس آن را با ▶ روی هر سندی اجرا کنید.
 	Recover on launch	بازیابی در هنگام راه اندازی
 	Recovered {name}	{name} بازیابی شد
 	Recovery	بازیابی
@@ -3838,8 +3838,8 @@ layerLabel	Red	قرمز
 	Red Cyan	فیروزه ای قرمز
 	Red Eye	چشم قرمز
 	red eye removal tool	ابزار رفع قرمزی چشم
-	Red Eye Tool	ابزار قرمزی چشم
-	Red Eye tool	ابزار قرمزی چشم
+	Red Eye Tool	ابزار رفع قرمزی چشم
+	Red Eye tool	ابزار رفع قرمزی چشم
 	Red Filter	فیلتر قرمز
 	Red Primary	رنگ اصلی قرمز
 	Redefine style by current selection	بازتعریف سبک با انتخاب فعلی
@@ -3853,7 +3853,7 @@ layerLabel	Red	قرمز
 	Refine Edge Brush Tool	ابزار قلم‌موی پالایش لبه
 	Refine Edge…	پالایش لبه…
 	Refine Hair	اصلاح مو
-	Refine Hair needs hair detection, which isn't available yet	Refine Hair به تشخیص مو نیاز دارد که هنوز در دسترس نیست
+	Refine Hair needs hair detection, which isn't available yet	اصلاح مو به تشخیص مو نیاز دارد که هنوز در دسترس نیست
 	Refine Mode	حالت پالایش
 	Refine Strokes	پالایش ردهای قلم‌مو
 	Reflect	قرینه‌سازی
@@ -3895,7 +3895,7 @@ fontWeight	Regular	معمولی
 	Remove Tool Presets After Conversion	پس از تبدیل، تنظیمات پیش‌تنظیم ابزار را حذف کنید
 	Remove Variable	حذف متغیر
 	Remove variable	حذف متغیر
-	Remove Warp Split	Warp Split را حذف کنید
+	Remove Warp Split	حذف خط تقسیم شبکهٔ تغییرشکل
 	Remove White Matte	حذف حاشیهٔ سفید
 	Remove {name} from Recent	حذف {name} از موارد اخیر
 	Removes an anchor point from a path.	یک نقطه لنگر را از یک مسیر حذف می کند.
@@ -3922,24 +3922,24 @@ fontWeight	Regular	معمولی
 	Rendering mode	حالت رندر
 	Rendering…	در حال رندر…
 	Reorder Layer	مرتب سازی مجدد لایه
-	Repairs an area with pixels from a source point you pick.	یک منطقه را با پیکسل ها از نقطه منبعی که انتخاب می کنید، تعمیر می کند.
+	Repairs an area with pixels from a source point you pick.	ناحیه را با استفاده از پیکسل‌های نقطهٔ منبع انتخابی شما ترمیم می‌کند.
 	Replace Adjustment	تنظیم را جایگزین کنید
 	Replace All Missing Fonts	همه فونت های از دست رفته را جایگزین کنید
 	Replace all missing fonts with the default font	تمام فونت های از دست رفته را با فونت پیش فرض جایگزین کنید
 	Replace Color	جایگزینی رنگ
 	Replace Color…	جایگزین رنگ…
-	Replace Contents	مطالب را جایگزین کنید
-	Replace Contents…	جایگزینی مطالب…
+	Replace Contents	جایگزینی محتویات
+	Replace Contents…	جایگزینی محتویات…
 	Replace Contours…	جایگزینی کانتورها…
 	Replace current pixel aspect ratios with the default values?	نسبت ابعاد پیکسل فعلی را با مقادیر پیش فرض جایگزین کنید؟
-	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	Replace ابتدا همه چیز را در "{group}" حذف می کند، از جمله از پیش تنظیماتی که ویرایش کرده یا به آنجا منتقل کرده اید. این قابل واگرد نیست.
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	گزینهٔ جایگزینی، ابتدا همهٔ محتویات گروه «{group}» را حذف می‌کند، از جمله پیش‌تنظیم‌هایی که ویرایش کرده‌اید یا به آنجا منتقل کرده‌اید. این کار قابل واگرد نیست.
 	Replace Existing Data Sets	مجموعه داده های موجود را جایگزین کنید
 	Replace Footage	جایگزینی رسانه
 	Replace Footage…	تعویض فیلم…
 	Replace Image…	جای‌گزینی تصویر…
 	Replace it with this document, or cancel and use File › Save As to keep both.	آن را با این سند جایگزین کنید، یا لغو کنید و از File › Save As برای حفظ هر دو استفاده کنید.
 	Replace Layer Mask?	ماسک لایه جایگزین شود؟
-	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.	Replace آنها را با فونت پیش فرض تنظیم می کند تا بتوانید هم اکنون ویرایش کنید. مدیریت فونت های از دست رفته کل سند را مدیریت می کند.
+	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.	گزینهٔ جایگزینی، متن‌ها را با فونت پیش‌فرض تنظیم می‌کند تا بتوانید همین حالا ویرایش کنید. گزینهٔ مدیریت، فونت‌های ناموجود کل سند را مدیریت می‌کند.
 	Replace Swatches…	تعویض نمونه…
 	Replace the current tool presets with the default tool presets?	از پیش تنظیم ابزار فعلی با پیش تنظیمات ابزار پیش فرض جایگزین شود؟
 	Replace the current tool presets with the {set} set?	از پیش تنظیم ابزار فعلی با مجموعه {set} جایگزین شود؟
@@ -3977,7 +3977,7 @@ fontWeight	Regular	معمولی
 	Reset Tool	بازنشانی ابزار
 	Reset Tool Presets…	بازنشانی تنظیمات پیش‌تنظیم ابزار…
 	Reset Transform	بازنشانی تبدیل
-	Reset View	بازنشانی نمای
+	Reset View	بازنشانی نما
 	Reset Workspace	بازنشانی فضای کاری
 	Reset {}	بازنشانی {}
 	Resize image during place	تغییر اندازهٔ تصویر هنگام قرار دادن
@@ -3985,8 +3985,8 @@ fontWeight	Regular	معمولی
 	Resize Windows to Fit	تغییر اندازهٔ پنجره‌ها برای جا دادن
 	Resolution Unit	واحد رزولوشن
 	Resolution: {dpi} pixels/inch	رزولوشن: {dpi} پیکسل/اینچ
-	Resolve Missing Fonts	رفع فونت های گمشده
-	Resolve Missing Fonts…	حل فونت های از دست رفته…
+	Resolve Missing Fonts	رفع مشکل فونت‌های ناموجود
+	Resolve Missing Fonts…	رفع مشکل فونت‌های ناموجود…
 	Resource unavailable	منبع در دسترس نیست
 	Response curve	منحنی پاسخ
 	Restart	راه‌اندازی مجدد
@@ -4021,9 +4021,9 @@ fontWeight	Regular	معمولی
 	Rgb	Rgb
 	RGB Sliders	لغزنده های RGB
 	RGB Spectrum	طیف RGB
-	Rich Tooltips	راهنماهای تصویری
-	Rich Tooltips is back to its own setting.	راهنماهای تصویری به تنظیمات خودش بازگشته است.
-	Rich Tooltips is off while quiet mode is on.	وقتی حالت بی صدا روشن است، راهنماهای تصویری خاموش است.
+	Rich Tooltips	راهنماهای تکمیلی ابزار
+	Rich Tooltips is back to its own setting.	راهنماهای تکمیلی ابزار به تنظیم ذخیره‌شدهٔ خود بازگشته است.
+	Rich Tooltips is off while quiet mode is on.	تا زمانی که حالت بی‌صدا فعال است، راهنماهای تکمیلی ابزار غیرفعال است.
 	Ridges	برآمدگی ها
 	Right align text	راست‌چین کردن متن
 	Right click with painting tools	با ابزار نقاشی کلیک راست کنید
@@ -4058,14 +4058,14 @@ fontWeight	Regular	معمولی
 	Rotate View Right	نما را به راست بچرخانید
 	Rotate View Tool	ابزار چرخش نما
 	Rotate View tool	ابزار چرخش نما
-	Rotate view with trackpad	چرخش نمای با ترک پد
+	Rotate view with trackpad	چرخاندن نما با ترک‌پد
 	Rotation Adaptation	سازگاری چرخشی
 	Rough Pastels	پاستل زبر
 	Roughness	زبری
 cameraRaw	Roughness	زبری
 	Round	گرد
 	Round Corners…	گردکردن گوشه‌ها…
-	Rounded Rectangle Tool	ابزار مستطیل گرد
+	Rounded Rectangle Tool	ابزار مستطیل گوشه‌گرد
 	Rounded Steps	پله های گرد
 cameraRaw	Roundness	گرد بودن
 	Roundness Jitter	نوسان تصادفی گردی
@@ -4078,7 +4078,7 @@ cameraRaw	Roundness	گرد بودن
 	Run	اجرا
 	Run Action	اکشن را اجرا کنید
 	Same as Source	همان منبع
-	Same folder	همون پوشه
+	Same folder	همان پوشه
 	Sample	نمونه
 	Sample a pixel anywhere on the screen	یک پیکسل را در هر نقطه از صفحه نمونه بگیرید
 	Sample All Layers	نمونه‌برداری از همهٔ لایه‌ها
@@ -4114,8 +4114,8 @@ cameraRaw	Saturation	اشباع
 	Save Actions…	ذخیرهٔ کنش‌ها…
 	Save All	ذخیرهٔ همه
 	Save all changes to the current set of menus	تمام تغییرات را در مجموعه فعلی منوها ذخیره کنید
-	Save All is already saving the open documents	Save All قبلاً اسناد باز را ذخیره می کند
-	Save All is not recorded	ذخیره همه ضبط نشده است
+	Save All is already saving the open documents	فرمان «ذخیرهٔ همه» هم‌اکنون در حال ذخیرهٔ سندهای باز است
+	Save All is not recorded	فرمان «ذخیرهٔ همه» در کنش ضبط نمی‌شود
 	Save and Close	ذخیره و بستن
 	Save as JPEG	ذخیره به عنوان JPEG
 	Save As Preset	ذخیره به عنوان پیش‌تنظیم
@@ -4157,7 +4157,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	ذخیرهٔ این تن
 	Save these shortcuts as a .kys file	این میانبرها را به عنوان فایل .kys ذخیره کنید
 	Save these shortcuts as a new set	این میانبرها را به عنوان یک مجموعه جدید ذخیره کنید
 	Save this document to apply your changes to the smart object in "{name}".	این سند را ذخیره کنید تا تغییرات خود را در شی هوشمند در "{name}" اعمال کنید.
-smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	در فایل SVG باز شده ذخیره کنید. هر تغییر ذخیره شده به یک مرحله لغو در PhotoCraft تبدیل می شود.
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	در فایل SVG بازشده ذخیره کنید. هر تغییر ذخیره‌شده در PhotoCraft یک مرحلهٔ واگرد ایجاد می‌کند.
 	Save Tool Presets…	ذخیره تنظیمات پیش‌تنظیم ابزار…
 	Save Transparency	ذخیره شفافیت
 	Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains active for this session.	کار خود را ذخیره کنید و PhotoCraft را مجددا راه اندازی کنید تا شتاب GPU را دوباره امتحان کنید. رندر CPU برای این جلسه فعال باقی می ماند.
@@ -4169,7 +4169,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Saved RGB profile unavailable	نمایه ذخیره شده RGB در دسترس نیست
 	Saved the Smart Object contents	محتوای شیء هوشمند ذخیره شد
 	Saved Tool Preset Set	مجموعهٔ پیش‌تنظیم ابزار ذخیره‌شده
-	Saved tool presets to {file}	ابزار پیش‌تنظیم در {file} ذخیره شد
+	Saved tool presets to {file}	پیش‌تنظیم‌های ابزار در {file} ذخیره شدند
 	Saved with notes	با یادداشت ذخیره شده است
 	Saved {name}	{name} ذخیره شد
 @plural	Saved {n} action to {file}|Saved {n} actions to {file}	{n} کنش در {file} ذخیره شد|{n} کنش در {file} ذخیره شد
@@ -4190,7 +4190,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Scale Horizontally	مقیاس افقی
 	Scale Layer Effects	مقیاس‌بندی جلوه‌های لایه
 	Scale or rotate the moved area, then press {key}	ناحیه منتقل شده را مقیاس کنید یا بچرخانید، سپس {key} را فشار دهید
-	Scale progression	مقیاس پیشرفت
+	Scale progression	تغییر تدریجی مقیاس
 	Scale to Fit Media	مقیاس‌بندی متناسب با اندازهٔ کاغذ
 	Scale Units	واحدهای مقیاس
 	Scale Vertically	مقیاس عمودی
@@ -4217,7 +4217,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Scrubby slider acceleration	شتاب اسلایدر اسکرابی
 	Scrubby Zoom	بزرگ‌نمایی با کشیدن
 	Seafoam	کف دریا
-	Seamless Tones and Colors	تن ها و رنگ های بدون درز
+	Seamless Tones and Colors	یکدست‌سازی تون‌ها و رنگ‌ها
 	Search All Layers	جستجوی همه لایه ها
 	Search All Layers is not available while editing type	جستجو در همهٔ لایه‌ها هنگام ویرایش متن در دسترس نیست
 	Search Brushes	جستجوی قلم‌موها
@@ -4261,7 +4261,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Select File…	انتخاب فایل…
 	Select folder	پوشه را انتخاب کنید
 	Select Folder…	انتخاب پوشه…
-	Select Inverse	معکوس را انتخاب کنید
+	Select Inverse	معکوس کردن ناحیهٔ انتخاب
 	Select Layer	لایه را انتخاب کنید
 	Select Layer Above	انتخاب لایهٔ بالایی
 	Select Layer Below	لایه زیر را انتخاب کنید
@@ -4296,7 +4296,7 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Selects a freehand shape you draw.	شکلی را که می کشید با دست آزاد انتخاب می کند.
 	Selects a rectangle; hold Shift for a square.	یک مستطیل را انتخاب می کند؛ Shift را برای مربع نگه دارید.
 	Selects a shape made of straight edges, one click per corner.	شکلی را انتخاب می کند که از لبه های مستقیم، یک کلیک در هر گوشه ساخته شده است.
-	Selects along the edges the pointer follows.	در امتداد لبه هایی که اشاره گر دنبال می شود انتخاب می کند.
+	Selects along the edges the pointer follows.	در امتداد لبه‌هایی که نشانگر دنبال می‌کند، انتخاب می‌کند.
 	Selects an ellipse; hold Shift for a circle.	بیضی را انتخاب می کند. Shift را برای دایره نگه دارید.
 	Selects one column of pixels down the image.	یک ستون پیکسل را در امتداد ارتفاع تصویر انتخاب می‌کند.
 	Selects one row of pixels across the image.	یک ردیف از پیکسل ها را در سراسر تصویر انتخاب می کند.
@@ -4308,7 +4308,7 @@ fontWeight	SemiBold	نیمه‌ضخیم
 	Send the selected pin backward	پین انتخاب شده را به عقب ارسال کنید
 	Sent to the printer ({spooler})	ارسال به چاپگر ({spooler})
 	Separations	تفکیک رنگ‌ها
-	Sepia	قهوه‌ای محو
+	Sepia	قهوه‌ای سپیا
 	Serbian	صربی
 	Serif	سریف
 	Sessions only	فقط جلسات
@@ -4333,7 +4333,7 @@ fontWeight	SemiBold	نیمه‌ضخیم
 	Set 7	مجموعه 7
 	Set 8	مجموعه 8
 	Set 9	مجموعه 9
-	Set additional Crop options	گزینه های Crop اضافی را تنظیم کنید
+	Set additional Crop options	تنظیم گزینه‌های بیشتر برش
 	Set additional options	گزینه های اضافی را تنظیم کنید
 	Set additional pen and path options	گزینه های قلم و مسیر اضافی را تنظیم کنید
 	Set additional smoothing options	گزینه های هموارسازی اضافی را تنظیم کنید
@@ -4369,7 +4369,7 @@ fontWeight	SemiBold	نیمه‌ضخیم
 	Set selection preview overlay opacity.	کدورت همپوشانی پیش نمایش انتخاب را تنظیم کنید.
 	Set shape fill type	نوع پر شدن شکل را تنظیم کنید
 	Set shape stroke type	تنظیم نوع دورخط شکل
-	Set source for fill area	منبع را برای منطقه پر تنظیم کنید
+	Set source for fill area	تعیین منبع برای پرکردن ناحیه
 	Set Start Timecode…	تنظیم کد زمان شروع…
 	Set text color	تنظیم رنگ متن
 	Set the aspect ratio for the crop box	نسبت تصویر را برای جعبه برش تنظیم کنید
@@ -4377,7 +4377,7 @@ fontWeight	SemiBold	نیمه‌ضخیم
 	Set the brush size	اندازه قلم‌مو را تنظیم کنید
 	Set the non-printing, on-screen display for paths	تنظیم نمایش مسیرها روی صفحه؛ این نمایش چاپ نمی‌شود
 	Set the overlay options for the Crop Tool	گزینه های پوشش را برای ابزار برش تنظیم کنید
-	Set the overlay options for the Crop tool	گزینه های پوشش را برای ابزار Crop تنظیم کنید
+	Set the overlay options for the Crop tool	تنظیم گزینه‌های پوشش برای ابزار برش
 	Set the text color	رنگ متن را تنظیم کنید
 	Set the tone sliders from the image	لغزنده های تن را از تصویر تنظیم کنید
 	Set vertical skew	چولگی عمودی را تنظیم کنید
@@ -4386,7 +4386,7 @@ fontWeight	SemiBold	نیمه‌ضخیم
 	Set your notification preferences.	تنظیمات برگزیده اعلان خود را تنظیم کنید.
 	Sets the source for the history brush	منبع قلم‌موی تاریخچه را تعیین می‌کند
 	Settings from {name}	تنظیمات از {name}
-	Settings from {name}; {count} not supported: {names}	تنظیمات از {name}؛ {count} پشتیبانی نمی شود: {names}
+	Settings from {name}; {count} not supported: {names}	تنظیمات از {name}؛ {count} مورد پشتیبانی نمی‌شود: {names}
 	Sgray	Sgray
 	Shadow Amount	مقدار سایه
 	Shadow Clipping Warning (U)	هشدار از دست رفتن جزئیات سایه (U)
@@ -4440,7 +4440,7 @@ cameraRaw	Sharpening	واضح‌سازی
 	Shift and Option change the move options.	Shift و Option گزینه های حرکت را تغییر می دهند.
 	Shift constrains it to 45 degree steps.	Shift آن را به گام های 45 درجه محدود می کند.
 	Shift Edge	جابجایی لبه
-	Shine	بدرخشید
+	Shine	درخشش
 	shortcut	میانبر
 	Shortcut removed.	میانبر حذف شد.
 	Shortcuts For:	میانبر برای:
@@ -4451,13 +4451,13 @@ cameraRaw	Sharpening	واضح‌سازی
 	Show All Tool Presets	نمایش تمام تنظیمات پیش‌تنظیم ابزار
 	Show Altered Video	نمایش ویدیوی تغییر یافته
 	Show Backdrop	نمایش پس زمینه
-	Show bounding box when dragging layer	هنگام کشیدن لایه، کادر محدود نشان داده شود
+	Show bounding box when dragging layer	نمایش کادر محیطی هنگام کشیدن لایه
 	Show Brush Leash While Smoothing	نمایش افسار قلم‌مو هنگام صاف کردن
 	Show canvas dots	نمایش نقاط بوم
 	Show Channels in Color	نمایش کانال ها به صورت رنگی
 	Show channels in color	نمایش کانال ها به صورت رنگی
 	Show Contextual Task Bar	نمایش نوار وظیفهٔ بافتاری
-	Show count group	نمایش گروه تعداد
+	Show count group	نمایش گروه شمارش
 	Show Cropped Area	نمایش منطقه برش خورده
 	Show Crosshair in Brush Tip	نمایش نشانگر بعلاوه در نوک قلم‌مو
 	Show crosshair in brush tip	نمایش نشانگر نشانه‌روی در نوک قلم‌مو
@@ -4475,7 +4475,7 @@ cameraRaw	Sharpening	واضح‌سازی
 	Show guides	نمایش راهنماها
 	Show Guides  (⌘;)	نمایش راهنماها (⌘;)
 	Show highlight on rollover	برجسته کردن هنگام قرار گرفتن نشانگر روی مورد
-	Show home recent files	نمایش فایل های اخیر خانه
+	Show home recent files	نمایش فایل‌های اخیر در صفحهٔ اصلی
 	Show hover bounds from Layers	نمایش محدوده هنگام قرار گرفتن نشانگر روی لایه‌ها
 	Show in Explorer	نمایش در Explorer
 	Show Inactive Artboard Guides	نمایش راهنمای غیرفعال صفحهٔ طراحی
@@ -4485,7 +4485,7 @@ cameraRaw	Show Lab Color Readouts	نمایش مقادیر رنگ Lab
 	Show layer mask badges	نشان‌های ماسک لایه را نشان دهید
 	Show Layers	نمایش لایه ها
 	Show menu colors	نمایش رنگ های منو
-	Show New Snapshot Dialog by Default	نمایش گفتگوی جدید عکس فوری به صورت پیش فرض
+	Show New Snapshot Dialog by Default	نمایش پیش‌فرض پنجرهٔ عکس فوری جدید
 	Show Only Crosshair While Painting	نمایش فقط نشانگر نشانه‌روی هنگام نقاشی
 	Show only crosshair while painting	نمایش فقط نشانگر نشانه‌روی هنگام نقاشی
 	Show or hide the Notes panel	نمایش یا پنهان کردن پانل یادداشت ها
@@ -4495,15 +4495,15 @@ cameraRaw	Show Lab Color Readouts	نمایش مقادیر رنگ Lab
 	Show Overlay	نمایش همپوشانی
 	Show overlay	نمایش همپوشانی
 	Show previously dismissed warning dialogs again?	پنجره‌های هشداری که قبلاً رد شده‌اند دوباره نشان داده شوند؟
-	Show Red at 3 o'clock	نمایش قرمز در ساعت 3
-cameraRaw	Show Red at 3 o'clock	نمایش قرمز در ساعت 3
+	Show Red at 3 o'clock	نمایش قرمز در موقعیت ساعت 3
+cameraRaw	Show Red at 3 o'clock	نمایش قرمز در موقعیت ساعت 3
 	Show Sampling Area	نمایش منطقه نمونه برداری
 	Show Sampling Ring	نمایش حلقه نمونه برداری
 	Show Selected Region	نمایش منطقه انتخاب شده
 cameraRaw	Show Selected Region	نمایش منطقه انتخاب شده
 	Show Similar Fonts	نمایش قلم‌های مشابه
-	Show Skin Tone Indicator	نمایشگر رنگ پوست
-cameraRaw	Show Skin Tone Indicator	نمایشگر رنگ پوست
+	Show Skin Tone Indicator	نمایش نشانگر رنگ پوست
+cameraRaw	Show Skin Tone Indicator	نمایش نشانگر رنگ پوست
 	Show slice numbers	نمایش اعداد برش
 	Show Statistics	نمایش آمار
 	Show Styles	نمایش سبک‌ها
@@ -4511,7 +4511,7 @@ cameraRaw	Show Skin Tone Indicator	نمایشگر رنگ پوست
 	Show the layer's effects  ({key}-click: all layers)	نمایش جلوه های لایه ({key}-کلیک کنید: همه لایه ها)
 	Show the layer's effects  (⌥-click: all layers)	نمایش جلوه های لایه (⌥-کلیک کنید: همه لایه ها)
 	Show the layer's effects and Smart Filters  ({key}-click: all layers)	نمایش جلوه‌های لایه و فیلترهای هوشمند ({key}-کلیک کنید: همه لایه‌ها)
-	Show tooltips	نمایش نکات ابزار
+	Show tooltips	نمایش راهنمای ابزار
 	Show Transform Controls	نمایش کنترل های تبدیل
 	Show transformation values	نمایش مقادیر تبدیل
 	Show Variable Fonts	نمایش فونت های متغیر
@@ -4542,7 +4542,7 @@ cameraRaw	Size	اندازه
 	Skip	ردکردن
 	Skip All	رد شدن از همه
 	Skip symbol rotation	رد شدن از چرخش نماد
-	Skip transform when placing	هنگام قرار دادن از تبدیل رد شوید
+	Skip transform when placing	رد کردن مرحلهٔ تبدیل هنگام قرار دادن
 	Sky	آسمان
 	Slab Serif	سریف ضخیم
 	Slant	شیب
@@ -4550,12 +4550,12 @@ cameraRaw	Size	اندازه
 	Slice Select Tool	ابزار انتخاب برش
 	Slice Select tool	ابزار انتخاب برش
 	Slice tool	ابزار برش
-	Slices are locked (View › Lock Slices)	برش ها قفل هستند (مشاهده › برش های قفل)
+	Slices are locked (View › Lock Slices)	برش‌ها قفل هستند (نما › قفل برش‌ها)
 	Slices From Guides	برش هایی از راهنماها
 	Slovak	اسلواکی
 	Slovenian	اسلوونیایی
 	Small List	فهرست کوچک
-	Small Thumbnail	تصویر کوچک کوچک
+	Small Thumbnail	تصویر بندانگشتی کوچک
 	Small Thumbnails	تصاویر بندانگشتی کوچک
 	Smart Filter	فیلتر هوشمند
 	Smart Filters	فیلترهای هوشمند
@@ -4570,7 +4570,7 @@ cameraRaw	Size	اندازه
 	Smooth	هموار
 curves	Smooth	صاف
 	Smooth the curve values	مقادیر منحنی را صاف کنید
-	Smoothes edge transition	انتقال لبه را صاف می کند
+	Smoothes edge transition	گذار در لبه را هموار می‌کند
 	Smoothing	هموارسازی
 	Smooth…	هموارسازی…
 	SMPTE C	SMPTE C
@@ -4617,7 +4617,7 @@ curves	Smooth	صاف
 	Some file formats cannot be disabled	برخی از فرمت های فایل را نمی توان غیرفعال کرد
 	Some fonts in this document are missing. Replace each one with the default font or with a font this document already uses, or replace all of them with the default font. Changes apply to the whole document.	برخی از فونت ها در این سند وجود ندارد. هر کدام را با فونت پیش‌فرض یا با فونتی که این سند قبلاً استفاده می‌کند جایگزین کنید یا همه آنها را با فونت پیش‌فرض جایگزین کنید. تغییرات در کل سند اعمال می شود.
 	Some layers, pixels or masks could not be read. Do you want to continue opening it?	برخی از لایه‌ها، پیکسل‌ها یا ماسک‌ها قابل خواندن نیستند. آیا می خواهید به باز کردن آن ادامه دهید؟
-	Some notes are placed outside the canvas.	برخی از یادداشت ها در خارج از بوم قرار می گیرند.
+	Some notes are placed outside the canvas.	برخی یادداشت‌ها بیرون بوم قرار دارند.
 	Some of the text does not fit in its box and will be deleted if you convert to point text. Continue?	برخی از متن ها در کادر خود جای نمی گیرند و در صورت تبدیل به متن نقطه ای حذف می شوند. ادامه دهید؟
 	Some settings could not be saved; the raws stay open	برخی از تنظیمات را نمی توان ذخیره کرد. خام ها باز می مانند
 	Sort By Name	مرتب سازی بر اساس نام
@@ -4628,14 +4628,14 @@ curves	Smooth	صاف
 	Source Files	فایل های منبع
 	Source Folder	پوشه منبع
 	Source Images	تصاویر منبع
-	Source Invert	منبع معکوس
+	Source Invert	معکوس کردن منبع
 	Source item	مورد منبع
 	Source Layer	لایه منبع
 	Source Mode	حالت منبع
 	Source1 Channel	کانال منبع 1
-	Source1 Invert	منبع 1 معکوس
+	Source1 Invert	معکوس کردن منبع 1
 	Source2 Channel	کانال منبع 2
-	Source2 Invert	منبع 2 معکوس
+	Source2 Invert	معکوس کردن منبع 2
 	Source:	منبع:
 	Source: document closed	منبع: سند بسته شد
 	Source: not set ({key}-click with Clone Stamp)	منبع: تعیین نشده (با ابزار مهر همانندساز و نگه داشتن {key} کلیک کنید)
@@ -4656,7 +4656,7 @@ curves	Smooth	صاف
 	Spin Blur…	تاری چرخشی…
 	Spiral	مارپیچ
 	Split at Playhead	تقسیم در نشانگر پخش
-	Split Channels	تقسیم کانال ها
+	Split Channels	تفکیک کانال‌ها
 	Split Toning	اسپلیت تونینگ
 	Split Warp Crosswise	تقسیم شبکهٔ تغییرشکل به‌صورت متقاطع
 	Split Warp Horizontally	تقسیم افقی شبکهٔ تغییرشکل
@@ -4679,11 +4679,11 @@ curves	Smooth	صاف
 	Spread	گستره
 	Sprinkles	پاشیده‌ها
 	Square Pixels	پیکسل‌های مربعی
-	Square Pixels cannot be deleted.	پیکسل های مربع را نمی توان حذف کرد.
+	Square Pixels cannot be deleted.	نسبت «پیکسل‌های مربعی» قابل حذف نیست.
 	Square, 12 x 12	مربع، ۱۲×۱۲
 	Square, 5 x 5	مربع، 5×5
 	Squareness	مربع بودن
-	Squeeze	فشار دهید
+	Squeeze	فشردگی
 	Srgb	Srgb
 	sRGB	sRGB
 	Stack Mode	حالت پشته
@@ -4737,7 +4737,7 @@ smartSvg	Stop syncing this Smart Object	همگام سازی این شی هوشم
 	Stroke Catch-up	تکمیل رد قلم‌مو
 	Stroke color	رنگ دورخط
 	Stroke Detail	جزئیات رد قلم‌مو
-	Stroke Direction	جهت ضربه
+	Stroke Direction	جهت حرکت قلم‌مو
 	Stroke footprint	اثر نوک قلم‌مو
 	Stroke inside, centered on or outside the outline	دورخط در داخل، در مرکز یا خارج از طرح کلی
 	Stroke Path	دورخط‌کشی مسیر
@@ -4746,8 +4746,8 @@ smartSvg	Stop syncing this Smart Object	همگام سازی این شی هوشم
 	Stroke Pressure	فشار قلم‌مو
 	Stroke preview	پیش‌نمایش رد قلم‌مو
 	Stroke Size	اندازه دورخط
-	Stroke Subpaths…	مسیرهای فرعی دورخط…
-	Stroke Subpath…	مسیر فرعی دورخط…
+	Stroke Subpaths…	دورخط‌کشی مسیرهای فرعی…
+	Stroke Subpath…	دورخط‌کشی مسیر فرعی…
 	Stroke Width	پهنای دورخط
 	Stroke width	پهنای دورخط
 	Strokes	ضربه‌ها
@@ -4792,8 +4792,8 @@ smartSvg	Stop syncing this Smart Object	همگام سازی این شی هوشم
 	Summarize…	خلاصه‌سازی…
 	Summation	جمع
 	Supplemental Categories	دسته بندی های تکمیلی
-	Suppress Color Profile Warnings	سرکوب هشدارهای نمایه رنگ
-	Suppress File Open Options Dialogs	محاوره‌های گزینه‌های باز فایل را سرکوب کنید
+	Suppress Color Profile Warnings	عدم نمایش هشدارهای نمایهٔ رنگ
+	Suppress File Open Options Dialogs	عدم نمایش پنجره‌های گزینه‌های باز کردن فایل
 	Surface Blur	تاری سطح
 	Surface Blur Layer…	لایه تاری سطح…
 	Surface Blur…	تاری سطح…
@@ -4804,12 +4804,12 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	ویرای
 	Swatch color	رنگ سواچ
 	Swedish	سوئدی
 	Switch between free transform and warp modes	جابجایی بین حالت تبدیل آزاد و تاب
-	Switch Foreground and Background Colors	رنگ های پیش زمینه و پس زمینه را تغییر دهید
-	Switch Foreground and Background Colors (X)	تغییر رنگ های پیش زمینه و پس زمینه (X)
+	Switch Foreground and Background Colors	جابه‌جایی رنگ‌های پیش‌زمینه و پس‌زمینه
+	Switch Foreground and Background Colors (X)	جابه‌جایی رنگ‌های پیش‌زمینه و پس‌زمینه (X)
 	Switch theme	تغییر تم
 	Switched to CPU rendering	به رندر CPU تغییر وضعیت داد
 	Switches an anchor point between a corner and a curve.	یک نقطه لنگر را بین یک گوشه و یک منحنی تغییر می دهد.
-	Symmetry Fill	پر تقارن
+	Symmetry Fill	پرکردن متقارن
 	Symmetry Off	تقارن خاموش
 	Symmetry type	نوع تقارن
 	System alerts (always active)	هشدارهای سیستم (همیشه فعال)
@@ -4827,15 +4827,15 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	ویرای
 	Take the shortcut from the other command and select it	میانبر را از دستور دیگر بگیرید و آن را انتخاب کنید
 	Tamil	تامیلی
 	Targa Options	گزینه های تارگا
-	Target Channel 3	کانال 3 را هدف بگیرید
-	Target Channel 4	کانال 4 را هدف بگیرید
-	Target Channel 5	کانال 5 را هدف بگیرید
-	Target Channel 6	کانال 6 را هدف بگیرید
-	Target Channel 7	کانال 7 را هدف بگیرید
-	Target Channel 8	کانال 8 را هدف بگیرید
-	Target Channel 9	کانال 9 را هدف بگیرید
-	Target Composite Channel	کانال ترکیبی هدف
-	Target Layer Mask	ماسک لایه هدف
+	Target Channel 3	انتخاب کانال 3
+	Target Channel 4	انتخاب کانال 4
+	Target Channel 5	انتخاب کانال 5
+	Target Channel 6	انتخاب کانال 6
+	Target Channel 7	انتخاب کانال 7
+	Target Channel 8	انتخاب کانال 8
+	Target Channel 9	انتخاب کانال 9
+	Target Composite Channel	انتخاب کانال ترکیبی
+	Target Layer Mask	انتخاب ماسک لایه
 	Target Mode	حالت هدف
 	Target Path	مسیر هدف
 	Target X	هدف X
@@ -4843,7 +4843,7 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	ویرای
 	Taskspace Command	فرمان فضای وظیفه
 	Taskspaces	فضاهای کاری
 	Tate-chu-yoko	تاته‌چویوکو
-	Teal Orange	نارنجی سبز
+	Teal Orange	سبزآبی و نارنجی
 	Technique	تکنیک
 	Technology Previews	پیش نمایش های فناوری
 	Technology Previews…	پیش نمایش فناوری…
@@ -4880,17 +4880,17 @@ cameraRaw	Texture	بافت
 	The Actions library changed. Choose the command again.	کتابخانه کنش‌ها تغییر کرد. دوباره دستور را انتخاب کنید.
 	The active document changed while Check Spelling was open	در حالی که بررسی املا باز بود، سند فعال تغییر کرد
 	The active document changed. Return to the original document or reopen the dialog.	سند فعال تغییر کرد. به سند اصلی برگردید یا گفتگو را دوباره باز کنید.
-	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	لایه فعال در اینجا هیچ پیکسلی ندارد - Sample All لایه‌ها را روشن کنید یا یک لایه با پیکسل انتخاب کنید
+	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	لایهٔ فعال در اینجا پیکسلی ندارد؛ «نمونه‌برداری از همهٔ لایه‌ها» را فعال کنید یا لایه‌ای دارای پیکسل انتخاب کنید
 	the active layer's path is locked or hidden	مسیر لایه فعال قفل یا پنهان است
-	The adjustment target is missing or unavailable.	هدف تعدیل وجود ندارد یا در دسترس نیست.
+	The adjustment target is missing or unavailable.	هدفِ تنظیم موجود نیست یا در دسترس نیست.
 	The Background layer changed. Drag it again to convert it.	لایه پس زمینه تغییر کرد. دوباره آن را بکشید تا تبدیل شود.
 @plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	گروه قلم‌موی «{group}» از قبل {n} قلم‌مو از شما دارد.|گروه قلم‌موی «{group}» از قبل {n} قلم‌مو از شما دارد.
 	The brush outline marks the whole area the brush covers.	طرح کلی قلم‌مو کل ناحیه ای را که قلم مو پوشانده است مشخص می کند.
 	The brush outline marks where the brush paints at half strength.	طرح کلی قلم مو، جایی را که قلم مو با قدرت نصف رنگ می کند، مشخص می کند.
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	بوم به صورت sRGB نشان داده شده است. یک نمایه مانیتور را در ویرایش › تنظیمات رنگ انتخاب کنید.
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	بوم روی {display} به صورت sRGB نشان داده شده است. یک نمایه مانیتور را در ویرایش › تنظیمات رنگ انتخاب کنید.
-	The color of the line that joins a smoothed stroke to the pointer.	رنگ خطی که یک حرکت صاف را به اشاره گر می پیوندد.
-	The color of the preview shown while you edit a brush.	رنگ پیش‌نمایش هنگام ویرایش یک قلم مو نشان داده می‌شود.
+	The color of the line that joins a smoothed stroke to the pointer.	رنگ خطی که رد هموارشدهٔ قلم‌مو را به نشانگر متصل می‌کند.
+	The color of the preview shown while you edit a brush.	رنگ پیش‌نمایشی که هنگام ویرایش قلم‌مو نمایش داده می‌شود.
 	The command "Color Balance" is not currently available.	دستور "تراز رنگ" در حال حاضر در دسترس نیست.
 	The command 'Select' is not currently available	دستور "انتخاب" در حال حاضر در دسترس نیست
 	The command permissions changed. Choose the command again.	مجوزهای فرمان تغییر کرد. دوباره دستور را انتخاب کنید.
@@ -4900,7 +4900,7 @@ cameraRaw	Texture	بافت
 	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	پوشهٔ حافظهٔ موقت فعلی ({path}) فضای آزاد خود را گزارش نمی‌کند؛ بنابراین PhotoCraft نمی‌تواند پیش از پر شدن آن متوقف شود و فایل‌های بزرگ بدون تعیین حد اندازهٔ حافظهٔ موقت، فضای اضافی از آن دریافت نمی‌کنند. این هشدار مربوط به پیکربندی فعلی است؛ تغییرات بالا با انتخاب اعمال یا تأیید اجرا می‌شوند. حدی تعیین کنید یا از دیسک محلی استفاده کنید.
 	The destination document is no longer open. Choose another one.	سند مقصد دیگر باز نیست. یکی دیگر را انتخاب کنید.
 	The dialog names no action	در این پنجره هیچ کنشی مشخص نشده است
-	The document changed. Choose Convert to Point Text again.	سند تغییر کرد. دوباره Convert to Point Text را انتخاب کنید.
+	The document changed. Choose Convert to Point Text again.	سند تغییر کرد. دوباره گزینهٔ «تبدیل به متن نقطه‌ای» را انتخاب کنید.
 	The document changed. Choose the image mode again.	سند تغییر کرد. دوباره حالت تصویر را انتخاب کنید.
 	The document changed. Drag the mask again to replace it.	سند تغییر کرد. ماسک را دوباره بکشید تا جایگزین شود.
 	The document changed. Open Count Group Name again.	سند تغییر کرد. نام گروه شمارش را دوباره باز کنید.
@@ -4914,8 +4914,8 @@ cameraRaw	Texture	بافت
 	the document has only the Background layer	سند فقط دارای لایه پس زمینه است
 	The document is closed	سند بسته است
 	The document name must be text.	نام سند باید متنی باشد.
-	The document or active layer changed. Open Fill again.	سند یا لایه فعال تغییر کرد. دوباره Fill را باز کنید.
-	The document or active layer changed. Open Stroke again.	سند یا لایه فعال تغییر کرد. Stroke را دوباره باز کنید.
+	The document or active layer changed. Open Fill again.	سند یا لایهٔ فعال تغییر کرد. پنجرهٔ پرکردن را دوباره باز کنید.
+	The document or active layer changed. Open Stroke again.	سند یا لایهٔ فعال تغییر کرد. پنجرهٔ دورخط را دوباره باز کنید.
 	The document or filter layer changed. Reopen its dialog.	سند یا لایه فیلتر تغییر کرد. گفتگوی آن را دوباره باز کنید.
 	The document or its notes changed. Please delete the note again.	سند یا یادداشت های آن تغییر کرد. لطفا یادداشت را دوباره حذف کنید.
 	The document or selected layers changed. Choose Duplicate Layer again.	سند یا لایه‌های انتخاب‌شده تغییر کردند. دوباره فرمان «تکثیر لایه» را انتخاب کنید.
@@ -4925,7 +4925,7 @@ cameraRaw	Texture	بافت
 	The document “{name}” does not have an embedded {mode} profile.	سند "{name}" نمایه {mode} تعبیه شده ندارد.
 	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	سند "{name}" دارای یک نمایه رنگی جاسازی شده است که با فضای کاری فعلی {mode} مطابقت ندارد.
 	The document “{name}” may be damaged.	سند "{name}" ممکن است آسیب دیده باشد.
-	The Eraser cannot edit this adjustment layer's content directly.	Eraser نمی تواند محتوای این لایه تنظیم را مستقیماً ویرایش کند.
+	The Eraser cannot edit this adjustment layer's content directly.	پاک‌کن نمی‌تواند محتوای این لایهٔ تنظیم را مستقیماً ویرایش کند.
 	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	برآورد مصرف بیش از 8 GiB است و مقدار حافظهٔ در دسترس مشخص نیست؛ بنابراین ممکن است حافظهٔ این فرایند یا زبانهٔ مرورگر تمام شود. همچنان می‌توانید باز کردن فایل را امتحان کنید.
 	The exported brush data could not be read.	داده های قلم‌مو خروجی گرفته شده قابل خواندن نیست.
 	The exported gradient data could not be read.	داده های گرادیان خروجی گرفته شده قابل خواندن نیستند.
@@ -4947,7 +4947,7 @@ cameraRaw	Texture	بافت
 @plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	گروه گرادیان «{group}» از قبل وجود دارد ({n} گرادیان).|گروه گرادیان «{group}» از قبل وجود دارد ({n} گرادیان).
 	The gradient the Gradient tool paints with	گرادیانی که ابزار گرادیان با آن رنگ می کند
 	The gradients could not be exported.	خروجی‌گیری گرادیان‌ها ممکن نشد.
-	The History Brush source was deleted: set a new source in the History panel	منبع قلم‌موی تاریخچه حذف شد: یک منبع جدید را در پانل History تنظیم کنید
+	The History Brush source was deleted: set a new source in the History panel	منبع قلم‌موی تاریخچه حذف شد؛ در پنل تاریخچه منبع جدیدی تعیین کنید
 	The Image Processor settings file is too large.	فایل تنظیمات پردازشگر تصویر خیلی بزرگ است.
 	The keyboard shortcut set was not imported: {error}	مجموعه میانبر صفحه کلید وارد نشد: {error}
 	The keyboard shortcuts were not saved: {error}	میانبرهای صفحه کلید ذخیره نشدند: {error}
@@ -4964,7 +4964,7 @@ cameraRaw	Texture	بافت
 	The menus were not saved: {error}	منوها ذخیره نشدند: {error}
 	The name in the save dialog was “{name}”.	نام در گفتگوی ذخیره "{name}" بود.
 	The New Tool Preset dialog is already open for another tool. Close it first.	پنجرهٔ پیش‌تنظیم ابزار جدید از قبل برای ابزار دیگری باز است. ابتدا آن را ببندید.
-	The object 'Layer "{name}"' is not currently available	شیء "لایه "{name}" در حال حاضر در دسترس نیست
+	The object 'Layer "{name}"' is not currently available	شیء «لایهٔ "{name}"» در حال حاضر در دسترس نیست
 	The options bar cannot be undocked while the workspace is locked.	وقتی فضای کاری قفل است، نمی‌توان نوار گزینه‌ها را از جایگاهش جدا کرد.
 	The path was discarded	مسیر کنار گذاشته شد
 	The path was kept as the Work Path	مسیر به عنوان مسیر کار حفظ شد
@@ -4972,9 +4972,9 @@ cameraRaw	Texture	بافت
 	The picker did not return a data file.	انتخابگر فایل داده ای را برنگرداند.
 	The plug-in {id} is not installed.	افزونه {id} نصب نشده است.
 	The preference could not be saved: {error}	اولویت ذخیره نشد: {error}
-	The previous PhotoCraft Nightly session did not finish normally. You can report a problem from About. No diagnostics have been sent.	جلسه قبلی PhotoCraft Nightly به طور معمول به پایان نرسید. می توانید یک مشکل را از About گزارش دهید. هیچ تشخیصی ارسال نشده است.
+	The previous PhotoCraft Nightly session did not finish normally. You can report a problem from About. No diagnostics have been sent.	جلسهٔ قبلی PhotoCraft Nightly به‌طور عادی پایان نیافت. می‌توانید از بخش دربارهٔ برنامه، مشکل را گزارش کنید. هیچ اطلاعات عیب‌یابی ارسال نشده است.
 	The Record Again command changed.	دستور ضبط دوباره تغییر کرد.
-	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	وقتی این گفتگو باز است، ابزار Ruler فعال شده است. می توانید از آن برای اندازه گیری طول پیکسل برای استفاده در مقیاس خود استفاده کنید.
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	هنگام باز بودن این پنجره، ابزار خط‌کش فعال است. می‌توانید با آن طول را برحسب پیکسل اندازه بگیرید و در مقیاس خود به کار ببرید.
 	The saved panel layout could not be restored.	طرح بندی پانل ذخیره شده قابل بازیابی نیست.
 	The saved RAW color profile is unavailable. The image opened in Display P3.	نمایهٔ رنگ ذخیره‌شدهٔ RAW در دسترس نیست. تصویر در فضای رنگ Display P3 باز شد.
 	The selected adjustment is unavailable in this image mode.	تنظیم انتخاب شده در این حالت تصویر در دسترس نیست.
@@ -4986,7 +4986,7 @@ cameraRaw	Texture	بافت
 	The shortcut '{letter}' is already in use by {command}.	میانبر "{letter}" در حال حاضر توسط {command} در حال استفاده است.
 	The smart object changed before it could be converted.	شی هوشمند قبل از اینکه تبدیل شود تغییر کرد.
 	The source document or its history changed. Cancel and open the history copy again.	سند منبع یا تاریخچه آن تغییر کرد. کپی تاریخچه را لغو کرده و دوباره باز کنید.
-	The spacebar switches to the navigation tools.	نوار فاصله به ابزارهای ناوبری تغییر می کند.
+	The spacebar switches to the navigation tools.	کلید فاصله، ابزارهای پیمایش را فعال می‌کند.
 	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	ابزار قلم‌موی ترمیم نقطه‌ای به طور خودکار از پیکسل ها نمونه برداری می کند تا یک نقطه را با یک مرحله تصحیح کند. برای تنظیم دستی منبع، از ابزار قلم‌موی ترمیم استفاده کنید.
 	The system color picker could not open, so the built-in Color Picker is shown.	انتخابگر رنگ سیستم نمی تواند باز شود، بنابراین انتخابگر رنگ داخلی نشان داده می شود.
 	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	لایه متن "{name}" پنهان است و نمی توان آن را جستجو کرد.  از لایه پنهان بگذرید و به جستجو ادامه دهید؟
@@ -5051,10 +5051,10 @@ fontWeight	Thin	نازک
 	Tight Long	تنگ طولانی
 	Tight Medium	تنگ متوسط
 	Tight Short	تنگ کوتاه
-	Tile All Horizontally	چیدن همه به‌صورت افقی
-	Tile All Vertically	چیدن همه به‌صورت عمودی
-	Tile Horizontally	چیدن کنار هم به‌صورت افقی
-	Tile Vertically	چیدن روی هم به‌صورت عمودی
+	Tile All Horizontally	چیدن همه روی هم
+	Tile All Vertically	چیدن همه کنار هم
+	Tile Horizontally	چیدن روی هم
+	Tile Vertically	چیدن کنار هم
 	Tiles	کاشی‌ها
 	Tiles…	کاشی…
 	Tilt Scale	مقیاس شیب
@@ -5074,17 +5074,17 @@ cameraRaw	Tint	ته‌رنگ
 	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	برای تغییر میانبر: مجموعه مورد نظر را برای تغییر انتخاب کنید یا با New Set کپی کنید. روی میانبر فرمان کلیک کنید، کلیدها را فشار دهید، سپس Accept یا Enter را فشار دهید. OK مجموعه را ذخیره می کند.
 	To drop files, start PhotoCraft under XWayland: `{command}`	برای کشیدن و رها کردن فایل‌ها، PhotoCraft را در XWayland اجرا کنید: `{command}`
 	To paste from other apps, start PhotoCraft under XWayland: `{command}`	برای جای‌گذاری از برنامه‌های دیگر، PhotoCraft را در XWayland شروع کنید: `{command}`
-	Toggle count group visibility	تغییر وضعیت مشاهده گروه
+	Toggle count group visibility	نمایش/پنهان کردن گروه شمارش
 	Toggle Last State	آخرین حالت را تغییر دهید
-	Toggle Layer Mask Overlay	روکش ماسک لایه را تغییر دهید
-	Toggle reference point	تغییر نقطه مرجع
+	Toggle Layer Mask Overlay	نمایش/پنهان کردن پوشش ماسک لایه
+	Toggle reference point	فعال/غیرفعال کردن نقطهٔ مرجع
 	Toggle text orientation	جهت متن را تغییر دهید
-	Toggle the Brush Settings panel	پانل تنظیمات قلم مو را تغییر دهید
-	Toggle the Brush Settings panel  (F5)	پانل تنظیمات قلم مو (F5) را تغییر دهید
-	Toggle the Clone Source panel	پنل منبع شبیه‌سازی را تغییر دهید
+	Toggle the Brush Settings panel	نمایش/پنهان کردن پنل تنظیمات قلم‌مو
+	Toggle the Brush Settings panel  (F5)	نمایش/پنهان کردن پنل تنظیمات قلم‌مو (F5)
+	Toggle the Clone Source panel	نمایش/پنهان کردن پنل منبع همانندسازی
 	Toggle visibility	قابلیت مشاهده را تغییر دهید
-	Toggle visibility of count group	قابلیت مشاهده گروه شمارش را تغییر دهید
-	Tolerance for choosing related colors	تحمل برای انتخاب رنگ های مرتبط
+	Toggle visibility of count group	نمایش/پنهان کردن گروه شمارش
+	Tolerance for choosing related colors	دامنهٔ اختلاف رنگ مجاز برای انتخاب رنگ‌های مشابه
 	Tone Curve	منحنی تن
 	Tone Histogram	هیستوگرام تون
 cameraRaw	Tone Histogram	هیستوگرام تون
@@ -5105,13 +5105,13 @@ cameraRaw	Tone Histogram	هیستوگرام تون
 	Torn Edges	لبه‌های پاره
 	Total Ink	جوهر کل
 	Touch gestures	حرکات لمسی
-	Trace Contour	کانتور ردیابی
+	Trace Contour	ردیابی کانتور
 	Trace Contour…	ردیابی کانتور…
 	Tracking (1/1000 em)	فاصله‌گذاری حروف (1/1000 em)
 	Tracking presets	پیش‌تنظیم‌های فاصله‌گذاری حروف
 	Traditional (72.27 points/inch)	سنتی (72.27 پوینت/اینچ)
 	Transfer	انتقال
-	Transform Again on a Copy	دوباره روی یک کپی تغییر شکل دهید
+	Transform Again on a Copy	تکرار تبدیل روی یک نسخه
 	Transform On Drop	تبدیل هنگام رها کردن
 	Transform Selection	تبدیل انتخاب
 	Transform Symmetry	تبدیل تقارن
@@ -5125,7 +5125,7 @@ cameraRaw	Tone Histogram	هیستوگرام تون
 	Transparency Threshold	آستانه شفافیت
 	Transparent (default)	شفاف (پیش‌فرض)
 	Transport	انتقال
-	Trap	تله‌گذاری
+	Trap	هم‌پوشانی لبه‌های رنگ
 	Tree	درخت
 	Tree can't draw on this layer because the layer is locked.	درخت نمی تواند روی این لایه بکشد زیرا لایه قفل است.
 	Tree…	درخت…
@@ -5140,9 +5140,9 @@ cameraRaw	Tone Histogram	هیستوگرام تون
 	Turkish	ترکی
 	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	با Ask On Mismatch در ویرایش › تنظیمات رنگ، درخواست را دوباره روشن کنید.
 	Turns the view without changing the image.	بدون تغییر تصویر، نما را می چرخاند.
-	Twirl Clockwise	چرخش در جهت عقربه های ساعت
-	Twirl Counterclockwise	خلاف جهت عقربه های ساعت بچرخانید
-	Twirl…	چرخش…
+	Twirl Clockwise	پیچش ساعت‌گرد
+	Twirl Counterclockwise	پیچش پادساعت‌گرد
+	Twirl…	پیچش…
 	Type	متن
 	Type editor	ویرایشگر متن
 	Type Layer	لایهٔ متن
@@ -5171,8 +5171,8 @@ cameraRaw	Tone Histogram	هیستوگرام تون
 	Ungrouped Actions	کنش های گروه بندی نشده
 	Unicode (UTF-16)	Unicode (UTF-16)
 	Unicode (UTF-8)	Unicode (UTF-8)
-	Unite Shapes	شکل ها را متحد کنید
-	Unite Shapes at Overlap	متحد کردن اشکال در همپوشانی
+	Unite Shapes	اتحاد شکل‌ها
+	Unite Shapes at Overlap	اتحاد شکل‌ها در ناحیهٔ هم‌پوشانی
 	Units & Rulers	واحدها و خط کش ها
 	Units & Rulers…	واحدها و خط کش ها…
 	Unix	یونیکس
@@ -5218,12 +5218,12 @@ smartSvg	Updates wait while another document or an editing dialog is active.	ت�
 	Use Black Point Compensation	استفاده از جبران نقطهٔ سیاه
 	Use Classic Mode	از حالت کلاسیک استفاده کنید
 	Use Custom Color	از رنگ سفارشی استفاده کنید
-	Use Default Masks on Fill Layers	از ماسک های پیش فرض در لایه های پر استفاده کنید
-	Use Dither (8-bit/channel images)	استفاده از Dither (تصاویر 8 بیتی/کانال)
+	Use Default Masks on Fill Layers	استفاده از ماسک‌های پیش‌فرض در لایه‌های پُرکننده
+	Use Dither (8-bit/channel images)	استفاده از پراکنش (تصاویر 8 بیتی در هر کانال)
 	Use esc to commit	استفاده از Esc برای اعمال تغییرات
 	Use File › Open to open an image.	برای باز کردن تصویر از «فایل › باز کردن» استفاده کنید.
 	Use File › Open, or paste a copied image with {paste}.	از «فایل › باز کردن» استفاده کنید یا تصویر کپی‌شده را با {paste} جایگذاری کنید.
-	Use Filename as Caption	از نام فایل به عنوان عنوان استفاده کنید
+	Use Filename as Caption	استفاده از نام فایل به‌عنوان زیرنویس تصویر
 	Use finite lengths and a positive pattern total	از طول‌های متناهی و مجموع طول الگوی مثبت استفاده کنید
 	Use First Column For Data Set Names	از ستون اول برای نام‌های مجموعه داده استفاده کنید
 	Use Global Light	استفاده از نور سراسری
@@ -5237,7 +5237,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	ت�
 	Use Open Documents	از اسناد باز استفاده کنید
 	Use Pattern	از الگو استفاده کنید
 	Use pattern to fill the selected area and patch it	از الگو برای پر کردن ناحیه انتخاب شده و وصله آن استفاده کنید
-	Use PhotoCraft File Picker	از PhotoCraft File Picker استفاده کنید
+	Use PhotoCraft File Picker	استفاده از انتخابگر فایل PhotoCraft
 	Use Previous Layer to Create Clipping Mask	از لایه قبلی برای ایجاد ماسک برش استفاده کنید
 	Use previous layer to create clipping mask	از لایه قبلی برای ایجاد ماسک برش استفاده کنید
 	Use same offset for each stroke	از همان افست برای هر ضربه استفاده کنید
@@ -5271,7 +5271,7 @@ smartSvg	Updates wait while another document or an editing dialog is active.	ت�
 	Variable Data Sets	مجموعه داده های متغیر
 	Variable Data Sets…	مجموعه داده های متغیر…
 	Variable font	قلم متغیر
-	Variables bind a layer's visibility, text or pixels to a named data slot.	متغیرها دید یک لایه، متن یا پیکسل ها را به یک اسلات داده نامگذاری شده متصل می کنند.
+	Variables bind a layer's visibility, text or pixels to a named data slot.	متغیرها وضعیت نمایش، متن یا پیکسل‌های لایه را به یک جایگاه دادهٔ نام‌گذاری‌شده متصل می‌کنند.
 	Variance	واریانس
 	Vary round brush hardness on hud	سختی قلم‌مو گرد را روی hud تغییر دهید
 	Vector Mask	ماسک برداری
@@ -5323,14 +5323,14 @@ cameraRaw	Vignetting	تیرگی حاشیه
 	Wait for the Actions library to load.	صبر کنید تا کتابخانه کنش‌ها بارگیری شود.
 	Wait for the current job to finish.	منتظر بمانید تا کار فعلی تمام شود.
 	Waiting removals	در انتظار حذف
-	Wand	چوبدستی
+	Wand	عصای جادویی
 	Warm	گرم
-	Warming Filter (81)	فیلتر گرمایش (81)
-	Warming Filter (85)	فیلتر گرمایش (85)
-	Warming Filter (LBA)	فیلتر گرمایش (LBA)
-	Warming L B A	گرم کردن L B A
-	Warming81	گرم شدن 81
-	Warming85	گرم شدن 85
+	Warming Filter (81)	فیلتر گرم‌کنندهٔ رنگ (81)
+	Warming Filter (85)	فیلتر گرم‌کنندهٔ رنگ (85)
+	Warming Filter (LBA)	فیلتر گرم‌کنندهٔ رنگ (LBA)
+	Warming L B A	گرم‌کنندهٔ رنگ L B A
+	Warming81	گرم‌کنندهٔ رنگ 81
+	Warming85	گرم‌کنندهٔ رنگ 85
 	Warmth	گرما
 	Warp guide lines	خطوط راهنمای تغییرشکل
 	Warp Text	تغییرشکل متن
@@ -5340,7 +5340,7 @@ cameraRaw	Vignetting	تیرگی حاشیه
 	Watercolor	آب‌رنگ
 	Watercolor Detail	جزئیات آبرنگ
 	Watercolor Salt	نمک آبرنگ
-	Watercolor Wash	شستشوی آبرنگ
+	Watercolor Wash	رنگ‌گذاری رقیق آبرنگ
 	Watercolor Wet Edges	لبه های مرطوب آبرنگ
 	Watercolour look: lighter interior, darker rims.	ظاهر آبرنگ: فضای داخلی روشن تر، لبه های تیره تر.
 	Wavelength Max	حداکثر طول موج
@@ -5368,8 +5368,8 @@ cameraRaw	Vignetting	تیرگی حاشیه
 	Wetness Jitter	نوسان تصادفی خیسی
 	What should double-clicking a layer mask do?	دوبار کلیک روی ماسک لایه چه کاری انجام دهد؟
 	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	هنگامی که این گزینه روشن است، فایل‌های منبع فقط با مراحل باز در عمل از پوشه منبع باز می‌شوند. اگر مراحل باز وجود نداشته باشد، هیچ فایلی باز نخواهد شد.
-	Whether to show inactive Artboard guides	آیا برای نمایش راهنماهای غیرفعال صفحهٔ طراحی
-	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	در حالی که صاف کردن باعث می شود دنباله استروک در پشت اشاره گر ایجاد شود، یک خط ضربه را به اشاره گر می پیوندد.
+	Whether to show inactive Artboard guides	تعیین نمایش خطوط راهنمای صفحه‌های طراحی غیرفعال
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	در هموارسازی، رد قلم‌مو از نشانگر عقب می‌ماند و خطی آن‌ها را به هم وصل می‌کند.
 	white	سفید
 	White balance	توازن سفیدی
 	White Balance: As Shot	تراز سفیدی: هنگام عکاسی
@@ -5408,7 +5408,7 @@ cameraRaw	Whites	بخش‌های سفید
 	Working Spaces	فضاهای کاری
 	Working Yellow Plate	تفکیک زرد فضای کاری
 	Working-cmyk	Working-cmyk
-	Working: {working}	کار: {working}
+	Working: {working}	فضای کاری: {working}
 	Working…	در حال کار…
 	Workspace…	فضای کاری…
 	World ready	سازگار با خط‌های جهان
@@ -5454,7 +5454,7 @@ navigator	Zoom	بزرگ‌نمایی
 	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} یک میانبر نامعتبر است.  دستورات منو باید شامل Ctrl و/یا کلید F در میانبرهای خود باشند.
 	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} یک میانبر نامعتبر است.  فقط می توانید از A-Z برای میانبرهای ابزار استفاده کنید.
 	{key} to subtract	{key} برای تفریق
-	{key}-click to set the source	{key} برای تنظیم منبع کلیک کنید
+	{key}-click to set the source	برای تعیین منبع، {key} را نگه دارید و کلیک کنید
 	{label} is not available: {reason}	{label} در دسترس نیست: {reason}
 	{label} is writing the file and can no longer be canceled	{label} در حال نوشتن فایل است و دیگر نمی توان آن را لغو کرد
 	{label} is writing the file and can no longer be cancelled	{label} در حال نوشتن فایل است و دیگر نمی توان آن را لغو کرد
@@ -5487,7 +5487,7 @@ navigator	Zoom	بزرگ‌نمایی
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} لایهٔ ثبت‌شده در این ترکیب‌بندی حذف شده است. ترکیب‌بندی را به‌روز کنید یا هشدار را پاک کنید.|{n} لایهٔ ثبت‌شده در این ترکیب‌بندی حذف شده است. ترکیب‌بندی را به‌روز کنید یا هشدار را پاک کنید.
 @plural	{n} layer|{n} layers	{n} لایه|{n} لایه
 @plural	{n} mip level|{n} mip levels	{n} سطح mip|{n} سطح mip
-	{n} of {max} sample points	{n} از {max} نقاط نمونه
+	{n} of {max} sample points	{n} از {max} نقطهٔ نمونه‌برداری
 @plural	{n} pixel|{n} pixels	{n} پیکسل|{n} پیکسل
 @plural	{n} plane|{n} planes	{n} صفحه|{n} صفحه
 @plural	{n} preset|{n} presets	{n} پیش‌تنظیم|{n} پیش‌تنظیم
@@ -5504,14 +5504,14 @@ navigator	Zoom	بزرگ‌نمایی
 	{position}. {name} (Current)	{position}. {name} (جاری)
 	{preset}, {tool}	{preset}، {tool}
 	{set} (modified)	{set} (اصلاح شده)
-	{set} from {file} replaced the one from {earlier}	{set} از {file} جایگزین {earlier} شد
+	{set} from {file} replaced the one from {earlier}	مجموعهٔ {set} از {file} جایگزین مجموعهٔ قبلی از {earlier} شد
 	{shortcut} assigned.	{shortcut} اختصاص داده شده است.
 	{shortcut} is already in use by {commands} and will be removed from it when you click OK.	{shortcut} در حال حاضر توسط {commands} در حال استفاده است و با کلیک روی OK از آن حذف خواهد شد.
 	{shortcut} is reserved by the system and can't be assigned.	{shortcut} توسط سیستم رزرو شده است و نمی توان آن را اختصاص داد.
 	{size} (was {old})	{size} ({old} بود)
 @plural	{size} byte on disk|{size} bytes on disk	{size} بایت روی دیسک|{size} بایت روی دیسک
 	{verb} {mask} {layer}	{verb} {mask} {layer}
-@plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (+{n} اخطار پیش‌تنظیم بیشتر قلم‌مو)|{warning} (+{n} اخطار پیش‌تنظیم بیشتر قلم‌مو)
+@plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (+{n} هشدار دیگر دربارهٔ پیش‌تنظیم قلم‌مو)|{warning} (+{n} هشدار دیگر دربارهٔ پیش‌تنظیم قلم‌مو)
 @plural	{what} with {n} warning|{what} with {n} warnings	{what} با {n} هشدار|{what} با {n} هشدار
 @plural	{what}: {n} file failed|{what}: {n} files failed	{what}: {n} فایل ناموفق بود|{what}: {n} فایل ناموفق بود
 @plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}: {n} خروجی دارایی تصویری ناموفق بود|{what}: {n} خروجی دارایی تصویری ناموفق بود

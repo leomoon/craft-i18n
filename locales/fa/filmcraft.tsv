@@ -189,7 +189,7 @@
 	Always import embedded CEA-708 closed captions with wide aspect.	همیشه زیرنویس بستهٔ CEA-708 تعبیه‌شده را با نسبت عریض وارد کن.
 	Always override audio tags	همیشه بازنویسی برچسب‌های صدا
 	Ambience	محیط
-	Ambience Intensity	شدت محیط
+	Ambience Intensity	شدت نور محیط
 	Ambience Light Color	رنگ نور محیط
 	Amount of Noise	مقدار نویز
 	Amount to Decolor	مقدار بی‌رنگ‌سازی
@@ -360,8 +360,8 @@
 	Avid DNxHR HQ	Avid DNxHR HQ
 	Avid DNxHR LB	Avid DNxHR LB
 	Avid DNxHR SQ	Avid DNxHR SQ
-	Avid Log Exchange	تبادل گزارش Avid
-	Avid Log Exchange…	تبادل گزارش Avid…
+	Avid Log Exchange	Avid Log Exchange
+	Avid Log Exchange…	Avid Log Exchange…
 	Avid-style OP-Atom: DNxHR HQ picture file plus one 24-bit 48 kHz PCM file per channel (_A1, _A2…)	OP-Atom به سبک Avid: پروندهٔ تصویر DNxHR HQ به‌همراه یک پروندهٔ PCM با ۲۴ بیت و ۴۸ کیلوهرتز برای هر کانال (_A1، ‏_A2 و غیره)
 	B	B
 	Background Corner Radius	شعاع گوشهٔ پس‌زمینه
@@ -455,7 +455,7 @@
 	Bright Studio	استودیوی روشن
 	Brightens inside a feathered circular mask	داخل ماسک دایره‌ای نرم را روشن می‌کند
 	Brightness & Contrast	روشنایی و کنتراست
-	British Stack	پشتهٔ بریتانیایی
+	British Stack	آمپلی‌فایر استک بریتانیایی
 	Broadcast	پخش تلویزیونی
 	Browse files…	مرور پرونده‌ها…
 	Brush Hardness	سختی قلم‌مو
@@ -592,7 +592,7 @@
 	Cinematic	سینمایی
 	Cineon Converter	مبدل Cineon
 	Clamp Signal	محدود کردن سیگنال
-	Clean Combo	ترکیب شفاف
+	Clean Combo	آمپلی‌فایر کمبو با صدای کلین
 	Clean Up	پاک‌سازی
 	Clean Up Noisy Dialogue	پاک‌سازی گفت‌وگوی پرنویز
 	Cleaning up backups in Background Tasks	در حال پاک‌سازی پشتیبان‌ها در کارهای پس‌زمینه
@@ -790,7 +790,7 @@
 	Crystals	بلورها
 	Cube LUT	LUT مکعبی
 	Cube Spin	چرخش مکعب
-	Cue Source this many seconds before a script mark or candle row.	منبع را این تعداد ثانیه پیش از علامت فیلم‌نامه یا ردیف شمع آماده کن.
+	Cue Source this many seconds before a script mark or candle row.	نشانگر پخش منبع را این تعداد ثانیه پیش از علامت فیلم‌نامه یا ردیف شمع قرار بده.
 	Curl Radius	شعاع پیچش
 	Current duration {seconds} s	مدت کنونی {seconds} ثانیه
 	Currently: {loc} — {files} file(s), {size}	اکنون: {loc}، {files} پرونده، {size}
@@ -1441,7 +1441,7 @@
 	Handle Frames:	فریم‌های حاشیه:
 	Hard Clip	برش سخت
 	Hard Limiter	محدودکنندهٔ سخت
-	Hard Mono	مونو سخت
+	Hard Mono	تک‌رنگ با کنتراست شدید
 	Hard Sun	آفتاب تند
 	Hardware (AV1 has no software encoder)	سخت‌افزاری (AV1 رمزگذار نرم‌افزاری ندارد)
 	Hardware (H.265 has no software encoder)	سخت‌افزاری (H.265 رمزگذار نرم‌افزاری ندارد)
@@ -1511,7 +1511,7 @@
 	Horizontal Displacement	جابجایی افقی
 	Horizontal Flip	وارونه‌سازی افقی
 	Horizontal Margin	حاشیهٔ افقی
-	Hover Scrub	مرور پخش با نگه‌داشتن نشانگر
+	Hover Scrub	مرور فریم‌ها با حرکت نشانگر
 	How do I add a take?	چگونه برداشت اضافه کنم؟
 	How do I get back to a line?	چگونه به خطی برگردم؟
 	How do I get my script in?	چگونه فیلم‌نامه‌ام را وارد کنم؟
@@ -1616,7 +1616,7 @@
 	Internal White Point	نقطهٔ سفید داخلی
 	Interpret Footage	تفسیر رسانه
 	Interpret Footage…	تفسیر رسانه…
-	Intro Duration	مدت ورودی
+	Intro Duration	مدت بخش آغازین
 	Invalid duration	مدت نامعتبر
 	Invalid duration: {error}	مدت نامعتبر: {error}
 	Inverse Falloff	افت معکوس
@@ -2262,7 +2262,7 @@ audio.volume	Level	سطح
 	Output color space: scene-linear Rec. 709	فضای رنگ خروجی: Rec. 709 خطی صحنه
 	Output Gain	بهرهٔ خروجی
 	Output Mapping	نگاشت خروجی
-	Outro Duration	مدت خروجی
+	Outro Duration	مدت بخش پایانی
 	Outside Color	رنگ بیرون
 	Overflow	سرریز
 	Override media colour space:	تعیین دستی فضای رنگ رسانه:
@@ -2839,7 +2839,7 @@ audio.volume	Level	سطح
 	Select Previous Layer	انتخاب لایهٔ قبلی
 	Select Previous Panel	انتخاب پنل قبلی
 	Select rows, then drag a clip from the Project panel onto the selection.	ردیف‌ها را انتخاب و کلیپی را از پنل پروژه روی انتخاب بکشید.
-	Select the candle row, find the frame in Source, and click “Add script mark”. Click the mark to cue Source half a second early by default.	ردیف شمع را انتخاب کنید، فریم را در منبع بیابید و «افزودن علامت فیلم‌نامه» را بزنید. کلیک روی علامت، منبع را به‌طور پیش‌فرض نیم‌ثانیه زودتر آماده می‌کند.
+	Select the candle row, find the frame in Source, and click “Add script mark”. Click the mark to cue Source half a second early by default.	ردیف شمع را انتخاب کنید، فریم را در منبع بیابید و «افزودن علامت فیلم‌نامه» را بزنید. کلیک روی علامت، نشانگر پخش منبع را به‌طور پیش‌فرض نیم‌ثانیه پیش از آن قرار می‌دهد.
 	Select the rows the take covers. Drag a clip or group from the Project panel onto that selection.	ردیف‌های تحت پوشش برداشت را انتخاب کنید. کلیپ یا گروهی را از پنل پروژه روی آن انتخاب بکشید.
 	Select to Next Line	انتخاب تا خط بعدی
 	Select to Next Word	انتخاب تا واژهٔ بعدی

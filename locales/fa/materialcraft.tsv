@@ -74,7 +74,7 @@
 	Add graph instance	افزودن نمونهٔ گراف
 	Add group	اضافه کردن گروه
 	Add layer	اضافه کردن لایه
-	Add layers from graph selection	افزودن لایه‌ها از انتخاب گراف
+	Add layers from graph selection	افزودن لایه‌ها از گره‌های انتخاب‌شدهٔ گراف
 	Add library entry	افزودن مدخل کتابخانه
 	Add library function	افزودن تابع کتابخانه
 	Add Navigation pin	افزودن سنجاق پیمایش
@@ -179,13 +179,13 @@
 	Blurs along one direction.	در یک جهت محو می‌کند.
 	bool	مقدار بولی
 	Boolean	بولی
-	Bounding box	جعبهٔ محاطی
+	Bounding box	جعبهٔ مرزی
 	Box blur with fractional pixel coverage.	محو جعبه‌ای با پوشش کسری پیکسل.
 	Branch a link from an input	شاخه گرفتن از پیوند یک ورودی
 	Breadcrumb actions	کنش‌های مسیر پیمایش
 	Brick wall	دیوار آجری
 	Browse...	مرور...
-	Build tileable materials from noises, patterns and filters, see them live in 2D and 3D, and export the maps for any engine.	با نویزها، الگوها و فیلترها متریال‌های تکرارشونده بسازید، آن‌ها را زنده در نماهای دوبعدی و سه‌بعدی ببینید و نقشه‌ها را برای هر موتور خروجی بگیرید.
+	Build tileable materials from noises, patterns and filters, see them live in 2D and 3D, and export the maps for any engine.	با نویزها، الگوها و فیلترها متریال‌های تکرارپذیر بسازید، آن‌ها را زنده در نماهای دوبعدی و سه‌بعدی ببینید و نقشه‌ها را برای هر موتور خروجی بگیرید.
 	Builds a color image from any channels of two inputs.	از کانال‌های دلخواهِ دو ورودی، تصویری رنگی می‌سازد.
 	Bump	برجستگی
 	Cache	حافظهٔ نهان
@@ -318,19 +318,19 @@
 	Delete pin	حذف سنجاق
 	Delete preset	حذف پیش‌تنظیم
 	Delete selected links	حذف پیوندهای انتخاب‌شده
-	Delete selection	حذف انتخاب
+	Delete selection	حذف موارد انتخاب‌شده
 	Dependency Manager	مدیر وابستگی‌ها
 	Description	توضیحات
-	Diffuse	پخشی
+	Diffuse	بازتاب پخشی
 	Diffuse roughness	زبری بازتاب پخشی
 	Directional blur	محو جهت‌دار
 	Directional warp	اعوجاج جهت‌دار
 	DirectX (Y-)	DirectX (Y-)
-	Disable selection	غیرفعال کردن انتخاب
+	Disable selection	غیرفعال کردن گره‌های انتخاب‌شده
 	Disconnect	قطع ارتباط
 	Disconnect a port	قطع اتصال درگاه
 	Disk limit (MiB, 0 = off)	محدودیت دیسک (MiB، 0 = خاموش)
-	Dispersion scale	مقیاس پراکندگی
+	Dispersion scale	مقیاس پاشندگی
 	Displacement	جابجایی سطح
 	Displacement scale	مقیاس جابجایی سطح
 	Display settings	تنظیمات نمایش
@@ -463,7 +463,7 @@
 	Focal Length (mm)	فاصلهٔ کانونی (mm)
 	Focus the view on the selection or on the whole scene if the selection is empty	متمرکز کردن نما بر موارد انتخاب‌شده، یا بر کل صحنه اگر چیزی انتخاب نشده باشد
 	Folder attributes	ویژگی‌های پوشه
-	For the material graph: press the keys over the graph to add the node under the pointer	برای گراف متریال: وقتی نشانگر روی گراف است کلیدها را بزنید تا گره زیر نشانگر اضافه شود
+	For the material graph: press the keys over the graph to add the node under the pointer	برای گراف متریال: وقتی نشانگر روی گراف است کلیدها را بزنید تا گره در محل نشانگر افزوده شود
 	Foreground	پیش زمینه
 	Fractional part	بخش کسری
 	Frame all	جا دادن همه در نما
@@ -714,7 +714,7 @@
 	Move the active light closer or farther	نور فعال را نزدیک تر یا دورتر حرکت دهید.
 	Move the pointer over the image to read its pixels	برای خواندن مقادیر پیکسل‌ها، نشانگر را روی تصویر حرکت دهید
 	Move without snapping	جابجایی بدون چسبیدن
-	Multi-switch	چند سوئیچ
+	Multi-switch	گزینشگر چندورودی
 	Multiplication	ضرب
 	Navigation Pin	سنجاق پیمایش
 	Near Clip Plane	صفحهٔ برش نزدیک
@@ -832,10 +832,10 @@
 	Pick an image file (a mesh map baked in TextureCraft)	فایل تصویری انتخاب کنید (نقشهٔ مش تثبیت‌شده در TextureCraft)
 	Pinch	نزدیک یا دور کردن دو انگشت
 	Pixel processor	پردازشگر پیکسل
-	Pixel ratio	نسبت پیکسل
+	Pixel ratio	نسبت ابعاد پیکسل
 	Pixel size	اندازه پیکسل
 	placeholder node(s) stand in for nodes MaterialCraft doesn't have yet (see the warnings above)	گره‌های جانشین به جای گره‌هایی هستند که MaterialCraft هنوز ندارد (هشدارهای بالا را ببینید)
-	Places patterns using Quadrant, Switch and Iterate nodes.	با گره‌های ربع، تعویض و تکرار الگوها را قرار می‌دهد.
+	Places patterns using Quadrant, Switch and Iterate nodes.	با گره‌های ربع، گزینشگر و تکرار، الگوها را قرار می‌دهد.
 	Plane	صفحه
 	Plane (hi-res)	صفحه (پرتراکم)
 	Plot the square root of the counts, so small counts stay visible	رسم ریشهٔ دوم شمارش‌ها تا مقادیر کوچک قابل مشاهده بمانند
@@ -864,7 +864,7 @@
 	Previous pin	سنجاق پیمایش قبلی
 	Project	پروژه
 	Project:	پروژه :
-	Projection	نگاشت تصویری
+	Projection	نوع تصویرسازی
 	Projects	پروژه‌ها
 	PSD	PSD
 	PSD EXPORTER	خروجی‌گیر PSD
@@ -874,7 +874,7 @@
 	Radius scale	مقیاس شعاع
 	Raise the mesh by the height output	بالا بردن مش با خروجی ارتفاع
 	Random seed	بذر تصادفی
-	Raw	RAW
+	Raw	خام
 	Reading the image	خواندن تصویر
 	Reading the pixel	خواندن پیکسل
 	Rebuild node thumbnails	بازسازی تصاویر بندانگشتی گره‌ها
@@ -904,7 +904,7 @@
 	Remove function	حذف تابع
 	Remove material	حذف متریال
 	Remove rule	حذف قانون
-	Remove selection	حذف انتخاب
+	Remove selection	حذف مورد انتخاب‌شده
 	Remove shortcut {number} for {label}	حذف میانبر {number} برای {label}
 	Remove the background image	حذف تصویر پس زمینه
 	Remove the color sampler	حذف نمونه‌بردار رنگ
@@ -971,7 +971,7 @@
 	Sample gray	نمونه‌برداری خاکستری
 	Samplers	نمونه‌بردارها
 	Samples	نمونه‌ها
-	Samples per pixel side	نمونه به ازای ضلع پیکسل
+	Samples per pixel side	تعداد نمونه در هر ضلع پیکسل
 	Save (Ctrl+S)	ذخیره (Ctrl+S)
 	Save a copy as...	ذخیرهٔ یک کپی با نام...
 	Save all	ذخیرهٔ همه
@@ -991,7 +991,7 @@
 	Saved as the default 3D view	به عنوان نمای سه‌بعدی پیش‌فرض ذخیره شد
 	Saving a render needs the desktop app; copy it to the clipboard instead	ذخیرهٔ رندر به برنامهٔ دسکتاپ نیاز دارد؛ به‌جای آن رندر را در کلیپ‌بورد کپی کنید
 	SBS XML Package (*.sbs)	بستهٔ SBS XML (*.sbs)
-	Scalar multiplication	ضرب اسکالر
+	Scalar multiplication	ضرب در اسکالر
 	Scattering	پراکندگی
 	Scattering color	رنگ پراکندگی
 	Scattering distance	فاصلهٔ پراکندگی
@@ -1058,7 +1058,7 @@
 	Show nodes for other graph types	نمایش گره‌ها برای انواع دیگر گراف
 	Show nodes not in MaterialCraft yet	نمایش گره‌هایی که هنوز در MaterialCraft نیستند
 	Show the environment behind the mesh	نمایش محیط پشت مش
-	Show the image in the proportions of the graph's physical size	نمایش تصویر با نسبت ابعاد اندازهٔ فیزیکی گراف
+	Show the image in the proportions of the graph's physical size	نمایش تصویر با نسبت ابعاد فیزیکی گراف
 	Show the library as a list	کتابخانه را به عنوان یک لیست نشان دهید
 	Show the parent size	نمایش اندازهٔ والد
 	Showing	نشان دادن
@@ -1104,7 +1104,7 @@
 	SVG	SVG
 	SVG resource	منبع SVG
 	Swap links	جابه‌جا کردن پیوندها با یکدیگر
-	Switch	تعویض
+	Switch	گزینشگر
 	Swizzle	بازچینی مؤلفه‌ها
 	Swizzle Float1	بازچینی Float1
 	Swizzle Float2	بازچینی Float2
@@ -1122,7 +1122,7 @@
 	Tessellation	ریزتقسیم‌بندی
 	Tessellation + Displacement	ریزتقسیم + جابجایی سطح
 	text	متن
-	Texture depth	عمق بافت
+	Texture depth	عمق بیت بافت
 	Texture generators	مولدهای بافت
 	TextureCraft	TextureCraft
 	Textures	بافت‌ها
